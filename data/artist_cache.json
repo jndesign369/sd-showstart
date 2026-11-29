@@ -488539,6 +488539,214 @@
         },
         "country": "US"
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"\\u00a1NAVIDAD con REZA!\\\"\"}": {
+      "fetched_at": "2026-11-29T22:12:33.933536+00:00",
+      "data": {
+        "created": "2026-11-29T22:12:34.324Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Deadly Dispute\\\"\"}": {
+      "fetched_at": "2026-11-29T22:12:33.933536+00:00",
+      "data": {
+        "created": "2026-11-29T22:12:50.289Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Brighton Street Bullies\\\"\"}": {
+      "fetched_at": "2026-11-29T22:12:33.933536+00:00",
+      "data": {
+        "created": "2026-11-29T22:12:50.404Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Starsign\\\"\"}": {
+      "fetched_at": "2026-11-29T22:12:33.933536+00:00",
+      "data": {
+        "created": "2026-11-29T22:12:56.711Z",
+        "count": 6,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "dd744aea-1bba-40bb-868f-406c04647dea",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Starsign",
+            "sort-name": "Starsign",
+            "area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "US jazz fusion band",
+            "life-span": {
+              "begin": "2021",
+              "ended": null
+            }
+          },
+          {
+            "id": "5a0d2bf7-62a7-44b0-9812-44eb7bb87d4f",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 99,
+            "name": "Starsign",
+            "sort-name": "Starsign",
+            "country": "DE",
+            "area": {
+              "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Germany",
+              "sort-name": "Germany",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "German synthpop band",
+            "life-span": {
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "synthpop"
+              }
+            ]
+          },
+          {
+            "id": "b0b7763f-db0d-4169-b2c6-4395c3bc5b58",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 98,
+            "name": "Starsign",
+            "sort-name": "Starsign",
+            "disambiguation": "house/trance group, single “Taurus”",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "a4db3d72-5f17-41f6-aa54-9250b3bab40e",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 98,
+            "name": "Starsign",
+            "sort-name": "Starsign",
+            "country": "AU",
+            "area": {
+              "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Australia",
+              "sort-name": "Australia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Australian indie pop group",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "329ff2a2-b06c-4e71-a231-5ab9aa2518bf",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 97,
+            "name": "Starsign",
+            "sort-name": "Starsign",
+            "disambiguation": "fictitious artist on Half a Cow Records",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "cf252b01-2eaf-4dc0-90a3-84c404d2d469",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 97,
+            "name": "StarSign",
+            "sort-name": "StarSign",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "American guitarist",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/dd744aea-1bba-40bb-868f-406c04647dea?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-11-29T22:12:33.933536+00:00",
+      "data": {
+        "gender-id": null,
+        "begin-area": {
+          "type": null,
+          "type-id": null,
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "name": "San Diego",
+          "disambiguation": "",
+          "sort-name": "San Diego"
+        },
+        "disambiguation": "US jazz fusion band",
+        "country": "US",
+        "life-span": {
+          "end": null,
+          "begin": "2021",
+          "ended": false
+        },
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "isnis": [],
+        "sort-name": "Starsign",
+        "relations": [],
+        "name": "Starsign",
+        "gender": null,
+        "area": {
+          "disambiguation": "",
+          "name": "San Diego",
+          "sort-name": "San Diego",
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "type-id": null,
+          "type": null
+        },
+        "ipis": [],
+        "end-area": null,
+        "id": "dd744aea-1bba-40bb-868f-406c04647dea"
+      }
     }
   }
 }

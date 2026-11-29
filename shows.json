@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T04:16:09-08:00",
+ "generated_at": "2026-11-29T14:12:33-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "November 27, 2026"
+  "updated": "November 29, 2026"
  },
  "shows": [
   {
@@ -879,6 +879,21 @@
    "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
+   "id": "lou-lou-s:2026-12-04:navidad-con-reza",
+   "date": "2026-12-04",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "\u00a1NAVIDAD con REZA!"
+   ],
+   "artists": [
+    {
+     "name": "\u00a1NAVIDAD con REZA!"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
    "id": "music-box:2026-12-04:emancipator",
    "date": "2026-12-04",
    "venue": "Music Box",
@@ -1381,6 +1396,29 @@
    "venue_url": "https://theholdingcompanyob.com/"
   },
   {
+   "id": "the-kensington-club:2026-12-05:deadly-dispute",
+   "date": "2026-12-05",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Deadly Dispute",
+    "Strega 13",
+    "Brighton Street Bullies"
+   ],
+   "artists": [
+    {
+     "name": "Deadly Dispute"
+    },
+    {
+     "name": "Strega 13"
+    },
+    {
+     "name": "Brighton Street Bullies"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
    "id": "the-observatory-north-park:2026-12-05:eres-emo",
    "date": "2026-12-05",
    "venue": "The Observatory North Park",
@@ -1535,6 +1573,27 @@
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
+  },
+  {
+   "id": "soda-bar:2026-12-06:starsign",
+   "date": "2026-12-06",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Starsign",
+    "Pocket Change"
+   ],
+   "artists": [
+    {
+     "name": "Starsign",
+     "mbid": "dd744aea-1bba-40bb-868f-406c04647dea"
+    },
+    {
+     "name": "Pocket Change",
+     "mbid": "6ffd653b-621a-4c70-b8e5-725b222a751e"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
   },
   {
    "id": "the-banshee:2026-12-06:cool-heat",
@@ -3695,6 +3754,29 @@
    "venue_url": "https://www.musicboxsd.com/"
   },
   {
+   "id": "quartyard:2026-12-20:assembly",
+   "date": "2026-12-20",
+   "venue": "Quartyard",
+   "city": "San Diego",
+   "performers": [
+    "ASSEMBLY",
+    "FOUR COLOR ZACK",
+    "MILES MEDINA"
+   ],
+   "artists": [
+    {
+     "name": "ASSEMBLY"
+    },
+    {
+     "name": "FOUR COLOR ZACK"
+    },
+    {
+     "name": "MILES MEDINA"
+    }
+   ],
+   "venue_url": "https://quartyardsd.com/"
+  },
+  {
    "id": "soda-bar:2026-12-20:milk-bone",
    "date": "2026-12-20",
    "venue": "Soda Bar",
@@ -5131,6 +5213,37 @@
     }
    ],
    "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "casbah:2027-01-09:m77",
+   "date": "2027-01-09",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "M77",
+    "Midnight Rivals",
+    "Stretcher Case M77",
+    "Midnight Rivals",
+    "Stretcher Case The Film Company"
+   ],
+   "artists": [
+    {
+     "name": "M77"
+    },
+    {
+     "name": "Midnight Rivals"
+    },
+    {
+     "name": "Stretcher Case M77"
+    },
+    {
+     "name": "Midnight Rivals"
+    },
+    {
+     "name": "Stretcher Case The Film Company"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
   },
   {
    "id": "the-magnolia:2027-01-09:dirt-road-the-jason-aldean-experience",
