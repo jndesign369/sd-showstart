@@ -1,202 +1,11 @@
 {
- "generated_at": "2026-11-29T14:12:33-08:00",
+ "generated_at": "2026-11-30T06:04:37-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "November 29, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-11-29:the-five-blind-boys-of-alabama",
-   "date": "2026-11-29",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "The Five Blind Boys of Alabama",
-    "The Blind Boys of Alabama",
-    "Shemekia Copeland"
-   ],
-   "artists": [
-    {
-     "name": "The Five Blind Boys of Alabama"
-    },
-    {
-     "name": "The Blind Boys of Alabama",
-     "mbid": "2f76bd85-ba19-4d80-9bb7-4555abe463c5",
-     "official_url": "http://www.blindboys.com/",
-     "listen_url": "https://open.spotify.com/artist/5TVL4FXEntBYZb3ujyt6fH",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Shemekia Copeland",
-     "mbid": "ed241876-0c9e-4af9-b8d6-2dc41d3e438f",
-     "official_url": "https://shemekiacopeland.com/",
-     "listen_url": "https://open.spotify.com/artist/4CNjyWtO59j6Ih6S0n73ee",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2026-11-29:dwarves",
-   "date": "2026-11-29",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Dwarves",
-    "Big Attitude",
-    "Drunkin Punkin Idiots"
-   ],
-   "artists": [
-    {
-     "name": "Dwarves",
-     "mbid": "762e1e6d-ba12-4946-b8ee-dfa0cf9a2655",
-     "official_url": "http://thedwarves.com/",
-     "listen_url": "https://thedwarves.bandcamp.com/track/passing-me-by",
-     "listen_service": "Bandcamp",
-     "listen_title": "Passing Me By"
-    },
-    {
-     "name": "Big Attitude"
-    },
-    {
-     "name": "Drunkin Punkin Idiots"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-11-29:still-thankful-jazz-festival",
-   "date": "2026-11-29",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Still Thankful Jazz Festival"
-   ],
-   "artists": [
-    {
-     "name": "Still Thankful Jazz Festival"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "soma:2026-11-29:surely-tempo",
-   "date": "2026-11-29",
-   "venue": "SOMA",
-   "city": "San Diego",
-   "performers": [
-    "Surely Tempo"
-   ],
-   "artists": [
-    {
-     "name": "Surely Tempo",
-     "mbid": "f8d300ad-e5ba-41bb-984d-572af12d36f0",
-     "listen_url": "https://open.spotify.com/artist/70zssbn2dycY2RzSGLbWGQ",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://www.somasandiego.com/"
-  },
-  {
-   "id": "soda-bar:2026-11-29:spanish-love-songs",
-   "date": "2026-11-29",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Spanish Love Songs"
-   ],
-   "artists": [
-    {
-     "name": "Spanish Love Songs",
-     "mbid": "5c9dd772-a38f-4873-baa8-4b5d9dff3990",
-     "official_url": "https://www.spanishlovesongs.com/",
-     "listen_url": "https://spanishlovesongs.bandcamp.com/track/i-miss-you-doom-and-gloom",
-     "listen_service": "Bandcamp",
-     "listen_title": "I Miss You (Doom and Gloom)"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-11-29:cruelties",
-   "date": "2026-11-29",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Cruelties",
-    "Volta Lust",
-    "VCR Monster"
-   ],
-   "artists": [
-    {
-     "name": "Cruelties",
-     "mbid": "f9d440ca-fbf2-48cf-8b18-320cd0f60e46",
-     "official_url": "http://www.variouscruelties.com/"
-    },
-    {
-     "name": "Volta Lust"
-    },
-    {
-     "name": "VCR Monster"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2026-11-29:the-function-vol-006",
-   "date": "2026-11-29",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "THE FUNCTION Vol. 006"
-   ],
-   "artists": [
-    {
-     "name": "THE FUNCTION Vol. 006"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-11-29:vinyl-wednesday",
-   "date": "2026-11-29",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Vinyl Wednesday"
-   ],
-   "artists": [
-    {
-     "name": "Vinyl Wednesday"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "whistle-stop:2026-11-29:gary-wilson",
-   "date": "2026-11-29",
-   "venue": "Whistle Stop",
-   "city": "San Diego",
-   "performers": [
-    "Gary Wilson",
-    "Fountain Plaza"
-   ],
-   "artists": [
-    {
-     "name": "Gary Wilson",
-     "mbid": "90089f6c-419c-486d-a293-7463dc877f68",
-     "official_url": "http://www.sixpointfour.com/",
-     "listen_url": "https://garywilsonmusic.bandcamp.com/track/lisa-wants-to-talk-to-you",
-     "listen_service": "Bandcamp",
-     "listen_title": "Lisa Wants To Talk To You"
-    },
-    {
-     "name": "Fountain Plaza"
-    }
-   ],
-   "venue_url": "https://whistlestopbar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-11-30:the-james-hunter-six",
    "date": "2026-11-30",
@@ -5228,7 +5037,8 @@
    ],
    "artists": [
     {
-     "name": "M77"
+     "name": "M77",
+     "mbid": "b11487c5-c543-4295-8746-4a7ec62348d0"
     },
     {
      "name": "Midnight Rivals"
@@ -13023,9 +12833,9 @@
      "name": "Uncle Strut",
      "mbid": "a51ed7ca-783a-4992-9a80-543676e3edd5",
      "official_url": "https://unclestrut.com/",
-     "listen_url": "https://unclestrut.bandcamp.com/track/another-yesterday",
+     "listen_url": "https://unclestrut.bandcamp.com/track/aint-coming-back",
      "listen_service": "Bandcamp",
-     "listen_title": "Another Yesterday"
+     "listen_title": "Ain't Coming Back"
     }
    ],
    "venue_url": "https://thebansheebar.com/"

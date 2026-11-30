@@ -488747,6 +488747,69 @@
         "end-area": null,
         "id": "dd744aea-1bba-40bb-868f-406c04647dea"
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"M77\\\"\"}": {
+      "fetched_at": "2026-11-30T14:04:37.956112+00:00",
+      "data": {
+        "created": "2026-11-30T14:06:47.231Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "b11487c5-c543-4295-8746-4a7ec62348d0",
+            "score": 100,
+            "name": "M77",
+            "sort-name": "M77",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/b11487c5-c543-4295-8746-4a7ec62348d0?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-11-30T14:04:37.956112+00:00",
+      "data": {
+        "type": null,
+        "isnis": [],
+        "country": null,
+        "end-area": null,
+        "gender-id": null,
+        "sort-name": "M77",
+        "area": null,
+        "gender": null,
+        "name": "M77",
+        "ipis": [],
+        "begin-area": null,
+        "relations": [
+          {
+            "url": {
+              "resource": "https://www.discogs.com/artist/6559309",
+              "id": "6b3b7e87-1e93-408d-8c88-96c5a7bd53f4"
+            },
+            "target-credit": "",
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "attribute-ids": {},
+            "type": "discogs",
+            "source-credit": "",
+            "attribute-values": {},
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-type": "url",
+            "direction": "forward",
+            "end": null
+          }
+        ],
+        "life-span": {
+          "ended": false,
+          "begin": null,
+          "end": null
+        },
+        "id": "b11487c5-c543-4295-8746-4a7ec62348d0",
+        "type-id": null,
+        "disambiguation": ""
+      }
     }
   }
 }
