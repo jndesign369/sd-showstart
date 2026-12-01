@@ -3515,7 +3515,7 @@
       "reason": null
     },
     "https://moonhooch.bandcamp.com/": {
-      "checked_at": "2026-11-24T02:25:41.549327+00:00",
+      "checked_at": "2026-12-01T06:06:00.682699+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://moonhooch.bandcamp.com/track/one-planet",
@@ -3797,6 +3797,28 @@
         "listen_service": "Bandcamp",
         "listen_title": "Brand New Paper",
         "release_url": "https://peteypablomusic.bandcamp.com/album/keep-on-goin"
+      },
+      "reason": null
+    },
+    "https://frontlineassemblyband.bandcamp.com/": {
+      "checked_at": "2026-12-01T06:06:00.682699+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://frontlineassemblyband.bandcamp.com/track/justify-my-love-digital-copy-only",
+        "listen_service": "Bandcamp",
+        "listen_title": "Justify My Love (Digital Copy Only)",
+        "release_url": "https://frontlineassemblyband.bandcamp.com/track/justify-my-love-digital-copy-only"
+      },
+      "reason": null
+    },
+    "https://fullxstrength.bandcamp.com/": {
+      "checked_at": "2026-12-01T06:06:00.682699+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://fullxstrength.bandcamp.com/track/intro-clarity-of-mind",
+        "listen_service": "Bandcamp",
+        "listen_title": "Intro / Clarity Of Mind",
+        "release_url": "https://fullxstrength.bandcamp.com/album/promo-2016"
       },
       "reason": null
     }
