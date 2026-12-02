@@ -1,158 +1,11 @@
 {
- "generated_at": "2026-11-30T21:56:36-08:00",
+ "generated_at": "2026-12-02T05:09:54-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "November 29, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-11-30:the-james-hunter-six",
-   "date": "2026-11-30",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "The James Hunter Six",
-    "Dove"
-   ],
-   "artists": [
-    {
-     "name": "The James Hunter Six",
-     "mbid": "fb424cbe-e145-4d0f-a365-1872f6b4cd51",
-     "official_url": "https://www.jameshuntermusic.com/",
-     "listen_url": "https://jameshuntersix.bandcamp.com/track/two-birds-one-stone",
-     "listen_service": "Bandcamp",
-     "listen_title": "Two Birds One Stone"
-    },
-    {
-     "name": "Dove",
-     "mbid": "5b1f10ab-6180-4479-b5c9-4c12b0551d3e",
-     "listen_url": "https://silverdove.bandcamp.com/track/hope",
-     "listen_service": "Bandcamp",
-     "listen_title": "hope"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2026-11-30:fancy-faces",
-   "date": "2026-11-30",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Fancy Faces",
-    "Desire 4",
-    "Julia Bhatt"
-   ],
-   "artists": [
-    {
-     "name": "Fancy Faces"
-    },
-    {
-     "name": "Desire 4"
-    },
-    {
-     "name": "Julia Bhatt"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "viejas-arena:2026-11-30:jonas-brothers",
-   "date": "2026-11-30",
-   "venue": "Viejas Arena",
-   "city": "San Diego",
-   "performers": [
-    "Jonas Brothers",
-    "Magnus Ferrell",
-    "Deleasa"
-   ],
-   "artists": [
-    {
-     "name": "Jonas Brothers",
-     "mbid": "6e019bc6-5c23-4935-94f0-4a896631d846",
-     "official_url": "https://jonasbrothers.com/",
-     "listen_url": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Magnus Ferrell",
-     "mbid": "0d8d8a94-9865-44bf-b3af-2361bb1c321e",
-     "official_url": "https://www.magnusferrell.com/",
-     "listen_url": "https://open.spotify.com/artist/5CljSCTqoS1Yu0tNJZJcKe",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Deleasa",
-     "mbid": "2722be69-925d-4898-9ace-487238bc5f3e",
-     "official_url": "https://www.deleasa.com/"
-    }
-   ],
-   "venue_url": "https://as.sdsu.edu/viejas_arena/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-01:lau-noah-adam-neely",
-   "date": "2026-12-01",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "LAU NOAH & ADAM NEELY"
-   ],
-   "artists": [
-    {
-     "name": "LAU NOAH & ADAM NEELY"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-01:doc-hammer",
-   "date": "2026-12-01",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Doc Hammer",
-    "Once Loved",
-    "The Brothers Grim"
-   ],
-   "artists": [
-    {
-     "name": "Doc Hammer",
-     "mbid": "c7358e11-906d-438b-9338-f48a2562994f"
-    },
-    {
-     "name": "Once Loved"
-    },
-    {
-     "name": "The Brothers Grim"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-01:fieldrush",
-   "date": "2026-12-01",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Fieldrush",
-    "Bed Bug Guru",
-    "Loitering - Presented by SDS"
-   ],
-   "artists": [
-    {
-     "name": "Fieldrush"
-    },
-    {
-     "name": "Bed Bug Guru",
-     "mbid": "376b5afc-c429-4507-ba40-1dc05b7c7449"
-    },
-    {
-     "name": "Loitering - Presented by SDS"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-02:squirrel-nut-zippers",
    "date": "2026-12-02",
@@ -7650,9 +7503,9 @@
     {
      "name": "My Upside Down",
      "mbid": "8d519ad6-2717-4167-8204-f407af786954",
-     "listen_url": "https://myupsidedown5.bandcamp.com/track/where-your-heart-belongs",
+     "listen_url": "https://myupsidedown5.bandcamp.com/track/im-living-youre-dying",
      "listen_service": "Bandcamp",
-     "listen_title": "Where Your Heart Belongs"
+     "listen_title": "I'm Living, You're Dying"
     },
     {
      "name": "Meghan Curtin"
