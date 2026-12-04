@@ -96539,9 +96539,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"House for the Houseless\\\"\"}": {
-      "fetched_at": "2026-11-04T20:58:18+00:00",
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
       "data": {
-        "created": "2026-11-04T20:58:22.949Z",
+        "created": "2026-12-04T22:39:29.272Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -97598,9 +97598,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Palms\\\"\"}": {
-      "fetched_at": "2026-11-04T20:58:18+00:00",
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
       "data": {
-        "created": "2026-11-04T20:58:41.931Z",
+        "created": "2026-12-04T22:40:00.176Z",
         "count": 6,
         "offset": 0,
         "artists": [
@@ -97730,190 +97730,190 @@
       }
     },
     "/artist/34c05add-ea89-4fdc-8f81-eae6ea08fc30?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-04T20:58:18+00:00",
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
       "data": {
-        "sort-name": "The Palms",
-        "name": "The Palms",
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "country": "US",
+        "begin-area": {
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+          "type-id": null,
+          "name": "Los Angeles",
+          "type": null,
+          "disambiguation": "",
+          "sort-name": "Los Angeles"
+        },
+        "area": {
+          "name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type": null,
+          "disambiguation": "",
+          "type-id": null,
+          "sort-name": "United States",
+          "iso-3166-1-codes": [
+            "US"
+          ]
+        },
+        "id": "34c05add-ea89-4fdc-8f81-eae6ea08fc30",
+        "disambiguation": "US psychedelic pop band",
+        "end-area": null,
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "gender": null,
         "relations": [
           {
-            "attributes": [],
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-ids": {},
             "type": "free streaming",
-            "ended": false,
-            "end": null,
-            "target-credit": "",
-            "attribute-values": {},
-            "direction": "forward",
             "url": {
               "resource": "https://open.spotify.com/artist/1zVGInzEij1qk9ZlMlOC2X",
               "id": "d2868b3e-36ef-4800-9b21-bcf3e397187e"
             },
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null
-          },
-          {
             "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url",
-            "url": {
-              "id": "dafc5947-18b7-4c18-ba84-4b1eb7db2478",
-              "resource": "http://www.thepalmsmusic.com/"
-            },
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
+            "target-type": "url",
             "end": null,
             "ended": false,
-            "type": "official homepage",
-            "attributes": [],
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15"
-          },
-          {
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null,
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attributes": [],
-            "type": "social network",
-            "end": null,
-            "ended": false,
-            "direction": "forward",
             "target-credit": "",
             "attribute-values": {},
-            "url": {
-              "resource": "https://twitter.com/thepalmsmusic",
-              "id": "f99b304c-35b7-4ca5-973f-426a7d990b3d"
-            }
-          },
-          {
-            "type": "social network",
-            "attributes": [],
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "url": {
-              "id": "9930b0a6-db0b-46f8-8bd5-f2ff0b347e6e",
-              "resource": "https://www.facebook.com/ThePalmsMusicLA"
-            },
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
-            "ended": false,
-            "end": null,
             "source-credit": "",
-            "target-type": "url",
-            "begin": null,
-            "attribute-ids": {}
-          },
-          {
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url",
-            "url": {
-              "id": "b4cd5707-c4e2-456d-9a42-ac8275a61008",
-              "resource": "https://www.instagram.com/thepalmsmusic/"
-            },
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
-            "ended": false,
-            "end": null,
-            "type": "social network",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attributes": []
           },
           {
-            "ended": false,
-            "end": null,
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
-            "url": {
-              "id": "56b31fa8-08a2-43c5-aa72-01c9b1714d9f",
-              "resource": "https://soundcloud.com/thepalmsmusic"
-            },
             "attributes": [],
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "type": "soundcloud",
-            "attribute-ids": {},
-            "begin": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward",
             "target-type": "url",
-            "source-credit": ""
+            "end": null,
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "url": {
+              "resource": "http://www.thepalmsmusic.com/",
+              "id": "dafc5947-18b7-4c18-ba84-4b1eb7db2478"
+            },
+            "begin": null,
+            "attribute-ids": {},
+            "type": "official homepage"
           },
           {
-            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "begin": null,
-            "target-type": "url",
+            "url": {
+              "id": "f99b304c-35b7-4ca5-973f-426a7d990b3d",
+              "resource": "https://twitter.com/thepalmsmusic"
+            },
+            "type": "social network",
+            "attribute-ids": {},
             "source-credit": "",
+            "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false,
+            "target-type": "url",
+            "end": null,
+            "direction": "forward"
+          },
+          {
+            "ended": false,
+            "target-type": "url",
+            "end": null,
+            "direction": "forward",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {},
+            "type": "social network",
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "url": {
+              "id": "9930b0a6-db0b-46f8-8bd5-f2ff0b347e6e",
+              "resource": "https://www.facebook.com/ThePalmsMusicLA"
+            }
+          },
+          {
             "ended": false,
             "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "source-credit": "",
+            "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "type": "social network",
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "url": {
+              "id": "b4cd5707-c4e2-456d-9a42-ac8275a61008",
+              "resource": "https://www.instagram.com/thepalmsmusic/"
+            }
+          },
+          {
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "begin": null,
+            "url": {
+              "resource": "https://soundcloud.com/thepalmsmusic",
+              "id": "56b31fa8-08a2-43c5-aa72-01c9b1714d9f"
+            },
+            "type": "soundcloud",
+            "attribute-ids": {},
+            "attributes": [],
+            "source-credit": "",
             "attribute-values": {},
             "target-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "end": null,
+            "direction": "forward"
+          },
+          {
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false,
             "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "url": {
               "resource": "https://tidal.com/artist/3908319",
               "id": "5c64f6b4-e3e0-4e11-9569-9eb650a36790"
             },
-            "attributes": [],
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "attribute-ids": {},
             "type": "streaming"
           },
           {
-            "end": null,
             "ended": false,
+            "target-type": "url",
+            "end": null,
+            "direction": "forward",
+            "source-credit": "",
+            "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "type": "youtube",
+            "attribute-ids": {},
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "begin": null,
             "url": {
               "id": "dc92497c-978c-4093-98c7-0fa0b6103bfe",
               "resource": "https://www.youtube.com/channel/UCSZigtTkGXQbh5PpZrDb8Dw"
-            },
-            "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
-            "attributes": [],
-            "type": "youtube",
-            "attribute-ids": {},
-            "begin": null,
-            "target-type": "url",
-            "source-credit": ""
+            }
           }
         ],
-        "gender": null,
-        "begin-area": {
-          "name": "Los Angeles",
-          "sort-name": "Los Angeles",
-          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
-          "type": null,
-          "disambiguation": "",
-          "type-id": null
-        },
-        "isnis": [],
-        "ipis": [],
-        "disambiguation": "US psychedelic pop band",
+        "sort-name": "The Palms",
+        "name": "The Palms",
         "gender-id": null,
-        "area": {
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "disambiguation": "",
-          "type": null,
-          "type-id": null,
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "sort-name": "United States",
-          "name": "United States"
-        },
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "end-area": null,
-        "life-span": {
-          "begin": null,
-          "ended": false,
-          "end": null
-        },
-        "id": "34c05add-ea89-4fdc-8f81-eae6ea08fc30",
-        "country": "US",
-        "type": "Group"
+        "type": "Group",
+        "isnis": [],
+        "ipis": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"crayon\\\"\"}": {
@@ -513467,6 +513467,1595 @@
         },
         "country": "US",
         "isnis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Store Closed\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:29.393Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"QWOS\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:35.591Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Stretcher Case\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:35.716Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"the Film Company\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:36.840Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Generacion Suicida\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:43.014Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "d02aedd9-afd1-441e-9247-df6c38d92781",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Generación Suicida",
+            "sort-name": "Generación Suicida",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Los Angeles",
+              "sort-name": "Los Angeles",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "punk band from Los Angeles",
+            "isnis": [
+              "0000000470142821"
+            ],
+            "life-span": {
+              "begin": "2010",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "punk"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/d02aedd9-afd1-441e-9247-df6c38d92781?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "gender": null,
+        "end-area": null,
+        "isnis": [
+          "0000000470142821"
+        ],
+        "area": {
+          "sort-name": "United States",
+          "type": null,
+          "disambiguation": "",
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "type-id": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "name": "United States"
+        },
+        "disambiguation": "punk band from Los Angeles",
+        "type": "Group",
+        "country": "US",
+        "id": "d02aedd9-afd1-441e-9247-df6c38d92781",
+        "gender-id": null,
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "relations": [
+          {
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "resource": "https://generacionsuicida.bandcamp.com/",
+              "id": "b0d0639b-d34f-4ec2-95a7-fea72ee6125a"
+            },
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": "",
+            "source-credit": "",
+            "type": "bandcamp",
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attributes": []
+          },
+          {
+            "begin": null,
+            "source-credit": "",
+            "type": "discography page",
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "ed94a733-a297-46aa-a327-9366ea9a68ab",
+              "resource": "https://www.pirate-punk.net/groupe-musique-punk/?band=Generacion%20Suicida"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f"
+          },
+          {
+            "begin": null,
+            "source-credit": "",
+            "type": "discogs",
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.discogs.com/artist/2673610",
+              "id": "267b198d-f7a1-4b1d-88d7-bf29c936efa2"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4"
+          },
+          {
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "other databases",
+            "target-credit": "",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-values": {},
+            "url": {
+              "id": "0988e1c4-2870-4b51-9b12-cc6daf3ab4e5",
+              "resource": "https://rateyourmusic.com/artist/generacion_suicida"
+            },
+            "direction": "forward",
+            "ended": false
+          },
+          {
+            "target-credit": "",
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.setlist.fm/setlists/generacion-suicida-6bdb5696.html",
+              "id": "df13837f-fc90-4e6c-8173-11ba8297c599"
+            },
+            "direction": "forward",
+            "ended": false,
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "setlistfm"
+          },
+          {
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "e49674f5-8759-4778-9850-383c25b7d349",
+              "resource": "https://www.facebook.com/generacionsuicidaLA"
+            },
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "type": "social network",
+            "source-credit": "",
+            "begin": null,
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": []
+          }
+        ],
+        "name": "Generación Suicida",
+        "ipis": [],
+        "life-span": {
+          "begin": "2010",
+          "end": null,
+          "ended": false
+        },
+        "begin-area": {
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+          "type-id": null,
+          "disambiguation": "",
+          "type": null,
+          "sort-name": "Los Angeles",
+          "name": "Los Angeles"
+        },
+        "sort-name": "Generación Suicida"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Chicano Mosh\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:44.236Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "9e33eee9-10a9-48e6-82a3-2884054252ee",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Chicano Mosh",
+            "sort-name": "Chicano Mosh",
+            "area": {
+              "id": "ce8f33df-0bff-4a3e-af9d-0008a770f5b4",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Corona",
+              "sort-name": "Corona",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/9e33eee9-10a9-48e6-82a3-2884054252ee?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "name": "Chicano Mosh",
+        "country": "US",
+        "id": "9e33eee9-10a9-48e6-82a3-2884054252ee",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "gender-id": null,
+        "relations": [
+          {
+            "target-credit": "",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "url": {
+              "resource": "https://open.spotify.com/artist/4RIImSRCx5YFw0pjGoZdhw",
+              "id": "07122d56-3b53-4103-9076-f3aae1c8d610"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward",
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "free streaming",
+            "source-credit": ""
+          }
+        ],
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": null
+        },
+        "ipis": [],
+        "begin-area": null,
+        "sort-name": "Chicano Mosh",
+        "isnis": [],
+        "gender": null,
+        "end-area": null,
+        "area": {
+          "id": "ce8f33df-0bff-4a3e-af9d-0008a770f5b4",
+          "disambiguation": "",
+          "type": null,
+          "sort-name": "Corona",
+          "type-id": null,
+          "name": "Corona"
+        },
+        "disambiguation": "",
+        "type": "Group"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Computer Kill x Future Nobodies\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:51.533Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Said The Sky\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:51.652Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "8187cde0-bc0d-4669-b435-2664c2f5cab1",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Said the Sky",
+            "sort-name": "Said the Sky",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "fc1aee9a-f1a8-45dc-8820-af6b5d7f7450",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Denver",
+              "sort-name": "Denver",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "US | EDM",
+            "ipis": [
+              "00742613063"
+            ],
+            "isnis": [
+              "0000000466117519"
+            ],
+            "life-span": {
+              "begin": "1993-05-12",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Christensen, Trevor",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "Trevor Christensen",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "electronic"
+              },
+              {
+                "count": 1,
+                "name": "dance"
+              },
+              {
+                "count": 1,
+                "name": "edm"
+              },
+              {
+                "count": 2,
+                "name": "melodic dubstep"
+              },
+              {
+                "count": 1,
+                "name": "future bass"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/8187cde0-bc0d-4669-b435-2664c2f5cab1?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "disambiguation": "US | EDM",
+        "type": "Person",
+        "area": {
+          "disambiguation": "",
+          "sort-name": "United States",
+          "type": null,
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null,
+          "name": "United States"
+        },
+        "isnis": [
+          "0000000466117519"
+        ],
+        "end-area": null,
+        "gender": "Male",
+        "ipis": [
+          "00742613063"
+        ],
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "1993-05-12"
+        },
+        "sort-name": "Said the Sky",
+        "begin-area": {
+          "type-id": null,
+          "type": null,
+          "disambiguation": "",
+          "sort-name": "Denver",
+          "id": "fc1aee9a-f1a8-45dc-8820-af6b5d7f7450",
+          "name": "Denver"
+        },
+        "name": "Said the Sky",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "relations": [
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "allmusic",
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "url": {
+              "id": "e34ca0c1-c93f-4b46-93da-e7d64f9d9602",
+              "resource": "https://www.allmusic.com/artist/mn0003610395"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward"
+          },
+          {
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "60f7fdf1-9b43-4bdf-8f5e-2e44afce9325",
+              "resource": "https://saidthesky.bandcamp.com/"
+            },
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": "",
+            "source-credit": "",
+            "type": "bandcamp",
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attributes": []
+          },
+          {
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": [],
+            "type": "bandsintown",
+            "source-credit": "",
+            "begin": null,
+            "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "666d0c14-af49-4fc6-822f-20d51ea8b5fc",
+              "resource": "https://www.bandsintown.com/a/8946107"
+            },
+            "attribute-values": {}
+          },
+          {
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "discogs",
+            "target-credit": "",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.discogs.com/artist/3798445",
+              "id": "3f8ede59-a188-458d-8b59-5c7787506504"
+            },
+            "direction": "forward",
+            "ended": false
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "free streaming",
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "url": {
+              "id": "610e4d65-c46c-4436-83e1-dffeaee83582",
+              "resource": "https://open.spotify.com/artist/4LZ4De2MoO3lP6QaNCfvcu"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward"
+          },
+          {
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "source-credit": "",
+            "type": "free streaming",
+            "begin": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.deezer.com/artist/5963174",
+              "id": "7789c045-23ed-423f-a6ed-07d20fe81bc0"
+            }
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "last.fm",
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "url": {
+              "resource": "https://www.last.fm/music/Said+The+Sky",
+              "id": "316a69cb-78be-407e-ba32-e85b9c34ac84"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward"
+          },
+          {
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "resource": "http://www.saidthesky.com/",
+              "id": "7eaf422d-1475-4864-b798-40f95d055125"
+            },
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "target-credit": "",
+            "source-credit": "",
+            "type": "official homepage",
+            "begin": null,
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": []
+          },
+          {
+            "attribute-values": {},
+            "url": {
+              "resource": "https://itunes.apple.com/artist/id867638609",
+              "id": "e638b9d8-9dc0-4b92-bac8-b6182eaa881f"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "begin": null,
+            "source-credit": "",
+            "type": "purchase for download",
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {}
+          },
+          {
+            "attribute-values": {},
+            "url": {
+              "resource": "https://open.qobuz.com/artist/2197900",
+              "id": "2a056948-5fa1-42ec-9a11-02521300b85c"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "begin": null,
+            "source-credit": "",
+            "type": "purchase for download",
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {}
+          },
+          {
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "4c89b804-5584-4dca-8822-8a4a564ca171",
+              "resource": "https://www.beatport.com/artist/said-the-sky/416617"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": [],
+            "type": "purchase for download",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://twitter.com/SaidTheSky",
+              "id": "6d56dd57-1f87-41f2-968c-9fc2c30803cb"
+            },
+            "direction": "forward",
+            "ended": false,
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "social network"
+          },
+          {
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "source-credit": "",
+            "type": "social network",
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "c863ffdf-7e2b-4e0c-8f09-b3035d1dfa62",
+              "resource": "https://www.facebook.com/saidthesky"
+            }
+          },
+          {
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.songkick.com/artists/2312788",
+              "id": "edde8886-f479-42e2-aeb9-f5c7b60afa11"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "songkick",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "ca096b0d-a172-4f46-ac58-791856f7d6cc",
+              "resource": "https://soundcloud.com/said-the-sky"
+            },
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "source-credit": "",
+            "type": "soundcloud",
+            "begin": null
+          },
+          {
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "28ede4e0-1ad4-4d14-b97d-c9c0e417e491",
+              "resource": "https://music.apple.com/us/artist/867638609"
+            },
+            "attribute-values": {},
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-credit": "",
+            "type": "streaming",
+            "source-credit": "",
+            "begin": null,
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": []
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "type": "streaming",
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "resource": "https://open.qobuz.com/artist/2197900",
+              "id": "2a056948-5fa1-42ec-9a11-02521300b85c"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward"
+          },
+          {
+            "source-credit": "",
+            "type": "streaming",
+            "begin": null,
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "0935b182-5201-4f00-9d09-4cfaae8a7eb9",
+              "resource": "https://tidal.com/artist/5782572"
+            },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-credit": ""
+          },
+          {
+            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "resource": "https://tidal.com/artist/82400559",
+              "id": "dee16cf8-be3b-44cf-9ba0-3c74cbe216cc"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward",
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "streaming",
+            "source-credit": ""
+          },
+          {
+            "begin": null,
+            "source-credit": "",
+            "type": "wikidata",
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "d8aa1a34-7b66-4db8-ad81-e364efb37f6a",
+              "resource": "https://www.wikidata.org/wiki/Q27956386"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698"
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "youtube",
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "url": {
+              "resource": "https://www.youtube.com/channel/UCCuZs2fDej-bbJDTt5YoQLg",
+              "id": "03c15b01-2d73-48e8-9c0b-8c98a9c8c7ed"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward"
+          },
+          {
+            "begin": null,
+            "source-credit": "",
+            "type": "youtube music",
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://music.youtube.com/channel/UCoGiAD7-EA1Ij5Hcq920Gnw",
+              "id": "4528c485-55ea-484e-913d-1a81fc5dc537"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4"
+          }
+        ],
+        "country": "US",
+        "id": "8187cde0-bc0d-4669-b435-2664c2f5cab1"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Lennon Stella\\\"\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "created": "2026-12-04T22:39:58.951Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "b7179522-d90d-4b02-8082-af4e3589f337",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+            "name": "Lennon Stella",
+            "sort-name": "Stella, Lennon",
+            "gender": "female",
+            "country": "CA",
+            "area": {
+              "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Canada",
+              "sort-name": "Canada",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "39783294-2224-427c-b0dc-65c6e8f03a67",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Oshawa",
+              "sort-name": "Oshawa",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "ipis": [
+              "00756779674"
+            ],
+            "life-span": {
+              "begin": "1999-08-13",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "rock"
+              },
+              {
+                "count": 1,
+                "name": "pop"
+              },
+              {
+                "count": 1,
+                "name": "alternative rock"
+              },
+              {
+                "count": 1,
+                "name": "indie rock"
+              },
+              {
+                "count": 1,
+                "name": "indie pop"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/b7179522-d90d-4b02-8082-af4e3589f337?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-04T22:39:23.765304+00:00",
+      "data": {
+        "sort-name": "Stella, Lennon",
+        "gender": "Female",
+        "id": "b7179522-d90d-4b02-8082-af4e3589f337",
+        "isnis": [],
+        "ipis": [
+          "00756779674"
+        ],
+        "relations": [
+          {
+            "source-credit": "",
+            "type": "allmusic",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "begin": null,
+            "url": {
+              "resource": "https://www.allmusic.com/artist/mn0003024972",
+              "id": "dc8dcd29-733a-4705-80f1-a98ea77c3634"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null
+          },
+          {
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "bandsintown",
+            "source-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+            "url": {
+              "id": "aa5a2336-9e67-4169-8ea9-315f9726cebf",
+              "resource": "https://www.bandsintown.com/a/6044768"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null
+          },
+          {
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "discogs",
+            "begin": null,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "2afa7664-8c68-4469-8d34-ddcab85e70ea",
+              "resource": "https://www.discogs.com/artist/3058222"
+            },
+            "end": null,
+            "attribute-ids": {},
+            "attributes": []
+          },
+          {
+            "begin": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "free streaming",
+            "source-credit": "",
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "url": {
+              "id": "d52fbf99-4b62-4798-af29-7aa1c0f34845",
+              "resource": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
+            }
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "begin": null,
+            "type": "free streaming",
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false,
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "id": "7008a12a-2b20-4eef-b885-6ad643232e31",
+              "resource": "https://www.deezer.com/artist/4438241"
+            }
+          },
+          {
+            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
+            "begin": null,
+            "target-type": "url",
+            "direction": "forward",
+            "ended": false,
+            "source-credit": "",
+            "type": "IMDb",
+            "target-credit": "",
+            "attribute-values": {},
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "url": {
+              "resource": "https://www.imdb.com/name/nm5204345/",
+              "id": "63c5bce3-a7b3-4a8a-a657-2d627e2fbd75"
+            }
+          },
+          {
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "last.fm",
+            "source-credit": "",
+            "begin": null,
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "01b2e589-d897-4a16-a2a1-2e2b85c2fd7e",
+              "resource": "https://www.last.fm/music/Lennon+Stella"
+            },
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {}
+          },
+          {
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "lyrics",
+            "source-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward",
+            "begin": null,
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "url": {
+              "resource": "https://genius.com/artists/Lennon-stella",
+              "id": "dd805b71-fec8-4898-890d-3970e3d37a5c"
+            },
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "begin": null,
+            "source-credit": "",
+            "type": "lyrics",
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false,
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "resource": "https://www.musixmatch.com/artist/Lennon-Stella",
+              "id": "227250e9-62b3-4e50-8ba0-7ed9f3657415"
+            }
+          },
+          {
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "begin": null,
+            "target-type": "url",
+            "direction": "forward",
+            "ended": false,
+            "source-credit": "",
+            "type": "official homepage",
+            "target-credit": "",
+            "attribute-values": {},
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "url": {
+              "id": "d1744894-4428-4f32-ae0f-2fe1c43b5579",
+              "resource": "https://www.lennonstella.com/"
+            }
+          },
+          {
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "url": {
+              "resource": "http://id.loc.gov/authorities/names/no2014002675",
+              "id": "133fdedd-7c4d-47fe-b355-a3ed0813c291"
+            },
+            "begin": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-type": "url",
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "attribute-values": {},
+            "source-credit": "",
+            "type": "other databases"
+          },
+          {
+            "url": {
+              "id": "80ddf373-bd7d-44a5-ad45-de6de23160d4",
+              "resource": "https://imvdb.com/n/lennon-stella"
+            },
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null,
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "other databases",
+            "source-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward",
+            "begin": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "id": "d084b0d3-54cf-44e4-8ad8-6b6475aab718",
+              "resource": "https://rateyourmusic.com/artist/lennon_stella"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "other databases",
+            "source-credit": "",
+            "ended": false
+          },
+          {
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "url": {
+              "resource": "https://www.musik-sammler.de/artist/lennon-stella/",
+              "id": "e4de9102-2872-4b6a-be9a-29d0263cdc81"
+            },
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "begin": null,
+            "target-type": "url",
+            "direction": "forward",
+            "ended": false,
+            "type": "other databases",
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {}
+          },
+          {
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null,
+            "url": {
+              "resource": "https://www.whosampled.com/Lennon-Stella/",
+              "id": "8cc9a72e-c689-4fa4-b2c6-64df4521c692"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "begin": null,
+            "type": "other databases",
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false
+          },
+          {
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://www.worldcat.org/identities/lccn-no2014002675",
+              "id": "cb87505b-cb04-485b-a49d-0b947ae46a0d"
+            },
+            "begin": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "other databases"
+          },
+          {
+            "url": {
+              "resource": "https://itunes.apple.com/us/artist/id360635055",
+              "id": "53bbf12f-a3f3-4f2a-807f-7247819cf928"
+            },
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "ended": false,
+            "type": "purchase for download",
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "type": "purchase for download",
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": "",
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "url": {
+              "id": "5f195f51-32dd-420c-8ebc-d0269dd2bcf6",
+              "resource": "https://open.qobuz.com/artist/1049158"
+            }
+          },
+          {
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "purchase for download",
+            "begin": null,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://www.beatport.com/artist/lennon-stella/725859",
+              "id": "bb852840-4976-450a-9851-bad64c5de6fa"
+            },
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {}
+          },
+          {
+            "url": {
+              "id": "bf88e540-d1a7-41e8-8864-7e5a25021b94",
+              "resource": "https://secondhandsongs.com/artist/119202"
+            },
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "ended": false,
+            "target-credit": "",
+            "attribute-values": {},
+            "source-credit": "",
+            "type": "secondhandsongs",
+            "begin": null,
+            "type-id": "79c5b84d-a206-4f4c-9832-78c028c312c3",
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "url": {
+              "id": "b4728702-f928-42a8-af4e-f7a68602986a",
+              "resource": "https://www.setlist.fm/setlists/lennon-stella-4bdccb62.html"
+            },
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "source-credit": "",
+            "type": "setlistfm",
+            "attribute-values": {},
+            "target-credit": ""
+          },
+          {
+            "ended": false,
+            "type": "social network",
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "78d96a04-5eff-4787-a5ad-7ba080d3b757",
+              "resource": "https://twitter.com/lennonstella"
+            },
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {}
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "resource": "https://www.facebook.com/lennonstellaofficial",
+              "id": "c3cab3c3-57e7-42e9-90f5-2dde5d0cfa11"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "social network",
+            "source-credit": "",
+            "ended": false
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "type": "social network",
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false,
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "id": "b778bee1-9bac-427a-9a6d-30cb379c0c80",
+              "resource": "https://www.instagram.com/lennonstella/"
+            }
+          },
+          {
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "songkick",
+            "source-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward",
+            "begin": null,
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
+            "url": {
+              "resource": "https://www.songkick.com/artists/9725169",
+              "id": "20e40b34-7e0a-43c9-b2bd-cf438a7447a1"
+            },
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null
+          },
+          {
+            "url": {
+              "resource": "https://soundcloud.com/lennonstella",
+              "id": "402b000b-972b-4e12-bf14-d12096e02797"
+            },
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "attribute-values": {},
+            "source-credit": "",
+            "type": "soundcloud",
+            "begin": null,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://music.apple.com/ca/artist/360635055",
+              "id": "1dd3754c-20e2-461e-b09d-e9659182e9f0"
+            },
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "target-credit": "",
+            "attribute-values": {},
+            "source-credit": "",
+            "type": "streaming"
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "streaming",
+            "source-credit": "",
+            "ended": false,
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "resource": "https://music.apple.com/us/artist/360635055",
+              "id": "f5a5dc0f-783d-4810-a2cd-2d7cbedc980f"
+            }
+          },
+          {
+            "source-credit": "",
+            "type": "streaming",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "url": {
+              "resource": "https://open.qobuz.com/artist/1049158",
+              "id": "5f195f51-32dd-420c-8ebc-d0269dd2bcf6"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "resource": "https://tidal.com/artist/5929307",
+              "id": "40ac4f97-e020-4686-b7ec-a3d6186aeac7"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "streaming",
+            "ended": false
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "resource": "https://tidal.com/artist/84603158",
+              "id": "e5cddb30-2717-480f-aab6-52c7fc6c0334"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "source-credit": "",
+            "type": "streaming",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null,
+            "url": {
+              "resource": "http://viaf.org/viaf/305950001",
+              "id": "685661bd-eeb6-4095-b793-6129da4ae3e0"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "begin": null,
+            "type": "VIAF",
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "url": {
+              "id": "b4160289-c700-4c6b-94a5-4b25232951dc",
+              "resource": "https://www.wikidata.org/wiki/Q62871650"
+            },
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "wikidata",
+            "begin": null,
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "url": {
+              "id": "8609e1f0-8002-40fe-afc3-8d9ff34c206c",
+              "resource": "https://www.youtube.com/lennonstella"
+            },
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "youtube",
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward",
+            "begin": null,
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0"
+          }
+        ],
+        "begin-area": {
+          "type": null,
+          "sort-name": "Oshawa",
+          "disambiguation": "",
+          "id": "39783294-2224-427c-b0dc-65c6e8f03a67",
+          "name": "Oshawa",
+          "type-id": null
+        },
+        "life-span": {
+          "begin": "1999-08-13",
+          "ended": false,
+          "end": null
+        },
+        "end-area": null,
+        "name": "Lennon Stella",
+        "area": {
+          "disambiguation": "",
+          "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+          "sort-name": "Canada",
+          "type": null,
+          "name": "Canada",
+          "iso-3166-1-codes": [
+            "CA"
+          ],
+          "type-id": null
+        },
+        "type": "Person",
+        "disambiguation": "",
+        "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+        "country": "CA",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
       }
     }
   }
