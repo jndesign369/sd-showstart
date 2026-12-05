@@ -1042,7 +1042,7 @@
       "reason": null
     },
     "https://rubyhaunt.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://rubyhaunt.bandcamp.com/track/daystar",
@@ -1086,7 +1086,7 @@
       "reason": null
     },
     "https://melissacarper.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://melissacarper.bandcamp.com/track/borned-in-ya",
@@ -1141,7 +1141,7 @@
       "reason": null
     },
     "https://yunggravy1.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://yunggravy1.bandcamp.com/track/knockout",
@@ -1152,7 +1152,7 @@
       "reason": null
     },
     "https://thegrinns.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thegrinns.bandcamp.com/track/golden-hour",
@@ -1196,7 +1196,7 @@
       "reason": null
     },
     "https://thebobbylees.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thebobbylees.bandcamp.com/track/hot-cunt",
@@ -1229,7 +1229,7 @@
       "reason": null
     },
     "https://amigothedevil.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://amigothedevil.bandcamp.com/track/hanging-by-the-roots",
@@ -1251,7 +1251,7 @@
       "reason": null
     },
     "https://mashoutposse.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://mashoutposse.bandcamp.com/track/welcome-2-brooklyn-feat-maino",
@@ -1284,7 +1284,7 @@
       "reason": null
     },
     "https://davekoz.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://davekoz.bandcamp.com/track/medley-getaway-that-s-the-way-i-like-it",
@@ -4133,6 +4133,17 @@
         "listen_service": "Bandcamp",
         "listen_title": "Said The Sky, ILLENIUM, Heather Sommer - When The Light Breaks (Lost Version)",
         "release_url": "https://saidthesky.bandcamp.com/album/when-the-light-breaks-lost-version"
+      },
+      "reason": null
+    },
+    "https://buckmeek.bandcamp.com/": {
+      "checked_at": "2026-12-05T22:31:04.168735+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://buckmeek.bandcamp.com/track/under-the-bridge",
+        "listen_service": "Bandcamp",
+        "listen_title": "Under The Bridge",
+        "release_url": "https://buckmeek.bandcamp.com/album/under-the-bridge"
       },
       "reason": null
     }
