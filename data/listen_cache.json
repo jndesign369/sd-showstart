@@ -1350,7 +1350,7 @@
       "reason": null
     },
     "https://badcopbadcop.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://badcopbadcop.bandcamp.com/track/all-together-now",
@@ -1372,7 +1372,7 @@
       "reason": null
     },
     "https://faetooth.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://faetooth.bandcamp.com/track/iron-gate",
@@ -1383,7 +1383,7 @@
       "reason": null
     },
     "https://glixen.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://glixen.bandcamp.com/track/unwind",
@@ -1427,7 +1427,7 @@
       "reason": null
     },
     "https://cruecifer.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -1455,7 +1455,7 @@
       "reason": null
     },
     "https://mercymusic.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://mercymusic.bandcamp.com/track/desperate",
@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -1879,7 +1879,7 @@
       "reason": null
     },
     "https://rayburger.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2342,7 +2342,7 @@
       "reason": null
     },
     "https://worldsendgirlfriend.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -3432,7 +3432,7 @@
       "reason": null
     },
     "https://theteskeybrothers.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T12:21:44.007112+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
