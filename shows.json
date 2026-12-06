@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T04:17:19-08:00",
+ "generated_at": "2026-12-06T14:24:58-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 4, 2026"
+  "updated": "December 6, 2026"
  },
  "shows": [
   {
@@ -1410,6 +1410,24 @@
    "venue_url": "https://www.humphreysbackstagelive.com/"
   },
   {
+   "id": "lou-lou-s:2026-12-13:charlie-bereal",
+   "date": "2026-12-13",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "CHARLIE BEREAL"
+   ],
+   "artists": [
+    {
+     "name": "CHARLIE BEREAL",
+     "mbid": "31c159e8-bac3-4e4b-aa1e-4f4d269b9eee",
+     "listen_url": "https://open.spotify.com/artist/2uMEr7c0zWQrtoAzebTMsa",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
    "id": "music-box:2026-12-13:the-linda-lindas",
    "date": "2026-12-13",
    "venue": "Music Box",
@@ -2811,6 +2829,21 @@
    "venue_url": "https://www.thetowerbar.com/"
   },
   {
+   "id": "casbah:2026-12-24:exile-on-kettner-blvd",
+   "date": "2026-12-24",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Exile on Kettner Blvd."
+   ],
+   "artists": [
+    {
+     "name": "Exile on Kettner Blvd."
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
    "id": "humphreys-backstage-live:2026-12-25:merry-christmas-closed",
    "date": "2026-12-25",
    "venue": "Humphreys Backstage Live",
@@ -2963,6 +2996,21 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "humphreys-backstage-live:2026-12-27:home-for-the-holidays-jazz-jam",
+   "date": "2026-12-27",
+   "venue": "Humphreys Backstage Live",
+   "city": "San Diego",
+   "performers": [
+    "Home for the Holidays Jazz Jam"
+   ],
+   "artists": [
+    {
+     "name": "Home for the Holidays Jazz Jam"
+    }
+   ],
+   "venue_url": "https://www.humphreysbackstagelive.com/"
+  },
+  {
    "id": "soda-bar:2026-12-27:the-erasers",
    "date": "2026-12-27",
    "venue": "Soda Bar",
@@ -2987,28 +3035,24 @@
    "venue_url": "https://sodabarmusic.com/"
   },
   {
-   "id": "the-banshee:2026-12-27:horse-rider",
+   "id": "the-banshee:2026-12-27:store-closed",
    "date": "2026-12-27",
    "venue": "The Banshee",
    "city": "San Diego",
    "performers": [
-    "Horse Rider",
-    "Child Eater",
     "Store Closed",
-    "QWOS"
+    "Child Eater",
+    "Horse Rider and Quenten Wall of Sound"
    ],
    "artists": [
     {
-     "name": "Horse Rider"
+     "name": "Store Closed"
     },
     {
      "name": "Child Eater"
     },
     {
-     "name": "Store Closed"
-    },
-    {
-     "name": "QWOS"
+     "name": "Horse Rider and Quenten Wall of Sound"
     }
    ],
    "venue_url": "https://thebansheebar.com/"
@@ -3091,6 +3135,21 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
+   "id": "humphreys-backstage-live:2026-12-30:cadillac-fringe",
+   "date": "2026-12-30",
+   "venue": "Humphreys Backstage Live",
+   "city": "San Diego",
+   "performers": [
+    "Cadillac Fringe"
+   ],
+   "artists": [
+    {
+     "name": "Cadillac Fringe"
+    }
+   ],
+   "venue_url": "https://www.humphreysbackstagelive.com/"
+  },
+  {
    "id": "soda-bar:2026-12-30:thee-heart-tones-x-the-mccharmlys",
    "date": "2026-12-30",
    "venue": "Soda Bar",
@@ -3150,82 +3209,191 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Crankdat"
+     "name": "Crankdat",
+     "mbid": "00b21266-918d-434c-b31e-3f1a3e96cad5",
+     "listen_url": "https://open.spotify.com/artist/0k2oLuxLX4aWrqYG7D5vxF",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Distinct Motive"
+     "name": "Distinct Motive",
+     "mbid": "826a3642-7a88-49c1-99de-c265ba8c043e",
+     "listen_url": "https://distinctmotive.bandcamp.com/track/check-up",
+     "listen_service": "Bandcamp",
+     "listen_title": "Check Up"
     },
     {
-     "name": "G Jones"
+     "name": "G Jones",
+     "mbid": "20bb2a85-e6ab-42e2-bfa8-ec048b60bbdb",
+     "official_url": "http://www.gjonesbass.com/",
+     "listen_url": "https://gjonesbass.bandcamp.com/track/hardcore-energy",
+     "listen_service": "Bandcamp",
+     "listen_title": "G Jones, Ashelyy - HARDCORE ENERGY"
     },
     {
-     "name": "Gaszia"
+     "name": "Gaszia",
+     "mbid": "2410da2b-5eb6-4d89-ae29-8f79d1c24fcf",
+     "official_url": "https://gasziamusic.com/",
+     "listen_url": "https://gaszia.bandcamp.com/track/babylon-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "BABYLON"
     },
     {
-     "name": "Hellgnar"
+     "name": "Hellgnar",
+     "mbid": "df24052b-f2f0-4490-8d77-6cc1a51a8fd7",
+     "listen_url": "https://open.spotify.com/artist/0KpRNZk6pTFRz3ju9sYkCQ",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Jordnmoody"
+     "name": "Jordnmoody",
+     "mbid": "9cbdb2f5-2329-48a2-ab36-dc34c4ee2aad",
+     "listen_url": "https://jordnmoody.bandcamp.com/track/intr-b-rnagain",
+     "listen_service": "Bandcamp",
+     "listen_title": "INTR\u00d8 (b\u00f8rnagain)"
     },
     {
      "name": "Jovella"
     },
     {
-     "name": "Julia Cooper"
+     "name": "Julia Cooper",
+     "mbid": "c463569a-af11-49cf-8662-203b195c6844"
     },
     {
-     "name": "Kurei"
+     "name": "Kurei",
+     "mbid": "aa662bad-f8d1-4125-8b87-3c656052da97",
+     "listen_url": "https://kurei.bandcamp.com/track/overkill",
+     "listen_service": "Bandcamp",
+     "listen_title": "Overkill"
     },
     {
-     "name": "Levity"
+     "name": "Levity",
+     "mbid": "6d1df48e-7257-41d3-9c10-57aa139158d4",
+     "listen_url": "https://levity-pl.bandcamp.com/track/clap-your-hands-pikku-myy",
+     "listen_service": "Bandcamp",
+     "listen_title": "Clap your hands, Pikku Myy"
     },
     {
-     "name": "Madam X"
+     "name": "Madam X",
+     "mbid": "71db60e4-2647-416f-a036-5694ddd48220"
     },
     {
-     "name": "Mary Droppinz"
+     "name": "Mary Droppinz",
+     "mbid": "b4c107fa-8c7e-4d25-be36-1fac95a660c2",
+     "official_url": "https://www.marydroppinz.com/",
+     "listen_url": "https://marydroppinz.bandcamp.com/track/baking-soda",
+     "listen_service": "Bandcamp",
+     "listen_title": "BAKING SODA"
     },
     {
-     "name": "Mgna Crrrta"
+     "name": "Mgna Crrrta",
+     "mbid": "dbf58ceb-2acc-439d-b431-867e9a94c46a",
+     "official_url": "https://icfuh.com/",
+     "listen_url": "https://mgnacrrrta.bandcamp.com/track/undiscovered-tragedies-nameless-stars",
+     "listen_service": "Bandcamp",
+     "listen_title": "Undiscovered Tragedies & Nameless Stars"
     },
     {
-     "name": "Neumonic"
+     "name": "Neumonic",
+     "mbid": "6e1ee5ea-86c8-45e7-b9a1-c55ce126f9b4",
+     "listen_url": "https://open.spotify.com/artist/2vmS0sFSxIZccEf510Xb52",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Ninajirachi"
+     "name": "Ninajirachi",
+     "mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
+     "official_url": "https://www.ninajirachi.com/",
+     "listen_url": "https://ninajirachi.bandcamp.com/track/london-song-genesis-owusu-remix",
+     "listen_service": "Bandcamp",
+     "listen_title": "Ninajirachi & Darcy Baylis - London Song (Genesis Owusu Remix)"
     },
     {
-     "name": "Ramonpang"
+     "name": "Ramonpang",
+     "mbid": "3f0f6d2b-c06c-4175-8acf-252a1902d2eb",
+     "official_url": "https://www.ramonpang.net/",
+     "listen_url": "https://ramonpang.bandcamp.com/track/mistew",
+     "listen_service": "Bandcamp",
+     "listen_title": "Floret Loret, RamonPang - Mistew"
     },
     {
      "name": "Richard Finger"
     },
     {
-     "name": "Sara Landry"
+     "name": "Sara Landry",
+     "mbid": "e7891efe-8326-4b04-bbc4-1271da101932",
+     "official_url": "https://www.saralandry.com/",
+     "listen_url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK",
+     "listen_service": "Spotify"
     },
     {
      "name": "Seesooooo"
     },
     {
-     "name": "Snuffy"
+     "name": "Snuffy",
+     "mbid": "f79a6390-442f-43e4-a543-4efc958e3be9"
     },
     {
-     "name": "Starjunk 95"
+     "name": "Starjunk 95",
+     "mbid": "18822272-d7dd-4619-bb3e-dd619b2cd179",
+     "official_url": "https://www.starjunk95.com/",
+     "listen_url": "https://starjunk95.bandcamp.com/track/state-your-name-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "State Your Name"
     },
     {
-     "name": "Tiffany Day"
+     "name": "Tiffany Day",
+     "mbid": "c9e3089c-a7bc-4df5-80f9-9161eaa74a02",
+     "official_url": "https://www.tiffdidwhat.com/",
+     "listen_url": "https://open.spotify.com/artist/5D5Qbe1lf3aMnLsPSzXItu",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Whethan"
+     "name": "Whethan",
+     "mbid": "9dbb9d00-e2d3-484d-8049-10e5e125913c",
+     "listen_url": "https://open.spotify.com/artist/0vqJkZ0RpLZixt3lTmD8vP",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Zeds Dead"
+     "name": "Zeds Dead",
+     "mbid": "f9fdca15-1bef-43a0-8213-758b6ee0aa91",
+     "listen_url": "https://open.spotify.com/artist/67qogtRNI0GjUr8PlaG6Zh",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Zorza"
+     "name": "Zorza",
+     "mbid": "577b2ada-8256-49d8-825c-9710da939fe8",
+     "listen_url": "https://zzzorza.bandcamp.com/track/haunted-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Haunted"
     }
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark"
+  },
+  {
+   "id": "the-banshee:2026-12-30:the-ams",
+   "date": "2026-12-30",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "The Ams",
+    "Severin Clemence",
+    "Ryan Sanders",
+    "Disney Girls"
+   ],
+   "artists": [
+    {
+     "name": "The Ams"
+    },
+    {
+     "name": "Severin Clemence"
+    },
+    {
+     "name": "Ryan Sanders",
+     "mbid": "973227e8-bf2c-473a-9f18-e1004717c2b1"
+    },
+    {
+     "name": "Disney Girls"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
   },
   {
    "id": "the-holding-company:2026-12-30:stone-b-day-bash",
@@ -3329,7 +3497,11 @@
    ],
    "artists": [
     {
-     "name": "Timmy Trumpet"
+     "name": "Timmy Trumpet",
+     "mbid": "07aceecf-0fa2-4d51-865f-273313cba931",
+     "official_url": "http://www.timmytrumpet.com/",
+     "listen_url": "https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -3375,10 +3547,17 @@
    ],
    "artists": [
     {
-     "name": "TRIBAL SEEDS"
+     "name": "TRIBAL SEEDS",
+     "mbid": "dbf44fed-7445-4808-ae8a-c5c4cf5f529d",
+     "listen_url": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Eureka Sound"
+     "name": "Eureka Sound",
+     "mbid": "b610ee30-3091-478c-8afb-daf6751d70e4",
+     "official_url": "https://www.eurekasound.band/",
+     "listen_url": "https://open.spotify.com/artist/33rGX7FoBrOnAVlZ2TfgsS",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -3393,7 +3572,11 @@
    ],
    "artists": [
     {
-     "name": "No Duh"
+     "name": "No Duh",
+     "mbid": "0d5233ee-a11c-4a02-9224-56286b888d2e",
+     "official_url": "http://nodoubttribute.com/index.html",
+     "listen_url": "https://open.spotify.com/artist/0cAZmjFPDCJYuUglTgXIpl",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -3491,7 +3674,8 @@
    ],
    "artists": [
     {
-     "name": "Desperado"
+     "name": "Desperado",
+     "mbid": "337e6739-fea5-4e73-ae82-6611a27d92a2"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -3736,7 +3920,9 @@
    ],
    "artists": [
     {
-     "name": "The Vault"
+     "name": "The Vault",
+     "mbid": "a0bba489-81b1-4987-9c45-fb2fe167a631",
+     "official_url": "http://thevaultproject.blogspot.com/"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -3823,7 +4009,11 @@
    ],
    "artists": [
     {
-     "name": "Mustard Plug"
+     "name": "Mustard Plug",
+     "mbid": "70a692bb-dbd3-440a-af7b-c82e5e1389b2",
+     "official_url": "http://www.mustardplug.com/",
+     "listen_url": "https://open.spotify.com/artist/5UDSYxxqcF7prMrO2opRhu",
+     "listen_service": "Spotify"
     },
     {
      "name": "The Planet Smashers",
@@ -3907,7 +4097,9 @@
      "name": "The English Beat"
     },
     {
-     "name": "The Amalgamated"
+     "name": "The Amalgamated",
+     "mbid": "d0335812-175a-4379-ac76-1918e9bdec64",
+     "official_url": "https://www.theamalgamated.com/"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -4068,7 +4260,11 @@
      "name": "The English Beat"
     },
     {
-     "name": "Smoke & Mirrors Sound System"
+     "name": "Smoke & Mirrors Sound System",
+     "mbid": "3074c329-4e06-41a4-9ce9-a1792449f0fa",
+     "listen_url": "https://smokeandmirrorssoundsystem.bandcamp.com/track/signed-sealed-delivered",
+     "listen_service": "Bandcamp",
+     "listen_title": "Signed, Sealed, Delivered"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -4080,8 +4276,9 @@
    "city": "San Diego",
    "performers": [
     "M77",
+    "Owl Be Damned",
     "Stretcher Case",
-    "the Film Company"
+    "The Film Company"
    ],
    "artists": [
     {
@@ -4089,10 +4286,13 @@
      "mbid": "b11487c5-c543-4295-8746-4a7ec62348d0"
     },
     {
+     "name": "Owl Be Damned"
+    },
+    {
      "name": "Stretcher Case"
     },
     {
-     "name": "the Film Company"
+     "name": "The Film Company"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -4125,13 +4325,15 @@
    ],
    "artists": [
     {
-     "name": "The Jam Berries"
+     "name": "The Jam Berries",
+     "mbid": "4fe3b0a9-9b56-4081-a011-861da5df4df4"
     },
     {
      "name": "Band of Gringos"
     },
     {
-     "name": "Box Chevy"
+     "name": "Box Chevy",
+     "mbid": "874e067e-f226-4748-81cd-174d25d01c52"
     },
     {
      "name": "The Wide Eyed Kids"
@@ -4151,16 +4353,55 @@
    ],
    "artists": [
     {
-     "name": "Black Flag"
+     "name": "Black Flag",
+     "mbid": "9941a936-196a-4a62-ae53-a69cbc33f20e",
+     "official_url": "http://blackflagofficial.com/",
+     "listen_url": "https://open.spotify.com/artist/5Mhs3Eu8lU6sRCtRYsmABV",
+     "listen_service": "Spotify"
     },
     {
-     "name": "The Dickies"
+     "name": "The Dickies",
+     "mbid": "82eeb914-c61b-4477-81c2-a0bf8604f2de",
+     "official_url": "http://www.thedickies.com/",
+     "listen_url": "https://thedickies.bandcamp.com/track/see-my-way",
+     "listen_service": "Bandcamp",
+     "listen_title": "See My Way"
     },
     {
-     "name": "Angry Samoans"
+     "name": "Angry Samoans",
+     "mbid": "9975369b-6fc1-455e-91d4-d3c8b1772e57",
+     "official_url": "http://www.angrysamoans.com/",
+     "listen_url": "https://open.spotify.com/artist/2jDH1UoHRcgg4pwOvyEvD9",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
+  },
+  {
+   "id": "the-banshee:2027-01-10:jeremy-field",
+   "date": "2027-01-10",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Jeremy Field",
+    "Pregnant",
+    "Omo Cloud"
+   ],
+   "artists": [
+    {
+     "name": "Jeremy Field"
+    },
+    {
+     "name": "Pregnant",
+     "mbid": "75ac83ca-c7ab-4060-ab7c-3c7b7197b4a6",
+     "listen_url": "https://open.spotify.com/artist/4LkFDNJcZpdCU8AvZ68DNO",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Omo Cloud"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
   },
   {
    "id": "belly-up-tavern:2027-01-11:fiesta-del-sol",
@@ -4212,10 +4453,19 @@
    ],
    "artists": [
     {
-     "name": "Beth Hart"
+     "name": "Beth Hart",
+     "mbid": "3fe817fc-966e-4ece-b00a-76be43e7e73c",
+     "official_url": "https://bethhart.com/",
+     "listen_url": "https://bethhart.bandcamp.com/track/savior-with-a-razor-feat-slash",
+     "listen_service": "Bandcamp",
+     "listen_title": "Savior With A Razor (feat. Slash)"
     },
     {
-     "name": "ROME"
+     "name": "ROME",
+     "mbid": "9cc9a4f7-d11f-46c8-b97f-902b8a440cf4",
+     "official_url": "http://www.jeromereuter.com/",
+     "listen_url": "https://open.spotify.com/artist/5Y9b87BZjL8FYMFiWfSFAL",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.balboatheatre.org/"
@@ -4264,21 +4514,6 @@
     }
    ],
    "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "the-holding-company:2027-01-13:ve-ondre-mitchell",
-   "date": "2027-01-13",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "Ve\u2019ondre Mitchell"
-   ],
-   "artists": [
-    {
-     "name": "Ve\u2019ondre Mitchell"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
   },
   {
    "id": "belly-up-tavern:2027-01-14:the-mountain-goats",
@@ -4489,10 +4724,19 @@
    ],
    "artists": [
     {
-     "name": "Home Grown"
+     "name": "Home Grown",
+     "mbid": "8c6e9baa-ebe4-4ed6-b85f-bc9e9a0b155f",
+     "official_url": "http://www.homegrownonline.com/",
+     "listen_url": "https://open.spotify.com/artist/4EasYyQ8WcUJYIxqe0dRqY",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Allister"
+     "name": "Allister",
+     "mbid": "b67babbc-b126-4e6f-996d-d1b6162e16b1",
+     "official_url": "http://www.allisterbrimble.com/",
+     "listen_url": "https://allisterbrimble.bandcamp.com/track/amiga-40",
+     "listen_service": "Bandcamp",
+     "listen_title": "Amiga 40"
     },
     {
      "name": "Good Terms",
@@ -4527,7 +4771,12 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Magoo"
+     "name": "Magoo",
+     "mbid": "d8ab968a-af4e-4135-946a-990e4fd81174",
+     "official_url": "https://www.magootheband.com/",
+     "listen_url": "https://magootheband.bandcamp.com/track/catch-me-if-you-can-27",
+     "listen_service": "Bandcamp",
+     "listen_title": "Catch Me If You Can"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -4543,10 +4792,16 @@
    ],
    "artists": [
     {
-     "name": "Tommy Castro and the Painkillers"
+     "name": "Tommy Castro and the Painkillers",
+     "mbid": "aef72125-35f8-4ce3-9400-88a8d1e5d78f",
+     "official_url": "https://www.tommycastro.com/"
     },
     {
-     "name": "Ana Popovic"
+     "name": "Ana Popovic",
+     "mbid": "c736d2e3-b1d2-4ae7-8f83-63af4e1c1de1",
+     "official_url": "http://www.anapopovic.com/",
+     "listen_url": "https://open.spotify.com/artist/5kPUAJihniO5WfEfbOCjLf",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -4561,7 +4816,11 @@
    ],
    "artists": [
     {
-     "name": "Kottonmouth Kings"
+     "name": "Kottonmouth Kings",
+     "mbid": "b2a92fa4-ba29-431f-a9ea-08a2956e9b25",
+     "official_url": "http://www.kottonmouthkings.com/",
+     "listen_url": "https://open.spotify.com/artist/0jx4hPtb5enLdBDdHKuSgf",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -4616,6 +4875,26 @@
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-banshee:2027-01-16:human-future-weekend",
+   "date": "2027-01-16",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Human Future Weekend",
+    "Vol. 2"
+   ],
+   "artists": [
+    {
+     "name": "Human Future Weekend"
+    },
+    {
+     "name": "Vol. 2",
+     "mbid": "6559927e-235a-4f80-8380-db0b71fcfbc1"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
   },
   {
    "id": "the-holding-company:2027-01-16:new-year-s-revolution",
@@ -4734,6 +5013,26 @@
    "venue_url": "https://sodabarmusic.com/"
   },
   {
+   "id": "the-banshee:2027-01-17:human-future-weekend",
+   "date": "2027-01-17",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Human Future Weekend",
+    "Vol. 2"
+   ],
+   "artists": [
+    {
+     "name": "Human Future Weekend"
+    },
+    {
+     "name": "Vol. 2",
+     "mbid": "6559927e-235a-4f80-8380-db0b71fcfbc1"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
+  },
+  {
    "id": "the-holding-company:2027-01-17:escape-from-the-zoo",
    "date": "2027-01-17",
    "venue": "The Holding Company",
@@ -4743,7 +5042,11 @@
    ],
    "artists": [
     {
-     "name": "Escape From The Zoo"
+     "name": "Escape From The Zoo",
+     "mbid": "501dd6cb-9ec2-4eae-af23-0c7a7a774a96",
+     "listen_url": "https://escapefromthezoo.bandcamp.com/track/sea-of-apathy",
+     "listen_service": "Bandcamp",
+     "listen_title": "Sea Of Apathy"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -4765,7 +5068,12 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Bumpin Uglies"
+     "name": "Bumpin Uglies",
+     "mbid": "335f6ecb-4aea-4687-91f6-fe888c348fb2",
+     "official_url": "https://www.bumpinugliesmusic.com/",
+     "listen_url": "https://bumpinuglies.bandcamp.com/track/dancing-in-the-rain",
+     "listen_service": "Bandcamp",
+     "listen_title": "Bumpin Uglies, Kabaka Pyramid, Kat Hall - Dancing In The Rain"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -4850,7 +5158,11 @@
    ],
    "artists": [
     {
-     "name": "The Piano Guys"
+     "name": "The Piano Guys",
+     "mbid": "322d2e0e-7df2-4208-a46c-26cb6c60ba56",
+     "official_url": "http://thepianoguys.com/",
+     "listen_url": "https://open.spotify.com/artist/0jW6R8CVyVohuUJVcuweDI",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.sandiegosymphony.org/"
@@ -4917,10 +5229,13 @@
    ],
    "artists": [
     {
-     "name": "Dogs In A Pile"
+     "name": "Dogs In A Pile",
+     "mbid": "a05236ee-3fac-45d7-96f5-b2cd6d03fda9",
+     "official_url": "https://www.dogsinapileofficial.com/about"
     },
     {
-     "name": "Three Legged Dog"
+     "name": "Three Legged Dog",
+     "mbid": "495b142a-ace5-4a1e-b46d-09171f16311b"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -4976,7 +5291,11 @@
    ],
    "artists": [
     {
-     "name": "Kool Keith"
+     "name": "Kool Keith",
+     "mbid": "4939695e-1f38-496f-978f-4ebf9ef13e9d",
+     "official_url": "http://www.koolkeith.co.uk/",
+     "listen_url": "https://open.spotify.com/artist/3zFaWPA8Jobgf5egh38KD2",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -4992,7 +5311,9 @@
    ],
    "artists": [
     {
-     "name": "Dogs In A Pile"
+     "name": "Dogs In A Pile",
+     "mbid": "a05236ee-3fac-45d7-96f5-b2cd6d03fda9",
+     "official_url": "https://www.dogsinapileofficial.com/about"
     },
     {
      "name": "Audio Perdisco"
@@ -5012,13 +5333,24 @@
    ],
    "artists": [
     {
-     "name": "Missing Persons"
+     "name": "Missing Persons",
+     "mbid": "98eb6868-9f31-400e-90d8-9a46380c1bdd",
+     "listen_url": "https://open.spotify.com/artist/5CT7RBitS0e0u78T8tRBWQ",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Gene Loves Jezebel"
+     "name": "Gene Loves Jezebel",
+     "mbid": "d72c9ab4-0b73-44e3-8601-c4da02a43b25",
+     "official_url": "http://www.genelovesjezebel.com/",
+     "listen_url": "https://open.spotify.com/artist/4Egyhh5C7MvfJaWXFx1qc4",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Bow Wow Wow"
+     "name": "Bow Wow Wow",
+     "mbid": "2a81f398-647b-4580-b24c-d78b3103a27b",
+     "official_url": "https://web.archive.org/web/20140823134809/http://www.bowwowwow.org/",
+     "listen_url": "https://open.spotify.com/artist/52K4ArhA4OgMO7AsyEgqCT",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -5051,7 +5383,11 @@
    ],
    "artists": [
     {
-     "name": "Christian Nodal"
+     "name": "Christian Nodal",
+     "mbid": "7f464f95-2410-4040-a88e-1dbe96f17fcd",
+     "official_url": "http://christiannodal.com/",
+     "listen_url": "https://open.spotify.com/artist/0XwVARXT135rw8lyw1EeWP",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.pechanga.com/"
@@ -5075,7 +5411,12 @@
      "listen_title": "Denali"
     },
     {
-     "name": "Anthony Green"
+     "name": "Anthony Green",
+     "mbid": "eba4c290-2ce6-42c9-affd-5b1ffab84a8f",
+     "official_url": "http://anthonygreenschildren.com/",
+     "listen_url": "https://anthonygreen.bandcamp.com/track/pets-feat-zayna-youssef",
+     "listen_service": "Bandcamp",
+     "listen_title": "Pets feat. Zayna Youssef"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -5181,7 +5522,9 @@
    ],
    "artists": [
     {
-     "name": "Metalachi"
+     "name": "Metalachi",
+     "mbid": "cbe5d8bd-bd44-49e1-a4e8-f8ae5caa552b",
+     "official_url": "http://metalachi.com/"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -5303,10 +5646,15 @@
    ],
    "artists": [
     {
-     "name": "Five for Fighting"
+     "name": "Five for Fighting",
+     "mbid": "23eeaeaf-423d-4859-8c91-2175ece74287",
+     "official_url": "http://www.fiveforfighting.com/",
+     "listen_url": "https://open.spotify.com/artist/7FgMLbnZVrEnir95O0YujA",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Lace and Lee"
+     "name": "Lace and Lee",
+     "mbid": "21c30cc3-5e89-4090-8ba0-7be12e09bca4"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -5359,7 +5707,8 @@
      "name": "Fred Tackett & Scott Sharrard"
     },
     {
-     "name": "Dylan Salfer"
+     "name": "Dylan Salfer",
+     "mbid": "459588fd-9d9f-4fb1-a43a-198de5bcf4d9"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -5402,10 +5751,18 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Smoakland"
+     "name": "Smoakland",
+     "mbid": "3cb22cbd-65d1-463c-9dd2-352a369f2a5c",
+     "listen_url": "https://smoakland.bandcamp.com/track/just-smoak-it",
+     "listen_service": "Bandcamp",
+     "listen_title": "Smoakland, Pretty Sweet - Just Smoak It."
     },
     {
-     "name": "Machaki"
+     "name": "Machaki",
+     "mbid": "ca585a45-7029-47e4-b77d-da199c14a52b",
+     "listen_url": "https://machaki.bandcamp.com/track/pick-it-up",
+     "listen_service": "Bandcamp",
+     "listen_title": "PICK IT UP"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
@@ -5444,10 +5801,15 @@
    ],
    "artists": [
     {
-     "name": "Five for Fighting"
+     "name": "Five for Fighting",
+     "mbid": "23eeaeaf-423d-4859-8c91-2175ece74287",
+     "official_url": "http://www.fiveforfighting.com/",
+     "listen_url": "https://open.spotify.com/artist/7FgMLbnZVrEnir95O0YujA",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Lace and Lee"
+     "name": "Lace and Lee",
+     "mbid": "21c30cc3-5e89-4090-8ba0-7be12e09bca4"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -5479,7 +5841,12 @@
    ],
    "artists": [
     {
-     "name": "Merkules"
+     "name": "Merkules",
+     "mbid": "5e2cda01-baf0-42d9-9fdd-e65f2bc1ca82",
+     "official_url": "http://www.merkulesmusic.com/",
+     "listen_url": "https://merkules.bandcamp.com/track/beef-stew-prod-loophole",
+     "listen_service": "Bandcamp",
+     "listen_title": "Beef Stew (Prod. Loophole)"
     },
     {
      "name": "Terell Safadi"
@@ -5498,7 +5865,11 @@
    ],
    "artists": [
     {
-     "name": "Winona Fighter"
+     "name": "Winona Fighter",
+     "mbid": "18696c37-c6b4-47c0-898b-5db77305b6a7",
+     "official_url": "https://winonafighter.com/",
+     "listen_url": "https://open.spotify.com/artist/1u5SWpU4mZSziEz2hdPSWQ",
+     "listen_service": "Spotify"
     },
     {
      "name": "Max Diaz",
@@ -5548,7 +5919,12 @@
    ],
    "artists": [
     {
-     "name": "Jesse Cook"
+     "name": "Jesse Cook",
+     "mbid": "6e5490ff-714c-4e8c-9e7c-89a9f37bf9df",
+     "official_url": "http://www.jessecook.com/",
+     "listen_url": "https://jessecook.bandcamp.com/track/wednesday-night-at-etrics-feat-matt-sellick",
+     "listen_service": "Bandcamp",
+     "listen_title": "Wednesday Night at Etric's (feat. Matt Sellick)"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -5563,10 +5939,43 @@
    ],
    "artists": [
     {
-     "name": "Ibeyi"
+     "name": "Ibeyi",
+     "mbid": "a4e3e7ca-87d7-4d5d-8a36-72e5f043e378",
+     "official_url": "http://www.ibeyi.fr/",
+     "listen_url": "https://open.spotify.com/artist/5Q8NEHGX70m1kkojbtm8wa",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
+  },
+  {
+   "id": "balboa-theatre:2027-01-29:los-bravados-del-norte-de-mario-marichalar",
+   "date": "2027-01-29",
+   "venue": "Balboa Theatre",
+   "city": "San Diego",
+   "performers": [
+    "Los Bravados Del Norte de Mario Marichalar",
+    "Los Cadetes De Linares",
+    "Los Tiranos Del Norte"
+   ],
+   "artists": [
+    {
+     "name": "Los Bravados Del Norte de Mario Marichalar"
+    },
+    {
+     "name": "Los Cadetes De Linares",
+     "mbid": "faf7ccd0-1c1a-4353-9729-f51f7c3cc8a4",
+     "listen_url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Los Tiranos Del Norte",
+     "mbid": "d9b6da3d-abd4-4626-9629-c15f2b14bf02",
+     "listen_url": "https://open.spotify.com/artist/1utHYFInTd5VfFdsshUQ7H",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://www.balboatheatre.org/"
   },
   {
    "id": "house-of-blues:2027-01-29:youth-fountain",
@@ -5579,10 +5988,19 @@
    ],
    "artists": [
     {
-     "name": "Youth Fountain"
+     "name": "Youth Fountain",
+     "mbid": "06aeaca5-c65b-46df-ac4d-fe8820ddcf8e",
+     "official_url": "http://youthfountainmusic.com/",
+     "listen_url": "https://youthfountain.bandcamp.com/track/what-tomorrow-brings",
+     "listen_service": "Bandcamp",
+     "listen_title": "What Tomorrow Brings"
     },
     {
-     "name": "Relate"
+     "name": "Relate",
+     "mbid": "ef289a5a-96de-4d99-aea7-b86d2073877f",
+     "listen_url": "https://relateband.bandcamp.com/track/apathy",
+     "listen_service": "Bandcamp",
+     "listen_title": "Apathy"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -5606,7 +6024,12 @@
      "listen_title": "Sixteen Forever"
     },
     {
-     "name": "Keep Flying"
+     "name": "Keep Flying",
+     "mbid": "88354931-d74a-4c82-a5dc-19a4b657358e",
+     "official_url": "http://www.keepflying.band/",
+     "listen_url": "https://keepflying.bandcamp.com/track/regret-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Regret"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -5715,7 +6138,11 @@
    ],
    "artists": [
     {
-     "name": "Mickey Avalon"
+     "name": "Mickey Avalon",
+     "mbid": "5879a47f-c54f-4ebe-8d63-cdc9c6310dd2",
+     "official_url": "http://www.mickeyavalon.com/",
+     "listen_url": "https://open.spotify.com/artist/546WiMGysEqWZTzP8hJvB2",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -5828,7 +6255,11 @@
    ],
    "artists": [
     {
-     "name": "Big Mountain"
+     "name": "Big Mountain",
+     "mbid": "bc6c4055-043d-4987-b6bd-4d4298284dff",
+     "official_url": "http://bigmountainband.com/",
+     "listen_url": "https://open.spotify.com/artist/0Jeckitay8SbvKwqAzWuYH",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -5846,7 +6277,8 @@
    ],
    "artists": [
     {
-     "name": "The Neighbors"
+     "name": "The Neighbors",
+     "mbid": "a8f6f75e-1a80-4a2c-a285-aaaf1a5533e5"
     },
     {
      "name": "Violent Opposition",
@@ -5876,10 +6308,18 @@
    ],
    "artists": [
     {
-     "name": "Smith & Myers"
+     "name": "Smith & Myers",
+     "mbid": "82019e6f-ca43-4585-8b84-bec1ff801493",
+     "official_url": "https://www.smithandmyersmusic.com/",
+     "listen_url": "https://open.spotify.com/artist/3L7yYf09MZWuZhZl5e92Xe",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Brian Dunne"
+     "name": "Brian Dunne",
+     "mbid": "b12937a6-0668-4227-b035-6064196ad719",
+     "official_url": "http://www.briandunnemusic.net/",
+     "listen_url": "https://open.spotify.com/artist/3OAxV7SBURDucfRHHQlJ2V",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -5954,7 +6394,10 @@
    ],
    "artists": [
     {
-     "name": "Zach Seabaugh"
+     "name": "Zach Seabaugh",
+     "mbid": "d8b01d75-edcf-413c-be0a-35ff3e82cc58",
+     "listen_url": "https://open.spotify.com/artist/3bmlmoASHg6ycjrKV05CP2",
+     "listen_service": "Spotify"
     },
     {
      "name": "Luke Tyler Shelton",
@@ -6024,10 +6467,13 @@
    ],
    "artists": [
     {
-     "name": "Kodo"
+     "name": "Kodo",
+     "mbid": "5d8f2b23-4e8f-4320-b070-8f07323def78",
+     "official_url": "https://www.kodo.or.jp/en/"
     },
     {
-     "name": "La Jolla Music Society"
+     "name": "La Jolla Music Society",
+     "mbid": "8a145cca-a95f-4127-a0b6-fbb77a533919"
     }
    ],
    "venue_url": "https://www.balboatheatre.org/"
@@ -6065,13 +6511,20 @@
    ],
    "artists": [
     {
-     "name": "Heal The Hurt"
+     "name": "Heal The Hurt",
+     "mbid": "6098d0d1-e609-4a96-b7ce-3d11614a8638",
+     "listen_url": "https://open.spotify.com/artist/6ZTUkCnG7AQ85xxoC9fuNN",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Cultist"
+     "name": "Cultist",
+     "mbid": "4545eb65-c958-4353-b81a-90040d2848ef",
+     "listen_url": "https://open.spotify.com/artist/2o4HXwGamPHdxXbpj4sTKG",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Small Voice"
+     "name": "Small Voice",
+     "mbid": "45e7d13e-c757-45aa-b4b3-b6fa47b20345"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -6093,7 +6546,11 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "South Summit"
+     "name": "South Summit",
+     "mbid": "bf12f29e-dbf9-42f4-9f57-77ac02b242fc",
+     "official_url": "https://www.southsummitband.com/",
+     "listen_url": "https://open.spotify.com/artist/2IDo02QClcpfG2c1w3d3Q1",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -6177,7 +6634,11 @@
    ],
    "artists": [
     {
-     "name": "Puzzle"
+     "name": "Puzzle",
+     "mbid": "4bdbc365-a6ed-4c92-835a-615355b04432",
+     "listen_url": "https://puzzle2.bandcamp.com/track/loose-cannon-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Loose Cannon"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -6222,7 +6683,8 @@
      "name": "The Eight Ball Truckers"
     },
     {
-     "name": "The Tramplers"
+     "name": "The Tramplers",
+     "mbid": "2dd206fe-92d4-4cc7-9578-6a18b2b20367"
     },
     {
      "name": "Johnny Wagon"
@@ -6260,7 +6722,8 @@
    "performers": [
     "Dropkick Murphys",
     "Spiritual Cramp",
-    "Home Front"
+    "Home Front",
+    "Nate Bergman"
    ],
    "artists": [
     {
@@ -6271,10 +6734,24 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Spiritual Cramp"
+     "name": "Spiritual Cramp",
+     "mbid": "2e3cbfc3-62c7-40cb-84b5-e954d07107bb",
+     "listen_url": "https://spiritualcramp.bandcamp.com/track/im-an-anarchist",
+     "listen_service": "Bandcamp",
+     "listen_title": "I'm An Anarchist"
     },
     {
-     "name": "Home Front"
+     "name": "Home Front",
+     "mbid": "61fe64d2-983d-487c-bcb8-1e2fe07a1c98",
+     "official_url": "https://www.homefrontband.com/",
+     "listen_url": "https://arewenothomefront.bandcamp.com/track/watch-it-die",
+     "listen_service": "Bandcamp",
+     "listen_title": "Watch It Die"
+    },
+    {
+     "name": "Nate Bergman",
+     "mbid": "6263ca16-ed7f-4c23-8790-625380f40ea7",
+     "official_url": "https://www.natebergmansings.com/"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -6289,7 +6766,11 @@
    ],
    "artists": [
     {
-     "name": "rum.gold"
+     "name": "rum.gold",
+     "mbid": "83ad8820-1646-46e8-8bb8-89f19cc12087",
+     "official_url": "https://rum.gold/",
+     "listen_url": "https://open.spotify.com/artist/4mErKO4g29SXtBwj4S80aB",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -6361,10 +6842,18 @@
    ],
    "artists": [
     {
-     "name": "Rare Americans"
+     "name": "Rare Americans",
+     "mbid": "78fcc713-214b-4f04-a84e-af800e2d34ba",
+     "official_url": "http://rareamericans.com/",
+     "listen_url": "https://rareamericans.bandcamp.com/track/hey-sunshine",
+     "listen_service": "Bandcamp",
+     "listen_title": "Hey Sunshine"
     },
     {
-     "name": "Naethan Apollo"
+     "name": "Naethan Apollo",
+     "mbid": "21ae9fbb-86ca-4815-9044-5ce2e73146b7",
+     "listen_url": "https://open.spotify.com/artist/7iS4CQkDpux3s40py3SqZi",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -6379,7 +6868,11 @@
    ],
    "artists": [
     {
-     "name": "Don Omar"
+     "name": "Don Omar",
+     "mbid": "afbdfac9-2955-4404-ae22-c08bf1c1b51e",
+     "official_url": "http://www.donomarmusic.net/",
+     "listen_url": "https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.pechangaarenasd.com/"
@@ -6430,10 +6923,16 @@
    ],
    "artists": [
     {
-     "name": "Rebirth Brass Band"
+     "name": "Rebirth Brass Band",
+     "mbid": "73701a01-07e2-44f7-8935-e094bdc22892",
+     "official_url": "http://www.rebirthbrassband.com/",
+     "listen_url": "https://open.spotify.com/artist/6p9Qy71KocWwjmpUcHUTda",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Nathan & The Zydeco Cha Chas"
+     "name": "Nathan & The Zydeco Cha Chas",
+     "mbid": "ffb03a30-ba0b-4fa7-8b32-f4c5c5e8d34f",
+     "official_url": "http://www.zydecochachas.com/"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -6467,7 +6966,12 @@
    ],
    "artists": [
     {
-     "name": "Rhiannon Giddens"
+     "name": "Rhiannon Giddens",
+     "mbid": "3f7574d9-94f3-46dc-8228-9d7358019d9f",
+     "official_url": "https://www.rhiannongiddens.com/",
+     "listen_url": "https://rhiannongiddens.bandcamp.com/track/angel-fire-rise",
+     "listen_service": "Bandcamp",
+     "listen_title": "Angel Fire Rise"
     }
    ],
    "venue_url": "https://www.sandiegosymphony.org/"
@@ -6499,7 +7003,8 @@
    ],
    "artists": [
     {
-     "name": "Mark Mackay"
+     "name": "Mark Mackay",
+     "mbid": "5dfce9c0-4ec6-4511-a4ae-29f33b098e9c"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -6599,13 +7104,25 @@
    ],
    "artists": [
     {
-     "name": "The Bouncing Souls"
+     "name": "The Bouncing Souls",
+     "mbid": "429d5f26-329c-41cc-bdff-17c29dbf1fb8",
+     "official_url": "http://www.bouncingsouls.com/",
+     "listen_url": "https://open.spotify.com/artist/3mvTAjG7rcyk7DQzLwauzV",
+     "listen_service": "Spotify"
     },
     {
-     "name": "The Suicide Machines"
+     "name": "The Suicide Machines",
+     "mbid": "c6d2cbdf-30e7-4233-a1b4-e892f116ada1",
+     "official_url": "https://suicidemachinesdetroit.com/",
+     "listen_url": "https://open.spotify.com/artist/31v7ijnAMVL9V7Uzr1sFcI",
+     "listen_service": "Spotify"
     },
     {
-     "name": "The Aggrolites"
+     "name": "The Aggrolites",
+     "mbid": "ac241ded-3430-4f42-8451-f78667cc2f52",
+     "official_url": "http://aggroreggae.com/",
+     "listen_url": "https://open.spotify.com/artist/5tdgsoMr7dIrcVUVauzuvM",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -6641,7 +7158,10 @@
    ],
    "artists": [
     {
-     "name": "Save Ferris"
+     "name": "Save Ferris",
+     "mbid": "9d98662f-48d3-4243-9bf8-36b697458ffc",
+     "listen_url": "https://open.spotify.com/artist/1PAi6SNPtaiFqTRiTfecFr",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -6952,7 +7472,11 @@
    ],
    "artists": [
     {
-     "name": "The Mavericks"
+     "name": "The Mavericks",
+     "mbid": "21e68cc5-1295-4b66-8f4d-6ba58d63f78c",
+     "official_url": "https://www.themavericksband.com/",
+     "listen_url": "https://open.spotify.com/artist/4Ud7lY9V8pOyydumajSW3O",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -7113,7 +7637,9 @@
    ],
    "artists": [
     {
-     "name": "Mouse Powell"
+     "name": "Mouse Powell",
+     "mbid": "92857035-dceb-4f1e-b184-fdf6c6099386",
+     "official_url": "http://www.mousepowell.com/"
     },
     {
      "name": "Amp Melo"
@@ -7155,10 +7681,16 @@
    ],
    "artists": [
     {
-     "name": "BIG D AND THE KIDS TABLE"
+     "name": "BIG D AND THE KIDS TABLE",
+     "mbid": "acb31795-164b-49b5-b50e-1422bbf13898",
+     "official_url": "http://bigdandthekidstable.com/",
+     "listen_url": "https://bigdandthekidstableofficial.bandcamp.com/track/allston-storm",
+     "listen_service": "Bandcamp",
+     "listen_title": "Allston Storm"
     },
     {
-     "name": "Hell Beach"
+     "name": "Hell Beach",
+     "mbid": "c5b24dc3-afd4-41f4-b810-ceff1245cec1"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -7184,7 +7716,8 @@
      "name": "DeathBoys"
     },
     {
-     "name": "New Models"
+     "name": "New Models",
+     "mbid": "859df6a8-a336-48ec-9661-7bc8ee2150b2"
     }
    ],
    "venue_url": "https://www.thetowerbar.com/"
@@ -7219,10 +7752,19 @@
    ],
    "artists": [
     {
-     "name": "Bad Suns"
+     "name": "Bad Suns",
+     "mbid": "95015b4c-1aef-4e28-9d36-c9546c194f0c",
+     "official_url": "https://badsuns.com/",
+     "listen_url": "https://badsunsmusic.bandcamp.com/track/slow-karma",
+     "listen_service": "Bandcamp",
+     "listen_title": "Slow Karma"
     },
     {
-     "name": "Brooke Alexx"
+     "name": "Brooke Alexx",
+     "mbid": "b17da827-9bb0-4975-91cf-fb7cb18cab2e",
+     "official_url": "https://www.brookealexx.com/",
+     "listen_url": "https://open.spotify.com/artist/76OGIUhWyFyKOvhRuueDa7",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -7272,7 +7814,11 @@
    ],
    "artists": [
     {
-     "name": "Hot Freaks"
+     "name": "Hot Freaks",
+     "mbid": "c9fc1027-3fce-4d79-a634-5bde4344dce4",
+     "official_url": "https://hotfreaks.band/",
+     "listen_url": "https://open.spotify.com/artist/0wGzciem2JUvglxX6Hr3E9",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -7331,10 +7877,19 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Good Boy Daisy"
+     "name": "Good Boy Daisy",
+     "mbid": "bd19d928-fdab-4c46-b97c-9df9f5a2dde6",
+     "official_url": "https://goodboydaisy.com/",
+     "listen_url": "https://open.spotify.com/artist/48LeC49ZUI6oXfZrTA2QlL",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Lake Drive"
+     "name": "Lake Drive",
+     "mbid": "9a7fcb79-9a5f-4fc6-a872-17f49e666243",
+     "official_url": "https://lakedriveband.com/",
+     "listen_url": "https://lakedrive.bandcamp.com/track/better-hook",
+     "listen_service": "Bandcamp",
+     "listen_title": "Better Hook"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -7364,7 +7919,11 @@
    ],
    "artists": [
     {
-     "name": "L.A.B."
+     "name": "L.A.B.",
+     "mbid": "b2ecfc7e-b61e-40eb-9fc5-4d29dfd59d20",
+     "listen_url": "https://labmusic.bandcamp.com/track/give-me-that-feeling-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Give Me That Feeling"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -7476,10 +8035,18 @@
    ],
    "artists": [
     {
-     "name": "North by North"
+     "name": "North by North",
+     "mbid": "8248c907-4034-45bb-8652-5ec0724baaeb",
+     "listen_url": "https://northbynorth.bandcamp.com/track/get-well-soon",
+     "listen_service": "Bandcamp",
+     "listen_title": "Get Well Soon!"
     },
     {
-     "name": "The Martinis"
+     "name": "The Martinis",
+     "mbid": "097524cf-ae0f-4ff8-9970-f406ac03b1e4",
+     "official_url": "http://www.themartinis.com/",
+     "listen_url": "https://open.spotify.com/artist/4PggIuR7p3jxrvz7fc1jKa",
+     "listen_service": "Spotify"
     },
     {
      "name": "The Erasers",
@@ -7532,6 +8099,29 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "dizzy-s-jazz:2027-02-26:about-love",
+   "date": "2027-02-26",
+   "venue": "Dizzy's Jazz",
+   "city": "San Diego",
+   "performers": [
+    "ABOUT LOVE",
+    "Steve Nieve",
+    "Kessada"
+   ],
+   "artists": [
+    {
+     "name": "ABOUT LOVE"
+    },
+    {
+     "name": "Steve Nieve"
+    },
+    {
+     "name": "Kessada"
+    }
+   ],
+   "venue_url": "https://dizzysjazz.com/"
+  },
+  {
    "id": "harrah-s-resort-southern-california:2027-02-26:dwight-yoakam",
    "date": "2027-02-26",
    "venue": "Harrah's Resort Southern California",
@@ -7570,6 +8160,21 @@
    "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
+   "id": "music-box:2027-02-26:diggin-dirt",
+   "date": "2027-02-26",
+   "venue": "Music Box",
+   "city": "San Diego",
+   "performers": [
+    "Diggin Dirt"
+   ],
+   "artists": [
+    {
+     "name": "Diggin Dirt"
+    }
+   ],
+   "venue_url": "https://www.musicboxsd.com/"
+  },
+  {
    "id": "soda-bar:2027-02-26:starbenders",
    "date": "2027-02-26",
    "venue": "Soda Bar",
@@ -7587,6 +8192,33 @@
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-banshee:2027-02-26:hauntu",
+   "date": "2027-02-26",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Hauntu",
+    "Museum of Light",
+    "If It Kills You",
+    "Hingada"
+   ],
+   "artists": [
+    {
+     "name": "Hauntu"
+    },
+    {
+     "name": "Museum of Light"
+    },
+    {
+     "name": "If It Kills You"
+    },
+    {
+     "name": "Hingada"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
   },
   {
    "id": "the-magnolia:2027-02-26:kenia-os",
@@ -7695,6 +8327,25 @@
    "venue_url": "https://www.somasandiego.com/"
   },
   {
+   "id": "soda-bar:2027-02-27:casket-cassette",
+   "date": "2027-02-27",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Casket Cassette",
+    "DustBowlChampion"
+   ],
+   "artists": [
+    {
+     "name": "Casket Cassette"
+    },
+    {
+     "name": "DustBowlChampion"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "the-holding-company:2027-02-27:alt-bloom-doublecamp",
    "date": "2027-02-27",
    "venue": "The Holding Company",
@@ -7801,6 +8452,25 @@
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
+  },
+  {
+   "id": "soda-bar:2027-02-28:blu-khrysis",
+   "date": "2027-02-28",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Blu & Khrysis",
+    "special guest R.A.P. Ferreira"
+   ],
+   "artists": [
+    {
+     "name": "Blu & Khrysis"
+    },
+    {
+     "name": "special guest R.A.P. Ferreira"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
   },
   {
    "id": "viejas-arena:2027-02-28:yuridia",
@@ -8751,6 +9421,21 @@
    "venue_url": "https://www.sdcivic.org/"
   },
   {
+   "id": "soda-bar:2027-03-12:knoll",
+   "date": "2027-03-12",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Knoll"
+   ],
+   "artists": [
+    {
+     "name": "Knoll"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "the-magnolia:2027-03-12:buena-vista-orchestra",
    "date": "2027-03-12",
    "venue": "The Magnolia",
@@ -9644,6 +10329,21 @@
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
+  },
+  {
+   "id": "casbah:2027-03-21:we-are-scientists",
+   "date": "2027-03-21",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "We Are Scientists"
+   ],
+   "artists": [
+    {
+     "name": "We Are Scientists"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
   },
   {
    "id": "house-of-blues:2027-03-21:nile",
@@ -10942,10 +11642,7 @@
    ],
    "artists": [
     {
-     "name": "Feid",
-     "mbid": "eaee97f6-f2e4-414a-966c-f31a1fb4696a",
-     "listen_url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo",
-     "listen_service": "Spotify"
+     "name": "Feid"
     }
    ],
    "venue_url": "https://www.pechangaarenasd.com/"
@@ -11530,6 +12227,25 @@
    "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
+   "id": "soda-bar:2027-05-06:slaughter-the-dogs",
+   "date": "2027-05-06",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Slaughter & the Dogs",
+    "Toxic Energy"
+   ],
+   "artists": [
+    {
+     "name": "Slaughter & the Dogs"
+    },
+    {
+     "name": "Toxic Energy"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "house-of-blues:2027-05-07:cleopatrick",
    "date": "2027-05-07",
    "venue": "House of Blues",
@@ -11574,9 +12290,7 @@
    ],
    "artists": [
     {
-     "name": "Luka Sulic",
-     "mbid": "0afe2d8d-2445-46e5-a165-7d7dda2b8330",
-     "official_url": "http://www.lukasulic.com/"
+     "name": "Luka Sulic"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -11657,26 +12371,13 @@
    ],
    "artists": [
     {
-     "name": "Metallica",
-     "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
-     "official_url": "https://www.metallica.com/",
-     "listen_url": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB",
-     "listen_service": "Spotify"
+     "name": "Metallica"
     },
     {
-     "name": "Limp Bizkit",
-     "mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c",
-     "official_url": "http://www.limpbizkit.com/",
-     "listen_url": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb",
-     "listen_service": "Spotify"
+     "name": "Limp Bizkit"
     },
     {
-     "name": "Avatar",
-     "mbid": "a8d77515-f7b7-4d71-9646-8446a3b2a341",
-     "official_url": "https://avatarmetal.com/",
-     "listen_url": "https://avatarmetal.bandcamp.com/track/silence-in-the-age-of-apes-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Silence In The Age Of Apes"
+     "name": "Avatar"
     }
    ],
    "venue_url": "https://www.snapdragonstadium.com/"
@@ -11734,18 +12435,10 @@
      "name": "The Chats"
     },
     {
-     "name": "Chain Whip",
-     "mbid": "a9efd7bd-7d9a-4e21-94a1-02f3854fab1b",
-     "listen_url": "https://chainwhip.bandcamp.com/track/call-of-the-knife",
-     "listen_service": "Bandcamp",
-     "listen_title": "Call of the Knife"
+     "name": "Chain Whip"
     },
     {
-     "name": "Gymshorts",
-     "mbid": "f8c98984-e732-472a-8b55-63f79bf07ab4",
-     "listen_url": "https://gymshorts.bandcamp.com/track/pmdd",
-     "listen_service": "Bandcamp",
-     "listen_title": "PMDD"
+     "name": "Gymshorts"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
@@ -11824,11 +12517,7 @@
    ],
    "artists": [
     {
-     "name": "Keo",
-     "mbid": "6984f569-8f76-4e1f-9e7c-ceeaf367c6fc",
-     "official_url": "https://keoband.co.uk/",
-     "listen_url": "https://open.spotify.com/artist/30FAFv3oKzNR9amC0XfmUA",
-     "listen_service": "Spotify"
+     "name": "Keo"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -11882,17 +12571,10 @@
    ],
    "artists": [
     {
-     "name": "Powerman 5000",
-     "mbid": "0a41f86c-ced1-44e0-95a2-5c8b2368ab1d",
-     "official_url": "http://www.powerman5000.com/",
-     "listen_url": "https://powerman5000.bandcamp.com/track/black-lipstick-die-krupps-remix",
-     "listen_service": "Bandcamp",
-     "listen_title": "Black Lipstick (Die Krupps Remix)"
+     "name": "Powerman 5000"
     },
     {
-     "name": "Stone Whiskey",
-     "mbid": "982fe12e-b91c-43f3-a7fc-c96a8c3a8a5b",
-     "official_url": "https://stonewhiskeyband.com/"
+     "name": "Stone Whiskey"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -11923,19 +12605,10 @@
    ],
    "artists": [
     {
-     "name": "DIIV",
-     "mbid": "b5ff61dd-0154-4e80-b46b-c733f87db602",
-     "official_url": "https://diiv.net/",
-     "listen_url": "https://diiv.bandcamp.com/track/the-fountain",
-     "listen_service": "Bandcamp",
-     "listen_title": "The Fountain"
+     "name": "DIIV"
     },
     {
-     "name": "she's green",
-     "mbid": "f23579e2-d625-4fca-a796-ec349d89c3a7",
-     "listen_url": "https://shesgreen.bandcamp.com/track/locket",
-     "listen_service": "Bandcamp",
-     "listen_title": "locket"
+     "name": "she's green"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -11950,11 +12623,7 @@
    ],
    "artists": [
     {
-     "name": "Calvin Harris",
-     "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
-     "official_url": "https://calvinharris.com/",
-     "listen_url": "https://open.spotify.com/artist/05KDKIpxshxrB9BMewaCBW",
-     "listen_service": "Spotify"
+     "name": "Calvin Harris"
     }
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/"
@@ -12011,12 +12680,7 @@
    ],
    "artists": [
     {
-     "name": "Midnight Generation",
-     "mbid": "57613605-bb93-444d-980a-6e107692b958",
-     "official_url": "https://www.midnightgeneration.com/",
-     "listen_url": "https://midnightgeneration.bandcamp.com/track/impala-1985",
-     "listen_service": "Bandcamp",
-     "listen_title": "Impala 1985"
+     "name": "Midnight Generation"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -12031,11 +12695,7 @@
    ],
    "artists": [
     {
-     "name": "Calvin Harris",
-     "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
-     "official_url": "https://calvinharris.com/",
-     "listen_url": "https://open.spotify.com/artist/05KDKIpxshxrB9BMewaCBW",
-     "listen_service": "Spotify"
+     "name": "Calvin Harris"
     }
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/"
@@ -12069,11 +12729,7 @@
    ],
    "artists": [
     {
-     "name": "Calvin Harris",
-     "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
-     "official_url": "https://calvinharris.com/",
-     "listen_url": "https://open.spotify.com/artist/05KDKIpxshxrB9BMewaCBW",
-     "listen_service": "Spotify"
+     "name": "Calvin Harris"
     }
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/"
@@ -12096,11 +12752,7 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Friendly Fires",
-     "mbid": "ef656595-bbe8-4386-8953-be8df9f54472",
-     "official_url": "http://friendlyfires.co.uk/",
-     "listen_url": "https://open.spotify.com/artist/3mZqziCJj4pq3P2VBpmK6p",
-     "listen_service": "Spotify"
+     "name": "Friendly Fires"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -12142,10 +12794,7 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Hunter Metts",
-     "mbid": "3898da2b-634d-46f5-b12a-160276c357f3",
-     "listen_url": "https://open.spotify.com/artist/1nQp0Yk9yxk2PJsXOtMR14",
-     "listen_service": "Spotify"
+     "name": "Hunter Metts"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -12199,10 +12848,7 @@
    ],
    "artists": [
     {
-     "name": "NSQK",
-     "mbid": "ed5f6556-a20c-45e1-b743-89d2bb4141a3",
-     "listen_url": "https://open.spotify.com/artist/1jtvmXiemNFkPO11NMdjfu",
-     "listen_service": "Spotify"
+     "name": "NSQK"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -12218,18 +12864,10 @@
    ],
    "artists": [
     {
-     "name": "A Perfect Circle",
-     "mbid": "078a9376-3c04-4280-b7d7-b20e158f345d",
-     "official_url": "https://www.aperfectcircle.com/",
-     "listen_url": "https://open.spotify.com/artist/4DFhHyjvGYa9wxdHUjtDkc",
-     "listen_service": "Spotify"
+     "name": "A Perfect Circle"
     },
     {
-     "name": "The Cult",
-     "mbid": "8846e4ff-0c19-4af2-872b-7a8dc7497f68",
-     "official_url": "http://www.thecult.us/",
-     "listen_url": "https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS",
-     "listen_service": "Spotify"
+     "name": "The Cult"
     }
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/"
@@ -12318,8 +12956,7 @@
    ],
    "artists": [
     {
-     "name": "Summer Nights",
-     "mbid": "88ce498b-7512-4819-8596-95448d8d2e08"
+     "name": "Summer Nights"
     }
    ],
    "venue_url": "https://www.queenbeessd.com/"
@@ -12334,11 +12971,7 @@
    ],
    "artists": [
     {
-     "name": "Donny Osmond",
-     "mbid": "0caf9760-a755-4f14-a0ac-f669991527ab",
-     "official_url": "http://donny.com/",
-     "listen_url": "https://open.spotify.com/artist/5ZEAzHE2TzAwUcOj6jMIgf",
-     "listen_service": "Spotify"
+     "name": "Donny Osmond"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -12456,20 +13089,10 @@
      "listen_title": "Lizzy McAlpine feat. Olivia Barton - Learn Something"
     },
     {
-     "name": "Searows",
-     "mbid": "c1401838-551f-4176-8594-86f0ce28d3c2",
-     "official_url": "https://www.searows.com/",
-     "listen_url": "https://searows.bandcamp.com/track/belly-of-the-whale",
-     "listen_service": "Bandcamp",
-     "listen_title": "Belly of the Whale"
+     "name": "Searows"
     },
     {
-     "name": "Post Animal",
-     "mbid": "40c857d5-6ab0-41f4-aa1d-7614a79a0686",
-     "official_url": "https://www.postanimal.us/",
-     "listen_url": "https://postanimal.bandcamp.com/track/leave-overjoyed-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Leave Overjoyed"
+     "name": "Post Animal"
     }
    ],
    "venue_url": "https://theshell.org/"
@@ -12504,26 +13127,13 @@
    ],
    "artists": [
     {
-     "name": "Stick Figure",
-     "mbid": "0c124600-18da-4087-be0d-d7fb6a2526c6",
-     "official_url": "http://www.stickfiguremusic.com/",
-     "listen_url": "https://stickfigure.bandcamp.com/track/meet-me-by-the-ocean",
-     "listen_service": "Bandcamp",
-     "listen_title": "Meet Me by the Ocean"
+     "name": "Stick Figure"
     },
     {
-     "name": "The Elovaters",
-     "mbid": "2f9db9dd-0733-411a-9dca-b88a2de9c086",
-     "official_url": "https://theelovaters.com/",
-     "listen_url": "https://open.spotify.com/artist/2bBTnfGpjGCTRozyAodDa3",
-     "listen_service": "Spotify"
+     "name": "The Elovaters"
     },
     {
-     "name": "Harry Mack",
-     "mbid": "7195d59c-423c-4122-a2cb-404e2bf9c902",
-     "official_url": "https://www.harrymackofficial.com/",
-     "listen_url": "https://open.spotify.com/artist/3XOZM0DtztbmC1IE3amUnn",
-     "listen_service": "Spotify"
+     "name": "Harry Mack"
     }
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/"
@@ -12538,10 +13148,7 @@
    ],
    "artists": [
     {
-     "name": "Ciscaux",
-     "mbid": "d0935f00-6341-4c92-b462-4296a2f34345",
-     "listen_url": "https://open.spotify.com/artist/5qVVvbyUOpNdgTGvNxzcMW",
-     "listen_service": "Spotify"
+     "name": "Ciscaux"
     }
    ],
    "venue_url": "https://www.queenbeessd.com/"
@@ -12831,26 +13438,13 @@
    ],
    "artists": [
     {
-     "name": "Stephen Bishop",
-     "mbid": "6cf4f18c-2455-47ed-9f6c-953e2f107406",
-     "official_url": "https://www.stephenbishop.com/",
-     "listen_url": "https://open.spotify.com/artist/3JhRHqCi8HEzkJVWt19LtN",
-     "listen_service": "Spotify"
+     "name": "Stephen Bishop"
     },
     {
-     "name": "David Wilcox",
-     "mbid": "694b6a5a-e984-47f4-9a21-1a1ee76044df",
-     "official_url": "http://davidwilcox.com/",
-     "listen_url": "https://davidwilcox.bandcamp.com/track/my-own-mind",
-     "listen_service": "Bandcamp",
-     "listen_title": "My Own Mind"
+     "name": "David Wilcox"
     },
     {
-     "name": "Jack Tempchin",
-     "mbid": "8d26171b-7911-4c04-88e6-ad0e9e9d65f2",
-     "official_url": "http://tempchin.com/",
-     "listen_url": "https://open.spotify.com/artist/0EF6xbK4Czm9ld5f6VpcXQ",
-     "listen_service": "Spotify"
+     "name": "Jack Tempchin"
     }
    ],
    "venue_url": "https://www.balboatheatre.org/"

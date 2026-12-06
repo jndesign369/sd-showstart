@@ -1472,7 +1472,7 @@
       "reason": "no_streamable_track"
     },
     "https://distinctmotive.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://distinctmotive.bandcamp.com/track/check-up",
@@ -1483,7 +1483,7 @@
       "reason": null
     },
     "https://gjonesbass.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://gjonesbass.bandcamp.com/track/hardcore-energy",
@@ -1494,7 +1494,7 @@
       "reason": null
     },
     "https://gaszia.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://gaszia.bandcamp.com/track/babylon-2",
@@ -1505,7 +1505,7 @@
       "reason": null
     },
     "https://jordnmoody.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://jordnmoody.bandcamp.com/track/intr-b-rnagain",
@@ -1516,7 +1516,7 @@
       "reason": null
     },
     "https://kurei.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://kurei.bandcamp.com/track/overkill",
@@ -1527,7 +1527,7 @@
       "reason": null
     },
     "https://levity-pl.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://levity-pl.bandcamp.com/track/clap-your-hands-pikku-myy",
@@ -1538,7 +1538,7 @@
       "reason": null
     },
     "https://marydroppinz.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://marydroppinz.bandcamp.com/track/baking-soda",
@@ -1549,7 +1549,7 @@
       "reason": null
     },
     "https://mgnacrrrta.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://mgnacrrrta.bandcamp.com/track/undiscovered-tragedies-nameless-stars",
@@ -1560,7 +1560,7 @@
       "reason": null
     },
     "https://ninajirachi.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://ninajirachi.bandcamp.com/track/london-song-genesis-owusu-remix",
@@ -1571,7 +1571,7 @@
       "reason": null
     },
     "https://ramonpang.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://ramonpang.bandcamp.com/track/mistew",
@@ -1582,7 +1582,7 @@
       "reason": null
     },
     "https://starjunk95.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://starjunk95.bandcamp.com/track/state-your-name-2",
@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-04T22:40:33.211015+00:00",
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -4144,6 +4144,17 @@
         "listen_service": "Bandcamp",
         "listen_title": "Under The Bridge",
         "release_url": "https://buckmeek.bandcamp.com/album/under-the-bridge"
+      },
+      "reason": null
+    },
+    "https://bethhart.bandcamp.com/": {
+      "checked_at": "2026-12-06T22:43:32.943353+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://bethhart.bandcamp.com/track/savior-with-a-razor-feat-slash",
+        "listen_service": "Bandcamp",
+        "listen_title": "Savior With A Razor (feat. Slash)",
+        "release_url": "https://bethhart.bandcamp.com/album/you-still-got-me"
       },
       "reason": null
     }
