@@ -1427,7 +1427,7 @@
       "reason": null
     },
     "https://cruecifer.bandcamp.com/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -1879,7 +1879,7 @@
       "reason": null
     },
     "https://rayburger.bandcamp.com/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2342,7 +2342,7 @@
       "reason": null
     },
     "https://worldsendgirlfriend.bandcamp.com/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3432,7 +3432,7 @@
       "reason": null
     },
     "https://theteskeybrothers.bandcamp.com/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -4155,6 +4155,39 @@
         "listen_service": "Bandcamp",
         "listen_title": "Savior With A Razor (feat. Slash)",
         "release_url": "https://bethhart.bandcamp.com/album/you-still-got-me"
+      },
+      "reason": null
+    },
+    "https://museumoflightband.bandcamp.com/": {
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://museumoflightband.bandcamp.com/track/body",
+        "listen_service": "Bandcamp",
+        "listen_title": "Body",
+        "release_url": "https://museumoflightband.bandcamp.com/album/diviner"
+      },
+      "reason": null
+    },
+    "https://hingada.bandcamp.com/": {
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://hingada.bandcamp.com/track/hyphenated",
+        "listen_service": "Bandcamp",
+        "listen_title": "Hyphenated",
+        "release_url": "https://hingada.bandcamp.com/album/so-disappear"
+      },
+      "reason": null
+    },
+    "https://casketcassette.bandcamp.com/": {
+      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://casketcassette.bandcamp.com/track/kiss-me-awake-2",
+        "listen_service": "Bandcamp",
+        "listen_title": "Kiss Me Awake",
+        "release_url": "https://casketcassette.bandcamp.com/album/reducer"
       },
       "reason": null
     }
