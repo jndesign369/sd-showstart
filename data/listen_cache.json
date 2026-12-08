@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-06T22:43:32.943353+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2942,7 +2942,7 @@
       "reason": null
     },
     "https://thechatslovebeer.bandcamp.com/": {
-      "checked_at": "2026-11-27T23:36:25.977473+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thechatslovebeer.bandcamp.com/track/off-it",
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-06T12:21:44.007112+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -3168,7 +3168,7 @@
       "reason": null
     },
     "https://thedrowns.bandcamp.com/": {
-      "checked_at": "2026-11-30T14:09:20.231257+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thedrowns.bandcamp.com/track/always-a-bastard",
@@ -3471,7 +3471,7 @@
       "reason": null
     },
     "https://doofcake.bandcamp.com/": {
-      "checked_at": "2026-11-30T14:09:20.231257+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://doofcake.bandcamp.com/track/the-better-times",
@@ -3482,7 +3482,7 @@
       "reason": null
     },
     "https://infektdubstep.bandcamp.com/": {
-      "checked_at": "2026-11-30T14:09:20.231257+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://infektdubstep.bandcamp.com/track/unity-w-yinyandy",
@@ -3493,18 +3493,18 @@
       "reason": null
     },
     "https://rongallo.bandcamp.com/": {
-      "checked_at": "2026-11-30T14:09:20.231257+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
-        "listen_url": "https://rongallo.bandcamp.com/track/yellow-5",
+        "listen_url": "https://rongallo.bandcamp.com/track/young-lady-youre-scaring-me-cello-version",
         "listen_service": "Bandcamp",
-        "listen_title": "Yellow 5",
-        "release_url": "https://rongallo.bandcamp.com/album/yellow-5-ep"
+        "listen_title": "Ron Gallo, Chiara D'Anzieri - Young Lady, You're Scaring Me (Cello Version)",
+        "release_url": "https://rongallo.bandcamp.com/track/young-lady-youre-scaring-me-cello-version"
       },
       "reason": null
     },
     "https://unclestrut.bandcamp.com/": {
-      "checked_at": "2026-11-30T14:09:20.231257+00:00",
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://unclestrut.bandcamp.com/track/aint-coming-back",
@@ -4188,6 +4188,72 @@
         "listen_service": "Bandcamp",
         "listen_title": "Kiss Me Awake",
         "release_url": "https://casketcassette.bandcamp.com/album/reducer"
+      },
+      "reason": null
+    },
+    "https://shindigs.bandcamp.com/": {
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://shindigs.bandcamp.com/track/take-it-easy",
+        "listen_service": "Bandcamp",
+        "listen_title": "Take It Easy",
+        "release_url": "https://shindigs.bandcamp.com/album/no-pressure"
+      },
+      "reason": null
+    },
+    "https://knollgrind.bandcamp.com/": {
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://knollgrind.bandcamp.com/track/as-spoken",
+        "listen_service": "Bandcamp",
+        "listen_title": "As Spoken",
+        "release_url": "https://knollgrind.bandcamp.com/album/as-spoken"
+      },
+      "reason": null
+    },
+    "https://synabsence.bandcamp.com/": {
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://synabsence.bandcamp.com/track/dreamers-of-time",
+        "listen_service": "Bandcamp",
+        "listen_title": "Dreamers Of Time",
+        "release_url": "https://synabsence.bandcamp.com/album/dreamers-of-time"
+      },
+      "reason": null
+    },
+    "https://babesincanyon.bandcamp.com/": {
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://babesincanyon.bandcamp.com/track/the-new-loud",
+        "listen_service": "Bandcamp",
+        "listen_title": "The New Loud",
+        "release_url": "https://babesincanyon.bandcamp.com/album/the-new-loud"
+      },
+      "reason": null
+    },
+    "https://toxicenergy.bandcamp.com/": {
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://toxicenergy.bandcamp.com/track/just-what-i-needed",
+        "listen_service": "Bandcamp",
+        "listen_title": "Just What I Needed",
+        "release_url": "https://toxicenergy.bandcamp.com/album/songs-we-wish-we-wrote"
+      },
+      "reason": null
+    },
+    "https://thirdeyeblind.bandcamp.com/": {
+      "checked_at": "2026-12-08T04:39:57.912512+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://thirdeyeblind.bandcamp.com/track/10",
+        "listen_service": "Bandcamp",
+        "listen_title": "10",
+        "release_url": "https://thirdeyeblind.bandcamp.com/album/thanks-for-everything"
       },
       "reason": null
     }
