@@ -1,126 +1,11 @@
 {
- "generated_at": "2026-12-07T20:30:37-08:00",
+ "generated_at": "2026-12-08T17:21:36-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 7, 2026"
+  "updated": "December 8, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-07:mack-geiger",
-   "date": "2026-12-07",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "MACK GEIGER"
-   ],
-   "artists": [
-    {
-     "name": "MACK GEIGER",
-     "mbid": "e07e1915-2fe7-4ffb-acd8-8ae47ce58207",
-     "official_url": "https://mackgeiger.com/",
-     "listen_url": "https://open.spotify.com/artist/1ylRveckaItA2kOhQh8rnQ",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2026-12-07:hot-coals-only",
-   "date": "2026-12-07",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Hot Coals Only",
-    "The Silver Mean",
-    "Vermin Class"
-   ],
-   "artists": [
-    {
-     "name": "Hot Coals Only"
-    },
-    {
-     "name": "The Silver Mean"
-    },
-    {
-     "name": "Vermin Class"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-07:randi-driscoll-s-jingle-jam",
-   "date": "2026-12-07",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Randi Driscoll's Jingle Jam"
-   ],
-   "artists": [
-    {
-     "name": "Randi Driscoll's Jingle Jam"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-07:a-john-waters-christmas-2026",
-   "date": "2026-12-07",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "A JOHN WATERS CHRISTMAS 2026"
-   ],
-   "artists": [
-    {
-     "name": "A JOHN WATERS CHRISTMAS 2026"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-07:beat-music",
-   "date": "2026-12-07",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Beat Music"
-   ],
-   "artists": [
-    {
-     "name": "Beat Music",
-     "mbid": "5262a717-275e-4793-8646-ac377700ea4e"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-07:defuco",
-   "date": "2026-12-07",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Defuco",
-    "Lotto RPG",
-    "Pillow Girls",
-    "Blue Park Suites"
-   ],
-   "artists": [
-    {
-     "name": "Defuco"
-    },
-    {
-     "name": "Lotto RPG"
-    },
-    {
-     "name": "Pillow Girls"
-    },
-    {
-     "name": "Blue Park Suites"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
   {
    "id": "casbah:2026-12-08:moon-panda",
    "date": "2026-12-08",
@@ -458,12 +343,20 @@
    "venue": "House of Blues",
    "city": "San Diego",
    "performers": [
-    "Keenan TreVon"
+    "Keenan TreVon",
+    "Kai True",
+    "Sienna Alexandra"
    ],
    "artists": [
     {
      "name": "Keenan TreVon",
      "mbid": "5867f4ef-c539-4c87-b243-5e7a0f9d0e76"
+    },
+    {
+     "name": "Kai True"
+    },
+    {
+     "name": "Sienna Alexandra"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -944,6 +837,21 @@
     }
    ],
    "venue_url": "https://thesoundsd.com/"
+  },
+  {
+   "id": "3oz-dive-club:2026-12-12:shaking-presented-by-for-those-who-need-records",
+   "date": "2026-12-12",
+   "venue": "3OZ Dive Club",
+   "city": "San Diego",
+   "performers": [
+    "SHAKING - Presented by For Those Who Need Records"
+   ],
+   "artists": [
+    {
+     "name": "SHAKING - Presented by For Those Who Need Records"
+    }
+   ],
+   "venue_url": "https://3ozdiveclub.com/"
   },
   {
    "id": "casbah:2026-12-12:ramonesx",
@@ -1552,6 +1460,21 @@
     }
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/"
+  },
+  {
+   "id": "lou-lou-s:2026-12-16:john-reynolds-septet-a-charlie-brown-christmas",
+   "date": "2026-12-16",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "JOHN REYNOLDS SEPTET ~ A CHARLIE BROWN CHRISTMAS"
+   ],
+   "artists": [
+    {
+     "name": "JOHN REYNOLDS SEPTET ~ A CHARLIE BROWN CHRISTMAS"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
   },
   {
    "id": "music-box:2026-12-16:venna",
@@ -2833,13 +2756,18 @@
    "venue": "The Holding Company",
    "city": "San Diego",
    "performers": [
-    "Safety Orange"
+    "Safety Orange",
+    "Bellafaire Brothers"
    ],
    "artists": [
     {
      "name": "Safety Orange",
      "mbid": "a439938d-681b-404e-9c71-98f90c01901b",
      "official_url": "http://www.safetyorange.com/"
+    },
+    {
+     "name": "Bellafaire Brothers",
+     "mbid": "7d0e1858-10f3-4f3e-9be3-af1d187c8bd6"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -3509,34 +3437,16 @@
    "venue_url": "https://novasandiego.com/"
   },
   {
-   "id": "the-holding-company:2027-01-01:stone-throws-shows-new-year-s-day-matinee",
+   "id": "the-holding-company:2027-01-01:the-imaginary-echoes",
    "date": "2027-01-01",
    "venue": "The Holding Company",
    "city": "San Diego",
    "performers": [
-    "Stone Throws Shows: New Year\u2019s Day Matinee",
-    "Strangely Strange",
-    "Sick Ways",
-    "Chef Jeff",
     "The Imaginary Echoes",
     "The Summer Doldrums",
     "Strobex"
    ],
    "artists": [
-    {
-     "name": "Stone Throws Shows: New Year\u2019s Day Matinee"
-    },
-    {
-     "name": "Strangely Strange",
-     "mbid": "531c0421-5c82-4829-a5f5-dd31fdd7eaee"
-    },
-    {
-     "name": "Sick Ways"
-    },
-    {
-     "name": "Chef Jeff",
-     "mbid": "b5c51e90-77b3-4b23-a9e7-c069fa154fef"
-    },
     {
      "name": "The Imaginary Echoes"
     },
@@ -3702,6 +3612,33 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "soda-bar:2027-01-04:auz-fontaine",
+   "date": "2027-01-04",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Auz Fontaine",
+    "Whatever",
+    "lan Curtis"
+   ],
+   "artists": [
+    {
+     "name": "Auz Fontaine"
+    },
+    {
+     "name": "Whatever",
+     "mbid": "a155fa56-9dfa-4105-b9ff-124628240e23",
+     "listen_url": "https://whatevercleveland.bandcamp.com/track/accidents-happen",
+     "listen_service": "Bandcamp",
+     "listen_title": "Accidents Happen"
+    },
+    {
+     "name": "lan Curtis"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
   },
   {
    "id": "belly-up-tavern:2027-01-06:joel-rafael",
@@ -4379,6 +4316,29 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
+   "id": "soda-bar:2027-01-11:auz-fontaine",
+   "date": "2027-01-11",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Auz Fontaine",
+    "Infierno Eterno",
+    "Eugenio P.C."
+   ],
+   "artists": [
+    {
+     "name": "Auz Fontaine"
+    },
+    {
+     "name": "Infierno Eterno"
+    },
+    {
+     "name": "Eugenio P.C."
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "balboa-theatre:2027-01-12:beth-hart",
    "date": "2027-01-12",
    "venue": "Balboa Theatre",
@@ -4508,6 +4468,21 @@
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-holding-company:2027-01-14:ivy-pacific",
+   "date": "2027-01-14",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Ivy Pacific"
+   ],
+   "artists": [
+    {
+     "name": "Ivy Pacific"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
   },
   {
    "id": "3oz-dive-club:2027-01-15:omnidisc-showcase-danny-daze",
@@ -5065,6 +5040,33 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
+   "id": "soda-bar:2027-01-18:auz-fontaine",
+   "date": "2027-01-18",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Auz Fontaine",
+    "Petrichor",
+    "The Imaginary Echos"
+   ],
+   "artists": [
+    {
+     "name": "Auz Fontaine"
+    },
+    {
+     "name": "Petrichor",
+     "mbid": "773b5525-ef00-455c-a353-582be9d71f55",
+     "listen_url": "https://petrichorva.bandcamp.com/track/saint-francis-satyr",
+     "listen_service": "Bandcamp",
+     "listen_title": "Saint Francis Satyr"
+    },
+    {
+     "name": "The Imaginary Echos"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "belly-up-tavern:2027-01-19:bebel-gilberto",
    "date": "2027-01-19",
    "venue": "Belly Up Tavern",
@@ -5466,6 +5468,33 @@
    "venue_url": "https://theholdingcompanyob.com/"
   },
   {
+   "id": "the-tower-bar:2027-01-23:gizzards",
+   "date": "2027-01-23",
+   "venue": "The Tower Bar",
+   "city": "San Diego",
+   "performers": [
+    "Gizzards",
+    "Strega 13",
+    "Imbeskulls",
+    "JCCC"
+   ],
+   "artists": [
+    {
+     "name": "Gizzards"
+    },
+    {
+     "name": "Strega 13"
+    },
+    {
+     "name": "Imbeskulls"
+    },
+    {
+     "name": "JCCC"
+    }
+   ],
+   "venue_url": "https://www.thetowerbar.com/"
+  },
+  {
    "id": "casbah:2027-01-24:44phantom",
    "date": "2027-01-24",
    "venue": "Casbah",
@@ -5570,6 +5599,30 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "soda-bar:2027-01-25:auz-fontaine",
+   "date": "2027-01-25",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Auz Fontaine",
+    "Dresden Burning",
+    "Just In Case"
+   ],
+   "artists": [
+    {
+     "name": "Auz Fontaine"
+    },
+    {
+     "name": "Dresden Burning"
+    },
+    {
+     "name": "Just In Case",
+     "mbid": "bbc6a59d-afe7-471a-bb2c-cb0378584d09"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
   },
   {
    "id": "belly-up-tavern:2027-01-26:five-for-fighting",
@@ -7563,15 +7616,23 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
-   "id": "house-of-blues:2027-02-20:mouse-powell",
+   "id": "house-of-blues:2027-02-20:whitey-morgan-the-78s",
    "date": "2027-02-20",
    "venue": "House of Blues",
    "city": "San Diego",
    "performers": [
+    "Whitey Morgan & the 78s",
     "Mouse Powell",
     "Amp Melo"
    ],
    "artists": [
+    {
+     "name": "Whitey Morgan & the 78s",
+     "mbid": "d6f2bcf1-ceff-400f-89dd-8684e41c13d5",
+     "official_url": "https://www.whiteymorgan.com/",
+     "listen_url": "https://open.spotify.com/artist/2bGK38Qvf603fcckzUYYui",
+     "listen_service": "Spotify"
+    },
     {
      "name": "Mouse Powell",
      "mbid": "92857035-dceb-4f1e-b184-fdf6c6099386",
@@ -7958,6 +8019,25 @@
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "house-of-blues:2027-02-25:westwood",
+   "date": "2027-02-25",
+   "venue": "House of Blues",
+   "city": "San Diego",
+   "performers": [
+    "Westwood",
+    "pryme!"
+   ],
+   "artists": [
+    {
+     "name": "Westwood"
+    },
+    {
+     "name": "pryme!"
+    }
+   ],
+   "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
    "id": "the-holding-company:2027-02-25:north-by-north",
@@ -8389,6 +8469,21 @@
    "venue_url": "https://thesoundsd.com/"
   },
   {
+   "id": "balboa-theatre:2027-02-28:alex-ubago",
+   "date": "2027-02-28",
+   "venue": "Balboa Theatre",
+   "city": "San Diego",
+   "performers": [
+    "Alex Ubago"
+   ],
+   "artists": [
+    {
+     "name": "Alex Ubago"
+    }
+   ],
+   "venue_url": "https://www.balboatheatre.org/"
+  },
+  {
    "id": "belly-up-tavern:2027-02-28:mike-love-solo",
    "date": "2027-02-28",
    "venue": "Belly Up Tavern",
@@ -8547,12 +8642,7 @@
    ],
    "artists": [
     {
-     "name": "Cloud Types",
-     "mbid": "86cf8e5f-d6c5-4238-b2a2-170d601c3f88",
-     "official_url": "https://cloudtypesmusic.com/",
-     "listen_url": "https://cloudtypes.bandcamp.com/track/caboose-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Caboose"
+     "name": "Cloud Types"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -9954,7 +10044,10 @@
    "performers": [
     "Beach Weather",
     "Little Image",
-    "Kid Sistr"
+    "Kid Sistr",
+    "El Primer Instinto",
+    "Tacvbar",
+    "Rocanlover"
    ],
    "artists": [
     {
@@ -9977,6 +10070,15 @@
      "mbid": "d16dcd17-340a-4e9a-b160-180469aeb4d7",
      "listen_url": "https://open.spotify.com/artist/7ysZTe2PbCTqmC2tE1dpCk",
      "listen_service": "Spotify"
+    },
+    {
+     "name": "El Primer Instinto"
+    },
+    {
+     "name": "Tacvbar"
+    },
+    {
+     "name": "Rocanlover"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -10427,6 +10529,21 @@
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
+  },
+  {
+   "id": "the-holding-company:2027-03-20:punk-rock-rodeo-saturday-day-pass",
+   "date": "2027-03-20",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Punk Rock Rodeo Saturday Day Pass"
+   ],
+   "artists": [
+    {
+     "name": "Punk Rock Rodeo Saturday Day Pass"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
   },
   {
    "id": "casbah:2027-03-21:we-are-scientists",
@@ -12378,6 +12495,36 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "humphreys-concerts-by-the-bay:2027-05-04:wilco",
+   "date": "2027-05-04",
+   "venue": "Humphreys Concerts By the Bay",
+   "city": "San Diego",
+   "performers": [
+    "Wilco"
+   ],
+   "artists": [
+    {
+     "name": "Wilco"
+    }
+   ],
+   "venue_url": "https://www.humphreysconcerts.com/"
+  },
+  {
+   "id": "humphreys-concerts-by-the-bay:2027-05-05:wilco",
+   "date": "2027-05-05",
+   "venue": "Humphreys Concerts By the Bay",
+   "city": "San Diego",
+   "performers": [
+    "Wilco"
+   ],
+   "artists": [
+    {
+     "name": "Wilco"
+    }
+   ],
+   "venue_url": "https://www.humphreysconcerts.com/"
+  },
+  {
    "id": "soda-bar:2027-05-05:hotel-mira",
    "date": "2027-05-05",
    "venue": "Soda Bar",
@@ -12888,6 +13035,25 @@
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
+  },
+  {
+   "id": "pechanga-resort-casino:2027-05-21:el-fantasma",
+   "date": "2027-05-21",
+   "venue": "Pechanga Resort & Casino",
+   "city": "Temecula",
+   "performers": [
+    "El Fantasma",
+    "Los Huracanes del Norte"
+   ],
+   "artists": [
+    {
+     "name": "El Fantasma"
+    },
+    {
+     "name": "Los Huracanes del Norte"
+    }
+   ],
+   "venue_url": "https://www.pechanga.com/"
   },
   {
    "id": "quartyard:2027-05-21:the-gamer-tour",
@@ -14008,6 +14174,29 @@
     }
    ],
    "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "petco-park:2027-09-12:forrest-frank",
+   "date": "2027-09-12",
+   "venue": "Petco Park",
+   "city": "San Diego",
+   "performers": [
+    "Forrest Frank",
+    "Phil Wickham",
+    "Andy Mineo"
+   ],
+   "artists": [
+    {
+     "name": "Forrest Frank"
+    },
+    {
+     "name": "Phil Wickham"
+    },
+    {
+     "name": "Andy Mineo"
+    }
+   ],
+   "venue_url": "https://www.mlb.com/padres/ballpark"
   }
  ]
 }

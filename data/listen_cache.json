@@ -1427,7 +1427,7 @@
       "reason": null
     },
     "https://cruecifer.bandcamp.com/": {
-      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -1879,7 +1879,7 @@
       "reason": null
     },
     "https://rayburger.bandcamp.com/": {
-      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2342,7 +2342,7 @@
       "reason": null
     },
     "https://worldsendgirlfriend.bandcamp.com/": {
-      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3432,7 +3432,7 @@
       "reason": null
     },
     "https://theteskeybrothers.bandcamp.com/": {
-      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3515,7 +3515,7 @@
       "reason": null
     },
     "https://moonhooch.bandcamp.com/": {
-      "checked_at": "2026-12-01T06:06:00.682699+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://moonhooch.bandcamp.com/track/one-planet",
@@ -3801,7 +3801,7 @@
       "reason": null
     },
     "https://frontlineassemblyband.bandcamp.com/": {
-      "checked_at": "2026-12-01T06:06:00.682699+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://frontlineassemblyband.bandcamp.com/track/justify-my-love-digital-copy-only",
@@ -3812,7 +3812,7 @@
       "reason": null
     },
     "https://fullxstrength.bandcamp.com/": {
-      "checked_at": "2026-12-01T06:06:00.682699+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://fullxstrength.bandcamp.com/track/intro-clarity-of-mind",
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-07T13:58:34.717563+00:00",
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -4254,6 +4254,28 @@
         "listen_service": "Bandcamp",
         "listen_title": "10",
         "release_url": "https://thirdeyeblind.bandcamp.com/album/thanks-for-everything"
+      },
+      "reason": null
+    },
+    "https://whatevercleveland.bandcamp.com/": {
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://whatevercleveland.bandcamp.com/track/accidents-happen",
+        "listen_service": "Bandcamp",
+        "listen_title": "Accidents Happen",
+        "release_url": "https://whatevercleveland.bandcamp.com/album/jabberwocky"
+      },
+      "reason": null
+    },
+    "https://petrichorva.bandcamp.com/": {
+      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://petrichorva.bandcamp.com/track/saint-francis-satyr",
+        "listen_service": "Bandcamp",
+        "listen_title": "Saint Francis Satyr",
+        "release_url": "https://petrichorva.bandcamp.com/album/ii"
       },
       "reason": null
     }
