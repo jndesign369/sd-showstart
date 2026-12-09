@@ -44,12 +44,15 @@ jobs:
       - name: Choose cached Bandcamp songs or Spotify artist links
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
         run: python listen.py
+      - name: Add listings to the permanent catalog
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
+        run: python archive.py merge
       - name: Save refreshed data
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add shows.json data/artist_cache.json data/listen_cache.json
+          git add shows.json data/artist_cache.json data/listen_cache.json data/archive.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh ConcertsSD listings"
             git push origin HEAD:main
@@ -60,6 +63,7 @@ jobs:
           mkdir -p site
           cp index.html sdmusic.css sdmusic-theme.js sdmusic-theme.xml shows.json VERSION site/
           if [ -d images ]; then cp -R images site/; fi
+          python archive.py build site/archive
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

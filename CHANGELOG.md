@@ -4,6 +4,15 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.6 (2026-12-08)
+
+- Keep a permanent catalog of every listed show in `data/archive.json`, merged
+  on each refresh and backfilled once from earlier saved snapshots.
+- Generate plain static pages by month and by week (Monday to Sunday) with the
+  daily list, plus a catalog search that loads only when someone types.
+- Theme loader now resolves `sdmusic-theme.xml` next to the script so pages in
+  subfolders share it.
+
 ## v0.4.5 (2026-11-24)
 
 - Move page styling to `sdmusic.css`.

@@ -113,5 +113,7 @@ images.
 | `sdmusic-theme.js` | Applies the XML settings to the page |
 | `shows.json` | Generated listings |
 | `data/artist_cache.json` | Generated MusicBrainz response cache |
+| `archive.py` | Merges every listed show into the catalog and builds the month/week pages |
+| `data/archive.json` | Permanent catalog of all shows ever listed (never pruned) |
 | `listen.py` | Background Bandcamp track selection and Spotify fallback |
 | `data/listen_cache.json` | Generated track-selection cache, not deployed |

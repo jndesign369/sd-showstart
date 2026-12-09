@@ -1,6 +1,7 @@
 (function () {
   "use strict";
 
+  const scriptURL = document.currentScript?.src || document.baseURI;
   const root = document.documentElement;
   const repeats = new Set(["no-repeat", "repeat", "repeat-x", "repeat-y", "space", "round"]);
   const hexColor = /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i;
@@ -33,7 +34,7 @@
   }
 
   async function loadTheme() {
-    const response = await fetch("sdmusic-theme.xml");
+    const response = await fetch(new URL("sdmusic-theme.xml", scriptURL));
     if (!response.ok) return;
     const xml = new DOMParser().parseFromString(await response.text(), "application/xml");
     const theme = xml.documentElement;
