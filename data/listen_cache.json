@@ -1361,7 +1361,7 @@
       "reason": null
     },
     "https://svddendeath.bandcamp.com/": {
-      "checked_at": "2026-11-13T16:24:39.506138+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://svddendeath.bandcamp.com/track/slb-2026-bass-canyon-vip",
@@ -1427,7 +1427,7 @@
       "reason": null
     },
     "https://cruecifer.bandcamp.com/": {
-      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -1879,7 +1879,7 @@
       "reason": null
     },
     "https://rayburger.bandcamp.com/": {
-      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-09T17:09:00.018046+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2342,7 +2342,7 @@
       "reason": null
     },
     "https://worldsendgirlfriend.bandcamp.com/": {
-      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-09T17:09:00.018046+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -3300,7 +3300,7 @@
       "reason": null
     },
     "https://worldsworstslc.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://worldsworstslc.bandcamp.com/track/motor-mouth",
@@ -3311,7 +3311,7 @@
       "reason": null
     },
     "https://ryleywalker.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://ryleywalker.bandcamp.com/track/cloud-of-beaujolais",
@@ -3355,7 +3355,7 @@
       "reason": null
     },
     "https://thegyptianlover.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thegyptianlover.bandcamp.com/track/lets-get-down-tonight-instrumental",
@@ -3366,7 +3366,7 @@
       "reason": null
     },
     "https://beansiswack.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://beansiswack.bandcamp.com/track/zwaard-1",
@@ -3377,7 +3377,7 @@
       "reason": null
     },
     "https://dailybreadatl.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://dailybreadatl.bandcamp.com/track/repeat-message",
@@ -3388,7 +3388,7 @@
       "reason": null
     },
     "https://dyingfetus.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://dyingfetus.bandcamp.com/track/into-the-cesspool",
@@ -3399,7 +3399,7 @@
       "reason": null
     },
     "https://cryptopsyofficial.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://cryptopsyofficial.bandcamp.com/track/blasphemy-made-fresh-medley",
@@ -3410,7 +3410,7 @@
       "reason": null
     },
     "https://sonrompepera.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://sonrompepera.bandcamp.com/track/arboledas",
@@ -3421,7 +3421,7 @@
       "reason": null
     },
     "https://durandjonesandtheindications.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://durandjonesandtheindications.bandcamp.com/track/lets-take-our-time",
@@ -3432,7 +3432,7 @@
       "reason": null
     },
     "https://theteskeybrothers.bandcamp.com/": {
-      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3548,7 +3548,7 @@
       "reason": null
     },
     "https://skiimo.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://skiimo.bandcamp.com/track/calvins-song",
@@ -3559,7 +3559,7 @@
       "reason": null
     },
     "https://sherane.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://sherane.bandcamp.com/track/only-yours",
@@ -3823,7 +3823,7 @@
       "reason": null
     },
     "https://reflectors.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://reflectors.bandcamp.com/track/all-the-way-down-2",
@@ -3834,7 +3834,7 @@
       "reason": null
     },
     "https://nebuladrag.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://nebuladrag.bandcamp.com/track/crosses-2",
@@ -3845,7 +3845,7 @@
       "reason": null
     },
     "https://thoughtexperiment.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thoughtexperiment.bandcamp.com/track/outer-space",
@@ -3856,7 +3856,7 @@
       "reason": null
     },
     "https://thenewtrust.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thenewtrust.bandcamp.com/track/last-fathers",
@@ -3867,7 +3867,7 @@
       "reason": null
     },
     "https://violentopposition.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://violentopposition.bandcamp.com/track/victim-complex",
@@ -3878,7 +3878,7 @@
       "reason": null
     },
     "https://hauntmeofficial.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://hauntmeofficial.bandcamp.com/track/bloodlust",
@@ -3889,7 +3889,7 @@
       "reason": null
     },
     "https://midimemory.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://midimemory.bandcamp.com/track/disappear-in-u",
@@ -3900,7 +3900,7 @@
       "reason": null
     },
     "https://a100sband.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://a100sband.bandcamp.com/track/mind-yourself",
@@ -3911,7 +3911,7 @@
       "reason": null
     },
     "https://cryogeyser.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://cryogeyser.bandcamp.com/track/timetetheredtogether",
@@ -3922,7 +3922,7 @@
       "reason": null
     },
     "https://beachweathermusic.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://beachweathermusic.bandcamp.com/track/wolf-2",
@@ -3933,7 +3933,7 @@
       "reason": null
     },
     "https://winyah.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://winyah.bandcamp.com/track/ignition",
@@ -3944,7 +3944,7 @@
       "reason": null
     },
     "https://lilyseabird.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://lilyseabird.bandcamp.com/track/the-pulley",
@@ -3955,7 +3955,7 @@
       "reason": null
     },
     "https://surfingfordaisy.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://surfingfordaisy.bandcamp.com/track/two-grams",
@@ -3966,7 +3966,7 @@
       "reason": null
     },
     "https://forevergrey.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://forevergrey.bandcamp.com/track/opening-windows",
@@ -3977,7 +3977,7 @@
       "reason": null
     },
     "https://meldrop.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://meldrop.bandcamp.com/track/strip-mall",
@@ -3988,7 +3988,7 @@
       "reason": null
     },
     "https://cahoneydrops.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://cahoneydrops.bandcamp.com/track/song-of-you",
@@ -3999,7 +3999,7 @@
       "reason": null
     },
     "https://xorogerharvey.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://xorogerharvey.bandcamp.com/track/blue-mountain",
@@ -4010,7 +4010,7 @@
       "reason": null
     },
     "https://andosan1.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://andosan1.bandcamp.com/track/ill",
@@ -4021,7 +4021,7 @@
       "reason": null
     },
     "https://shadowofintent7.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://shadowofintent7.bandcamp.com/track/prepare-to-die",
@@ -4032,7 +4032,7 @@
       "reason": null
     },
     "https://archspire.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://archspire.bandcamp.com/track/liminal-cypher",
@@ -4043,7 +4043,7 @@
       "reason": null
     },
     "https://disembodiedtyrant.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://disembodiedtyrant.bandcamp.com/track/icarian",
@@ -4054,7 +4054,7 @@
       "reason": null
     },
     "https://enterpriseearth.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://enterpriseearth.bandcamp.com/track/slaves-shall-serve",
@@ -4065,7 +4065,7 @@
       "reason": null
     },
     "https://westsidecowboy.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://westsidecowboy.bandcamp.com/track/kick-stones-the-boys",
@@ -4076,7 +4076,7 @@
       "reason": null
     },
     "https://cavetown.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://cavetown.bandcamp.com/track/skip",
@@ -4087,7 +4087,7 @@
       "reason": null
     },
     "https://devlemons.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://devlemons.bandcamp.com/track/only-one-way-to-know-2",
@@ -4098,13 +4098,13 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-09T01:24:23.928640+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
     },
     "https://earlymoods.bandcamp.com/": {
-      "checked_at": "2026-12-03T17:33:50.055235+00:00",
+      "checked_at": "2026-12-10T18:41:23.201416+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://earlymoods.bandcamp.com/track/ready-for-the-grave",

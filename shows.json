@@ -1,171 +1,11 @@
 {
- "generated_at": "2026-12-09T09:05:12-08:00",
+ "generated_at": "2026-12-10T10:38:35-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 9, 2026"
+  "updated": "December 10, 2026"
  },
  "shows": [
-  {
-   "id": "casbah:2026-12-09:ruby-haunt",
-   "date": "2026-12-09",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Ruby Haunt",
-    "Dream Crease"
-   ],
-   "artists": [
-    {
-     "name": "Ruby Haunt",
-     "mbid": "835affab-1fe7-4696-b496-69ffc2831d65",
-     "listen_url": "https://rubyhaunt.bandcamp.com/track/daystar",
-     "listen_service": "Bandcamp",
-     "listen_title": "Daystar"
-    },
-    {
-     "name": "Dream Crease",
-     "mbid": "1fa508e8-55a9-4633-af01-beeadbea9006"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-09:leeann-atherton",
-   "date": "2026-12-09",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Leeann Atherton"
-   ],
-   "artists": [
-    {
-     "name": "Leeann Atherton",
-     "mbid": "3d7c965b-150b-49b3-ab8c-d706837787f3",
-     "official_url": "http://www.leeannatherton.com/home.html"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-09:sleepwalk",
-   "date": "2026-12-09",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Sleepwalk"
-   ],
-   "artists": [
-    {
-     "name": "Sleepwalk",
-     "mbid": "d44c0826-9a59-4da5-afa8-733bd9b5091d",
-     "official_url": "http://www.sleepwalk-music.com/",
-     "listen_url": "https://open.spotify.com/artist/2IuFcBweR4rG1lQuhHbT2P",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-09:mercury-girl",
-   "date": "2026-12-09",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Mercury Girl",
-    "The Night Blooms",
-    "A Subtle Control"
-   ],
-   "artists": [
-    {
-     "name": "Mercury Girl"
-    },
-    {
-     "name": "The Night Blooms",
-     "mbid": "3a475042-0b90-478b-b988-22ddbdee1a1b",
-     "listen_url": "https://thenightblooms.bandcamp.com/track/wishing-well-3",
-     "listen_service": "Bandcamp",
-     "listen_title": "Wishing Well"
-    },
-    {
-     "name": "A Subtle Control"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-09:re-set",
-   "date": "2026-12-09",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "RE:SET"
-   ],
-   "artists": [
-    {
-     "name": "RE:SET",
-     "mbid": "e887534f-97fc-4d8f-bdef-f08aa01669e4"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-09:vinyl-wednesday",
-   "date": "2026-12-09",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Vinyl Wednesday"
-   ],
-   "artists": [
-    {
-     "name": "Vinyl Wednesday"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-sound:2026-12-09:cannons",
-   "date": "2026-12-09",
-   "venue": "The Sound",
-   "city": "Del Mar",
-   "performers": [
-    "Cannons",
-    "Tania Cassette"
-   ],
-   "artists": [
-    {
-     "name": "Cannons",
-     "mbid": "eb9eb9f8-c691-4fef-9bdf-0cbffbfa42ee",
-     "official_url": "https://cannonstheband.com/",
-     "listen_url": "https://cannonstheband.bandcamp.com/track/round-and-round-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Round and Round"
-    },
-    {
-     "name": "Tania Cassette",
-     "mbid": "bf927b39-5c31-4e0a-9893-89e0517cfd9f",
-     "listen_url": "https://open.spotify.com/artist/7b9ea1qYy8iXBCjGTWphtK",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://thesoundsd.com/"
-  },
-  {
-   "id": "the-tower-bar:2026-12-09:execution-wednesdays-hypnotoads",
-   "date": "2026-12-09",
-   "venue": "The Tower Bar",
-   "city": "San Diego",
-   "performers": [
-    "Execution Wednesdays - Hypnotoads"
-   ],
-   "artists": [
-    {
-     "name": "Execution Wednesdays - Hypnotoads"
-    }
-   ],
-   "venue_url": "https://www.thetowerbar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-10:jd-mcpherson",
    "date": "2026-12-10",
@@ -550,16 +390,24 @@
    "venue_url": "https://www.humphreysbackstagelive.com/"
   },
   {
-   "id": "nova-sd:2026-12-11:marie-vaunt-t78",
+   "id": "nova-sd:2026-12-11:marie-vaunt",
    "date": "2026-12-11",
    "venue": "Nova SD",
    "city": "San Diego",
    "performers": [
-    "Marie Vaunt t78"
+    "Marie Vaunt",
+    "T78 Akona"
    ],
    "artists": [
     {
-     "name": "Marie Vaunt t78"
+     "name": "Marie Vaunt",
+     "mbid": "b60392c4-6c78-45d0-8f9d-7ef9b81fac47",
+     "official_url": "https://marievaunt.com/",
+     "listen_url": "https://open.spotify.com/artist/50KydUSYhBFGorhAgUcrL5",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "T78 Akona"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -719,6 +567,29 @@
     }
    ],
    "venue_url": "https://thesoundsd.com/"
+  },
+  {
+   "id": "the-tower-bar:2026-12-11:the-imbeskulls",
+   "date": "2026-12-11",
+   "venue": "The Tower Bar",
+   "city": "San Diego",
+   "performers": [
+    "The Imbeskulls",
+    "Chumphearts",
+    "Midnight Block - Toy Drive - Bring a toy for entry"
+   ],
+   "artists": [
+    {
+     "name": "The Imbeskulls"
+    },
+    {
+     "name": "Chumphearts"
+    },
+    {
+     "name": "Midnight Block - Toy Drive - Bring a toy for entry"
+    }
+   ],
+   "venue_url": "https://www.thetowerbar.com/"
   },
   {
    "id": "3oz-dive-club:2026-12-12:shaking-presented-by-for-those-who-need-records",
@@ -948,13 +819,22 @@
    ],
    "artists": [
     {
-     "name": "Evil Island"
+     "name": "Evil Island",
+     "mbid": "c34979bd-768b-4317-81e4-30eb3e2710a7",
+     "listen_url": "https://evilisland.bandcamp.com/track/melted-heart-feat-alexis-krauss",
+     "listen_service": "Bandcamp",
+     "listen_title": "Melted Heart (feat. Alexis Krauss)"
     },
     {
-     "name": "Antioch Arrow"
+     "name": "Antioch Arrow",
+     "mbid": "ce71c979-a6bf-4977-a597-df6ed0c4fdf4",
+     "listen_url": "https://open.spotify.com/artist/3fT13UO0znwvCzWeCRMCdy",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Lord Friday the 13th"
+     "name": "Lord Friday the 13th",
+     "mbid": "e80fd022-49b1-4b25-a7ac-0d5b63f60847",
+     "official_url": "https://lordfridaythe13th.wixsite.com/"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -1082,7 +962,10 @@
    ],
    "artists": [
     {
-     "name": "Golden Lion"
+     "name": "Golden Lion",
+     "mbid": "3be73206-7a94-4222-bff5-ae82ce73638b",
+     "listen_url": "https://open.spotify.com/artist/2pgq3l4K4H6kCMeHyri6p0",
+     "listen_service": "Spotify"
     },
     {
      "name": "A Lens To The Sun"
@@ -1125,7 +1008,8 @@
    ],
    "artists": [
     {
-     "name": "The Heeters"
+     "name": "The Heeters",
+     "mbid": "39ba70c9-f8a1-4d77-86e0-fa2edf34ac17"
     },
     {
      "name": "Hailey Marea"
@@ -1300,7 +1184,12 @@
      "name": "Lion Cut & Friends"
     },
     {
-     "name": "The Dimes"
+     "name": "The Dimes",
+     "mbid": "909d5dfc-7d01-4664-a8cf-6a8f18837bd5",
+     "official_url": "http://www.thedimes.com/",
+     "listen_url": "https://thedimes.bandcamp.com/track/stars-and-the-moon",
+     "listen_service": "Bandcamp",
+     "listen_title": "Stars and the Moon"
     },
     {
      "name": "DJ Krys Da Cat"
@@ -1523,7 +1412,8 @@
      "name": "SDSCPA Jazz Ensembles"
     },
     {
-     "name": "Christopher Hollyday"
+     "name": "Christopher Hollyday",
+     "mbid": "140b5adf-91fd-4cdb-94ca-ecc8b2ec714c"
     }
    ],
    "venue_url": "https://dizzysjazz.com/"
@@ -1580,13 +1470,17 @@
    ],
    "artists": [
     {
-     "name": "Bryce Alakai"
+     "name": "Bryce Alakai",
+     "mbid": "00b10e44-c713-4287-9532-99198c4e79ac",
+     "listen_url": "https://open.spotify.com/artist/6xq5N3jccoYOrN19UUbo8B",
+     "listen_service": "Spotify"
     },
     {
      "name": "Toney Handsome"
     },
     {
-     "name": "Negus"
+     "name": "Negus",
+     "mbid": "8abeec8d-d695-4fed-965b-962e48368c61"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -1740,10 +1634,16 @@
    ],
    "artists": [
     {
-     "name": "Bryce Alakai"
+     "name": "Bryce Alakai",
+     "mbid": "00b10e44-c713-4287-9532-99198c4e79ac",
+     "listen_url": "https://open.spotify.com/artist/6xq5N3jccoYOrN19UUbo8B",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Nina Nevra"
+     "name": "Nina Nevra",
+     "mbid": "5a88dd1e-4aeb-4059-a433-7da4aface1ea",
+     "listen_url": "https://open.spotify.com/artist/0LfTLvRKowL8aXYL8NSO7c",
+     "listen_service": "Spotify"
     },
     {
      "name": "SHESAYISE"
@@ -1761,7 +1661,12 @@
    ],
    "artists": [
     {
-     "name": "Willi Carlisle"
+     "name": "Willi Carlisle",
+     "mbid": "2edad2c2-cff9-4a69-96f6-8a53616051b5",
+     "official_url": "https://www.willicarlisle.com/",
+     "listen_url": "https://willicarlisle.bandcamp.com/track/your-hearts-a-big-tent",
+     "listen_service": "Bandcamp",
+     "listen_title": "Your Heart's a Big Tent"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -1925,10 +1830,17 @@
    ],
    "artists": [
     {
-     "name": "SVDDEN DEATH"
+     "name": "SVDDEN DEATH",
+     "mbid": "b8fe4acb-c28e-44be-aff9-ebf572f85d47",
+     "listen_url": "https://svddendeath.bandcamp.com/track/slb-2026-bass-canyon-vip",
+     "listen_service": "Bandcamp",
+     "listen_title": "SLB 2026 BASS CANYON VIP"
     },
     {
-     "name": "Prosecute"
+     "name": "Prosecute",
+     "mbid": "5a513490-bdf4-47c7-9c86-d004ebd2162a",
+     "listen_url": "https://open.spotify.com/artist/29WUwugsDf2hQ5tAZMyR7T",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -2010,7 +1922,8 @@
    ],
    "artists": [
     {
-     "name": "Well Well"
+     "name": "Well Well",
+     "mbid": "e2da30e1-04d1-4b6d-81e9-56719ae3a47e"
     },
     {
      "name": "MOANS"
@@ -2234,6 +2147,21 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-tower-bar:2026-12-20:sd-soul-soul-club",
+   "date": "2026-12-20",
+   "venue": "The Tower Bar",
+   "city": "San Diego",
+   "performers": [
+    "SD Soul Soul Club"
+   ],
+   "artists": [
+    {
+     "name": "SD Soul Soul Club"
+    }
+   ],
+   "venue_url": "https://www.thetowerbar.com/"
   },
   {
    "id": "viejas-arena:2026-12-20:pentatonix",
@@ -3259,6 +3187,33 @@
    "venue_url": "https://novasandiego.com/"
   },
   {
+   "id": "the-banshee:2027-01-01:ricky",
+   "date": "2027-01-01",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Ricky",
+    "Blue Park Suites",
+    "Desire4",
+    "Night Swim"
+   ],
+   "artists": [
+    {
+     "name": "Ricky"
+    },
+    {
+     "name": "Blue Park Suites"
+    },
+    {
+     "name": "Desire4"
+    },
+    {
+     "name": "Night Swim"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
+  },
+  {
    "id": "the-holding-company:2027-01-01:the-imaginary-echoes",
    "date": "2027-01-01",
    "venue": "The Holding Company",
@@ -3520,6 +3475,21 @@
     }
    ],
    "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "casbah:2027-01-06:open-oscillator-61",
+   "date": "2027-01-06",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Open Oscillator #61"
+   ],
+   "artists": [
+    {
+     "name": "Open Oscillator #61"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
   },
   {
    "id": "music-box:2027-01-06:seapoodle",
@@ -5509,6 +5479,29 @@
    "venue_url": "https://www.sdcivic.org/"
   },
   {
+   "id": "soda-bar:2027-01-26:crunk-witch",
+   "date": "2027-01-26",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Crunk Witch",
+    "Astrodice",
+    "Jacks Maniaks"
+   ],
+   "artists": [
+    {
+     "name": "Crunk Witch"
+    },
+    {
+     "name": "Astrodice"
+    },
+    {
+     "name": "Jacks Maniaks"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "belly-up-tavern:2027-01-27:fred-tackett-scott-sharrard",
    "date": "2027-01-27",
    "venue": "Belly Up Tavern",
@@ -7003,6 +6996,21 @@
    "venue_url": "https://theholdingcompanyob.com/"
   },
   {
+   "id": "the-magnolia:2027-02-12:corazon-de-mana",
+   "date": "2027-02-12",
+   "venue": "The Magnolia",
+   "city": "El Cajon",
+   "performers": [
+    "Corazon De Mana"
+   ],
+   "artists": [
+    {
+     "name": "Corazon De Mana"
+    }
+   ],
+   "venue_url": "https://www.magnoliasd.com/"
+  },
+  {
    "id": "the-observatory-north-park:2027-02-12:the-bouncing-souls",
    "date": "2027-02-12",
    "venue": "The Observatory North Park",
@@ -7043,17 +7051,13 @@
    "venue": "Belly Up Tavern",
    "city": "Solana Beach",
    "performers": [
-    "Dead Man's Party",
-    "Black-52s"
+    "Dead Man's Party"
    ],
    "artists": [
     {
      "name": "Dead Man's Party",
      "mbid": "7ad47089-4732-4406-909d-19fff066685b",
      "official_url": "http://deadmansparty.com/"
-    },
-    {
-     "name": "Black-52s"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -9266,6 +9270,21 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "casbah:2027-03-09:rebounder",
+   "date": "2027-03-09",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Rebounder"
+   ],
+   "artists": [
+    {
+     "name": "Rebounder"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
    "id": "house-of-blues:2027-03-09:the-wilder-blue",
    "date": "2027-03-09",
    "venue": "House of Blues",
@@ -10017,6 +10036,29 @@
    "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
+   "id": "pechanga-arena:2027-03-13:ella-langley",
+   "date": "2027-03-13",
+   "venue": "Pechanga Arena",
+   "city": "San Diego",
+   "performers": [
+    "Ella Langley",
+    "Flatland Cavalry",
+    "Kassi Ashton"
+   ],
+   "artists": [
+    {
+     "name": "Ella Langley"
+    },
+    {
+     "name": "Flatland Cavalry"
+    },
+    {
+     "name": "Kassi Ashton"
+    }
+   ],
+   "venue_url": "https://www.pechangaarenasd.com/"
+  },
+  {
    "id": "pechanga-resort-casino:2027-03-13:los-tigres-del-norte",
    "date": "2027-03-13",
    "venue": "Pechanga Resort & Casino",
@@ -10425,11 +10467,15 @@
    "venue": "Casbah",
    "city": "San Diego",
    "performers": [
-    "Caiola"
+    "Caiola",
+    "Pr\u00f3xima Parada (Nico Solo)"
    ],
    "artists": [
     {
      "name": "Caiola"
+    },
+    {
+     "name": "Pr\u00f3xima Parada (Nico Solo)"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -10599,6 +10645,21 @@
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
+  },
+  {
+   "id": "casbah:2027-03-22:delivery",
+   "date": "2027-03-22",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Delivery"
+   ],
+   "artists": [
+    {
+     "name": "Delivery"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
   },
   {
    "id": "soda-bar:2027-03-22:lily-seabird",
@@ -11039,6 +11100,21 @@
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
+  },
+  {
+   "id": "quartyard:2027-03-30:gyedu-blay-ambolley",
+   "date": "2027-03-30",
+   "venue": "Quartyard",
+   "city": "San Diego",
+   "performers": [
+    "Gyedu-Blay Ambolley"
+   ],
+   "artists": [
+    {
+     "name": "Gyedu-Blay Ambolley"
+    }
+   ],
+   "venue_url": "https://quartyardsd.com/"
   },
   {
    "id": "soma:2027-03-31:gus-dapperton",
@@ -11887,6 +11963,21 @@
    "venue_url": "https://www.observatorysd.com"
   },
   {
+   "id": "the-holding-company:2027-04-17:wacken-metal-battle-usa",
+   "date": "2027-04-17",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Wacken Metal Battle USA"
+   ],
+   "artists": [
+    {
+     "name": "Wacken Metal Battle USA"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
    "id": "the-sound:2027-04-17:the-morgan-wallen-experience",
    "date": "2027-04-17",
    "venue": "The Sound",
@@ -12147,11 +12238,19 @@
    "venue": "Casbah",
    "city": "San Diego",
    "performers": [
-    "Red Aunts"
+    "Red Aunts",
+    "Pink Noise",
+    "Goldettes"
    ],
    "artists": [
     {
      "name": "Red Aunts"
+    },
+    {
+     "name": "Pink Noise"
+    },
+    {
+     "name": "Goldettes"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -12749,6 +12848,21 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "house-of-blues:2027-05-04:adam-doleac",
+   "date": "2027-05-04",
+   "venue": "House of Blues",
+   "city": "San Diego",
+   "performers": [
+    "Adam Doleac"
+   ],
+   "artists": [
+    {
+     "name": "Adam Doleac"
+    }
+   ],
+   "venue_url": "https://www.houseofblues.com/sandiego"
+  },
+  {
    "id": "humphreys-concerts-by-the-bay:2027-05-04:wilco",
    "date": "2027-05-04",
    "venue": "Humphreys Concerts By the Bay",
@@ -12848,19 +12962,10 @@
    ],
    "artists": [
     {
-     "name": "Silversun Pickups",
-     "mbid": "b5bd9f88-962e-4730-84a7-795592ba42e8",
-     "official_url": "http://www.silversunpickups.com/",
-     "listen_url": "https://silversunpickups.bandcamp.com/track/new-wave",
-     "listen_service": "Bandcamp",
-     "listen_title": "New Wave"
+     "name": "Silversun Pickups"
     },
     {
-     "name": "Hannah Cole",
-     "mbid": "b7bd30f3-7a65-411f-a32e-972412699f12",
-     "listen_url": "https://hannahcole.bandcamp.com/track/switchbacks",
-     "listen_service": "Bandcamp",
-     "listen_title": "Switchbacks"
+     "name": "Hannah Cole"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -13063,14 +13168,33 @@
    "venue": "Casbah",
    "city": "San Diego",
    "performers": [
-    "North America 2027 Peel Dream Magazine"
+    "North America 2027 Peel Dream Magazine",
+    "Jawdropped"
    ],
    "artists": [
     {
      "name": "North America 2027 Peel Dream Magazine"
+    },
+    {
+     "name": "Jawdropped"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "quartyard:2027-05-13:hurray-for-the-riff-raff",
+   "date": "2027-05-13",
+   "venue": "Quartyard",
+   "city": "San Diego",
+   "performers": [
+    "Hurray for the Riff Raff"
+   ],
+   "artists": [
+    {
+     "name": "Hurray for the Riff Raff"
+    }
+   ],
+   "venue_url": "https://quartyardsd.com/"
   },
   {
    "id": "snapdragon-stadium:2027-05-13:metallica",
@@ -13330,6 +13454,21 @@
    "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
+   "id": "music-box:2027-05-21:marc-scibilia",
+   "date": "2027-05-21",
+   "venue": "Music Box",
+   "city": "San Diego",
+   "performers": [
+    "Marc Scibilia"
+   ],
+   "artists": [
+    {
+     "name": "Marc Scibilia"
+    }
+   ],
+   "venue_url": "https://www.musicboxsd.com/"
+  },
+  {
    "id": "pechanga-resort-casino:2027-05-21:el-fantasma",
    "date": "2027-05-21",
    "venue": "Pechanga Resort & Casino",
@@ -13569,11 +13708,7 @@
    ],
    "artists": [
     {
-     "name": "Stray Kids",
-     "mbid": "142b343d-bf5a-428c-a64f-6d1a7566bbe9",
-     "official_url": "http://straykids.jype.com/",
-     "listen_url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE",
-     "listen_service": "Spotify"
+     "name": "Stray Kids"
     }
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark"
@@ -13784,7 +13919,8 @@
    "performers": [
     "Creed",
     "Shinedown",
-    "Tim Montana"
+    "Tim Montana",
+    "DJ Rock Feed"
    ],
    "artists": [
     {
@@ -13807,6 +13943,9 @@
      "official_url": "http://www.timmontana.com/",
      "listen_url": "https://open.spotify.com/artist/5RM955coCWa6UkFtlMapwC",
      "listen_service": "Spotify"
+    },
+    {
+     "name": "DJ Rock Feed"
     }
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/"
