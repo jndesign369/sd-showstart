@@ -58,8 +58,10 @@ h1 { font-size: 1.5rem; margin: 0 0 4px; }
   font: inherit; color: var(--text); background: var(--bg);
   border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px;
 }
-.controls input[type="search"] { min-width: 0; flex: 1; }
-.controls select { max-width: 45%; }
+.controls input[type="search"] { flex: 1 1 220px; min-width: 180px; }
+.controls select { flex: 0 1 190px; min-width: 0; max-width: 45%; }
+.controls .date-filter { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: #f2f2f2; }
+.controls input[type="date"] { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 5px 6px; color-scheme: dark; }
 .controls :focus-visible { outline: 2px solid #89c2ff; outline-offset: 2px; }
 .legend { font-size: 0.85rem; color: #f2f2f2; margin-left: auto; white-space: nowrap; }
 
@@ -103,6 +105,8 @@ footer p { margin: 4px 0; }
 @media (max-width: 640px) {
   html { scroll-padding-top: 144px; }
   .controls input[type="search"], .controls select { flex: 0 0 100%; max-width: 100%; }
+  .controls .date-filter { flex: 1 1 40%; }
+  .controls .date-filter input { flex: 1; min-width: 0; }
   .table-wrap { overflow-x: visible; }
   table { min-width: 0; }
   thead { display: none; }

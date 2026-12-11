@@ -4,6 +4,11 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.7 (2026-12-11)
+
+- Add From and To date filters to the upcoming shows page. Picking one date
+  shows that single day; the range is limited to dates that have listings.
+
 ## v0.4.6 (2026-12-08)
 
 - Keep a permanent catalog of every listed show in `data/archive.json`, merged

@@ -19,6 +19,8 @@
   <div class="controls">
     <input id="q" type="search" placeholder="Search artist or venue..." aria-label="Search shows">
     <select id="venue" aria-label="Filter by venue"><option value="">All venues</option></select>
+    <label class="date-filter">From <input id="from" type="date" aria-label="Show date from"></label>
+    <label class="date-filter">To <input id="to" type="date" aria-label="Show date to"></label>
     <span class="legend" id="count"></span>
   </div>
 
@@ -48,7 +50,7 @@
 (function () {
   "use strict";
 
-  var state = { shows: [], query: "", venue: "", sortKey: "date", sortDir: 1 };
+  var state = { shows: [], query: "", venue: "", from: "", to: "", sortKey: "date", sortDir: 1 };
 
   var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   var DAYS = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
@@ -101,6 +103,8 @@
     var today = todayISO();
     return state.shows.filter(function (s) {
       if (s.date < today) return false;
+      if (state.from && s.date < state.from) return false;
+      if (state.to && s.date > state.to) return false;
       if (state.venue && s.venue !== state.venue) return false;
       if (q && ((s.performers || []).join(" ") + " " + s.venue).toLowerCase().indexOf(q) === -1) return false;
       return true;
@@ -159,11 +163,27 @@
   document.getElementById("venue").addEventListener("change", function (e) {
     state.venue = e.target.value; render();
   });
+  var fromInput = document.getElementById("from"), toInput = document.getElementById("to");
+  fromInput.addEventListener("change", function () {
+    state.from = fromInput.value;
+    // Picking a start date with no end date shows that single day.
+    if (state.from && (!state.to || state.to < state.from)) { state.to = state.from; toInput.value = state.to; }
+    toInput.min = state.from || fromInput.min;
+    render();
+  });
+  toInput.addEventListener("change", function () {
+    state.to = toInput.value;
+    if (state.to && state.from && state.from > state.to) { state.from = state.to; fromInput.value = state.from; }
+    render();
+  });
 
   fetch("shows.json", { cache: "no-store" })
     .then(function (r) { return r.json(); })
     .then(function (data) {
       state.shows = data.shows || [];
+      var dates = state.shows.map(function (s) { return s.date; }).sort();
+      var lo = todayISO(), hi = dates.length ? dates[dates.length - 1] : lo;
+      [fromInput, toInput].forEach(function (el) { el.min = lo; el.max = hi; });
       fillSelect("venue", [...new Set(state.shows.map(function (s) { return s.venue; }))].sort());
       var meta = data.source && data.source.updated
         ? "Source last updated " + data.source.updated : "";
