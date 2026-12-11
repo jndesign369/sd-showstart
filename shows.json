@@ -1,236 +1,11 @@
 {
- "generated_at": "2026-12-10T10:38:35-08:00",
+ "generated_at": "2026-12-11T11:54:16-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 10, 2026"
+  "updated": "December 11, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-10:jd-mcpherson",
-   "date": "2026-12-10",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "JD McPherson",
-    "Melissa Carper"
-   ],
-   "artists": [
-    {
-     "name": "JD McPherson",
-     "mbid": "84c7cb93-0622-4b90-8d53-ee2b4650097f",
-     "official_url": "http://www.jdmcpherson.com/",
-     "listen_url": "https://open.spotify.com/artist/6u5mhJXgAKPTj6YVlZSPY9",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Melissa Carper",
-     "mbid": "471c36a0-7543-43ef-9d5c-046f54ed4b77",
-     "official_url": "https://www.melissacarper.com/",
-     "listen_url": "https://melissacarper.bandcamp.com/track/borned-in-ya",
-     "listen_service": "Bandcamp",
-     "listen_title": "Borned In Ya"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2026-12-10:buck-meek",
-   "date": "2026-12-10",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Buck Meek",
-    "Kisser"
-   ],
-   "artists": [
-    {
-     "name": "Buck Meek",
-     "mbid": "b8780175-4ff4-4d87-8e54-999f70dbb5ec",
-     "official_url": "https://www.buckmeekmusic.com/",
-     "listen_url": "https://buckmeek.bandcamp.com/track/under-the-bridge",
-     "listen_service": "Bandcamp",
-     "listen_title": "Under The Bridge"
-    },
-    {
-     "name": "Kisser",
-     "mbid": "4d1a313a-a76c-46d1-9f20-7f50742627ce"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "house-of-blues:2026-12-10:keenan-trevon",
-   "date": "2026-12-10",
-   "venue": "House of Blues",
-   "city": "San Diego",
-   "performers": [
-    "Keenan TreVon",
-    "Kai True",
-    "Sienna Alexandra"
-   ],
-   "artists": [
-    {
-     "name": "Keenan TreVon",
-     "mbid": "5867f4ef-c539-4c87-b243-5e7a0f9d0e76"
-    },
-    {
-     "name": "Kai True"
-    },
-    {
-     "name": "Sienna Alexandra"
-    }
-   ],
-   "venue_url": "https://www.houseofblues.com/sandiego"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-10:blue-healers",
-   "date": "2026-12-10",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Blue Healers"
-   ],
-   "artists": [
-    {
-     "name": "Blue Healers",
-     "mbid": "5199e9f7-a795-4a25-a362-dcf9cc3d76f5"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-10:fat",
-   "date": "2026-12-10",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Fat",
-    "Evil Children",
-    "Cut Loose"
-   ],
-   "artists": [
-    {
-     "name": "Fat",
-     "mbid": "a6a4c910-2b22-4a6f-aebe-805b176c47b8",
-     "official_url": "http://www.fat-joe.com/",
-     "listen_url": "https://open.spotify.com/artist/3ScY9CQxNLQei8Umvpx5g6",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Evil Children",
-     "mbid": "39a4993d-818a-4aff-a189-bc47a425a95a",
-     "listen_url": "https://fatevilchildren.bandcamp.com/track/cant-stop",
-     "listen_service": "Bandcamp",
-     "listen_title": "Can't Stop"
-    },
-    {
-     "name": "Cut Loose",
-     "mbid": "eefef530-b21a-455f-a6ba-bddb37ffc732"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-10:the-burbank-police-department",
-   "date": "2026-12-10",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "The Burbank Police Department",
-    "Angstentine",
-    "Werita",
-    "Zinn Trevelyn"
-   ],
-   "artists": [
-    {
-     "name": "The Burbank Police Department"
-    },
-    {
-     "name": "Angstentine"
-    },
-    {
-     "name": "Werita"
-    },
-    {
-     "name": "Zinn Trevelyn"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-10:long-beach-dub-all-stars",
-   "date": "2026-12-10",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "Long Beach Dub All Stars"
-   ],
-   "artists": [
-    {
-     "name": "Long Beach Dub All Stars"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-10:feliz-navidead",
-   "date": "2026-12-10",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Feliz Navidead"
-   ],
-   "artists": [
-    {
-     "name": "Feliz Navidead"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-magnolia:2026-12-10:david-bisbal",
-   "date": "2026-12-10",
-   "venue": "The Magnolia",
-   "city": "El Cajon",
-   "performers": [
-    "David Bisbal"
-   ],
-   "artists": [
-    {
-     "name": "David Bisbal",
-     "mbid": "95c8b6b7-1e24-4987-804c-024f6b05cd91",
-     "official_url": "http://www.davidbisbal.com/",
-     "listen_url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://www.magnoliasd.com/"
-  },
-  {
-   "id": "the-tower-bar:2026-12-10:dj-chuck-terror",
-   "date": "2026-12-10",
-   "venue": "The Tower Bar",
-   "city": "San Diego",
-   "performers": [
-    "DJ Chuck Terror",
-    "Diagnostic",
-    "Mexi.Surf"
-   ],
-   "artists": [
-    {
-     "name": "DJ Chuck Terror"
-    },
-    {
-     "name": "Diagnostic",
-     "mbid": "d173d722-83e1-434f-81a8-b99872f11169"
-    },
-    {
-     "name": "Mexi.Surf"
-    }
-   ],
-   "venue_url": "https://www.thetowerbar.com/"
-  },
   {
    "id": "3oz-dive-club:2026-12-11:sam-binga",
    "date": "2026-12-11",
@@ -625,21 +400,6 @@
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "house-of-blues:2026-12-12:22gfay",
-   "date": "2026-12-12",
-   "venue": "House of Blues",
-   "city": "San Diego",
-   "performers": [
-    "22gfay"
-   ],
-   "artists": [
-    {
-     "name": "22gfay"
-    }
-   ],
-   "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
    "id": "humphreys-backstage-live:2026-12-12:michele-lundeen",
@@ -1459,6 +1219,21 @@
    "venue_url": "https://www.humphreysbackstagelive.com/"
   },
   {
+   "id": "lou-lou-s:2026-12-17:gilbert-castellanos-the-new-latin-jazz-sextet-supperclub",
+   "date": "2026-12-17",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "GILBERT CASTELLANOS & THE NEW LATIN JAZZ SEXTET - SUPPERCLUB"
+   ],
+   "artists": [
+    {
+     "name": "GILBERT CASTELLANOS & THE NEW LATIN JAZZ SEXTET - SUPPERCLUB"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
    "id": "nova-sd:2026-12-17:bryce-alakai",
    "date": "2026-12-17",
    "venue": "Nova SD",
@@ -1512,18 +1287,10 @@
    ],
    "artists": [
     {
-     "name": "Dark Chisme",
-     "mbid": "2df279da-29e0-42d8-9e1e-0e3fd722f3d3",
-     "listen_url": "https://darkchisme.bandcamp.com/track/raw",
-     "listen_service": "Bandcamp",
-     "listen_title": "Raw"
+     "name": "Dark Chisme"
     },
     {
-     "name": "Twin Ritual",
-     "mbid": "766ed2a7-cb50-4ed4-bea2-81a9e22c237e",
-     "listen_url": "https://twinritual.bandcamp.com/track/move-to-the-music",
-     "listen_service": "Bandcamp",
-     "listen_title": "Move to the Music"
+     "name": "Twin Ritual"
     },
     {
      "name": "Disco Goth (DJ set)"
@@ -3023,17 +2790,17 @@
    "venue_url": "https://bellyup.com/"
   },
   {
-   "id": "casbah:2026-12-31:casbah-and-borgcube-productions-present-starcrawler",
+   "id": "casbah:2026-12-31:starcrawler",
    "date": "2026-12-31",
    "venue": "Casbah",
    "city": "San Diego",
    "performers": [
-    "Casbah and Borgcube Productions present Starcrawler",
+    "Starcrawler",
     "Plague Vendor"
    ],
    "artists": [
     {
-     "name": "Casbah and Borgcube Productions present Starcrawler"
+     "name": "Starcrawler"
     },
     {
      "name": "Plague Vendor"
@@ -3153,25 +2920,6 @@
    "venue_url": "https://bellyup.com/"
   },
   {
-   "id": "casbah:2027-01-01:casbah-and-borgcube-productions-present-starcrawler",
-   "date": "2027-01-01",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Casbah and Borgcube Productions present Starcrawler",
-    "Plague Vendor"
-   ],
-   "artists": [
-    {
-     "name": "Casbah and Borgcube Productions present Starcrawler"
-    },
-    {
-     "name": "Plague Vendor"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
    "id": "nova-sd:2027-01-01:wax-motif-not-not-clay-goldin",
    "date": "2027-01-01",
    "venue": "Nova SD",
@@ -3274,7 +3022,8 @@
    "city": "San Diego",
    "performers": [
     "Casbah and Borgcube Productions present Starcrawler",
-    "Plague Vendor"
+    "Plague Vendor",
+    "Microblades"
    ],
    "artists": [
     {
@@ -3282,6 +3031,9 @@
     },
     {
      "name": "Plague Vendor"
+    },
+    {
+     "name": "Microblades"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -3404,6 +3156,21 @@
     },
     {
      "name": "lan Curtis"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "soda-bar:2027-01-05:12-rods",
+   "date": "2027-01-05",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "12 Rods"
+   ],
+   "artists": [
+    {
+     "name": "12 Rods"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -3736,8 +3503,7 @@
    ],
    "artists": [
     {
-     "name": "In The End",
-     "mbid": "06fdc2b2-a621-47d2-9fdf-a247e04c72df"
+     "name": "In The End"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -3813,9 +3579,7 @@
    ],
    "artists": [
     {
-     "name": "Who's Bad",
-     "mbid": "35b0e8d6-d8f3-49a0-8597-ad3680364b18",
-     "official_url": "http://www.whosbadmusic.com/"
+     "name": "Who's Bad"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -4640,16 +4404,16 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
-   "id": "nova-sd:2027-01-17:sidequest-360",
+   "id": "nova-sd:2027-01-17:sidequest-360-stedicam-kyky",
    "date": "2027-01-17",
    "venue": "Nova SD",
    "city": "San Diego",
    "performers": [
-    "Sidequest 360\u00b0"
+    "Sidequest 360\u00b0 Stedicam | KYKY"
    ],
    "artists": [
     {
-     "name": "Sidequest 360\u00b0"
+     "name": "Sidequest 360\u00b0 Stedicam | KYKY"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -4830,12 +4594,7 @@
    ],
    "artists": [
     {
-     "name": "Bebel Gilberto",
-     "mbid": "8777a849-fb4e-4430-9918-170f619c5286",
-     "official_url": "http://bebelgilberto.com/",
-     "listen_url": "https://bebelgilberto.bandcamp.com/track/samba-da-bencao",
-     "listen_service": "Bandcamp",
-     "listen_title": "Samba Da Bencao"
+     "name": "Bebel Gilberto"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -4939,7 +4698,8 @@
    "city": "San Diego",
    "performers": [
     "Alan Vuong",
-    "Cullen Dayne"
+    "Cullen Dayne",
+    "Last Known Species"
    ],
    "artists": [
     {
@@ -4950,6 +4710,9 @@
     },
     {
      "name": "Cullen Dayne"
+    },
+    {
+     "name": "Last Known Species"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -5110,6 +4873,29 @@
     }
    ],
    "venue_url": "https://www.pechanga.com/"
+  },
+  {
+   "id": "the-banshee:2027-01-22:dragd",
+   "date": "2027-01-22",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Dragd",
+    "Guys in Real Life",
+    "Sisterfreak"
+   ],
+   "artists": [
+    {
+     "name": "Dragd"
+    },
+    {
+     "name": "Guys in Real Life"
+    },
+    {
+     "name": "Sisterfreak"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
   },
   {
    "id": "the-sound:2027-01-22:portugal-the-man",
@@ -6034,12 +5820,7 @@
    ],
    "artists": [
     {
-     "name": "Trestles",
-     "mbid": "cd3808ec-5766-42c4-90eb-fa6b0c1a3c95",
-     "official_url": "https://www.trestlesband.com/",
-     "listen_url": "https://trestlesmusic.bandcamp.com/track/ode-to-sander",
-     "listen_service": "Bandcamp",
-     "listen_title": "Ode to Sander"
+     "name": "Trestles"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -6845,6 +6626,21 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "casbah:2027-02-11:bruvvy",
+   "date": "2027-02-11",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Bruvvy"
+   ],
+   "artists": [
+    {
+     "name": "Bruvvy"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
    "id": "harrah-s-resort-southern-california:2027-02-11:blue-october",
    "date": "2027-02-11",
    "venue": "Harrah's Resort Southern California",
@@ -6922,11 +6718,7 @@
    ],
    "artists": [
     {
-     "name": "Air Supply",
-     "mbid": "df9a1914-7fad-4900-bdd4-d7811712a2a8",
-     "official_url": "http://www.airsupplymusic.com/",
-     "listen_url": "https://open.spotify.com/artist/4xXCRXOfQKQ2gjWxNhNzYW",
-     "listen_service": "Spotify"
+     "name": "Air Supply"
     }
    ],
    "venue_url": "https://harrahssocal.com/"
@@ -6941,11 +6733,7 @@
    ],
    "artists": [
     {
-     "name": "Railroad Earth",
-     "mbid": "b2e2abfa-fb1e-4be0-b500-56c4584f41cd",
-     "official_url": "http://www.railroadearth.com/",
-     "listen_url": "https://open.spotify.com/artist/6ijT84fUReKCGYV3MjhB2y",
-     "listen_service": "Spotify"
+     "name": "Railroad Earth"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -7163,7 +6951,8 @@
    "venue": "House of Blues",
    "city": "San Diego",
    "performers": [
-    "Forrest Nolan"
+    "Forrest Nolan",
+    "Lola Blue"
    ],
    "artists": [
     {
@@ -7171,6 +6960,9 @@
      "mbid": "0b7c8ad9-f324-481e-b0b7-9524ec043e0a",
      "listen_url": "https://open.spotify.com/artist/3M8UUCqb0mIEn5S2lO13yv",
      "listen_service": "Spotify"
+    },
+    {
+     "name": "Lola Blue"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -7418,6 +7210,21 @@
     }
    ],
    "venue_url": "https://dizzysjazz.com/"
+  },
+  {
+   "id": "nova-sd:2027-02-19:infected-mushroom",
+   "date": "2027-02-19",
+   "venue": "Nova SD",
+   "city": "San Diego",
+   "performers": [
+    "Infected Mushroom"
+   ],
+   "artists": [
+    {
+     "name": "Infected Mushroom"
+    }
+   ],
+   "venue_url": "https://novasandiego.com/"
   },
   {
    "id": "soda-bar:2027-02-19:battalion-of-saints",
@@ -8373,29 +8180,16 @@
    ],
    "artists": [
     {
-     "name": "Joyce Wrice",
-     "mbid": "04fa0b75-c2fa-4fdd-9f0e-8c62f221ba8f",
-     "official_url": "http://www.joycewrice.com/",
-     "listen_url": "https://joycewrice.bandcamp.com/track/tell-me-acapella",
-     "listen_service": "Bandcamp",
-     "listen_title": "tell me (acapella)"
+     "name": "Joyce Wrice"
     },
     {
-     "name": "Girlfriend",
-     "mbid": "f8f653b9-11d6-4f6b-adc1-4bfd146e7b7d",
-     "official_url": "http://www.worlds-end-girlfriend.org/",
-     "listen_url": "https://open.spotify.com/artist/3lqgWxgqJb19h62n19FKQp",
-     "listen_service": "Spotify"
+     "name": "Girlfriend"
     },
     {
-     "name": "rjtheweirdo",
-     "mbid": "1a289163-f0ac-4a6e-a2d4-96f197bbc156",
-     "listen_url": "https://open.spotify.com/artist/5XWVWbQiBVEEXZSFyEsUcW",
-     "listen_service": "Spotify"
+     "name": "rjtheweirdo"
     },
     {
-     "name": "Mixed Feelings",
-     "mbid": "56a81fe0-8402-462f-bf04-7710f1857a00"
+     "name": "Mixed Feelings"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -8467,6 +8261,21 @@
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
+  },
+  {
+   "id": "quartyard:2027-02-28:matt-faulk-friends-presented-by-public-domain",
+   "date": "2027-02-28",
+   "venue": "Quartyard",
+   "city": "San Diego",
+   "performers": [
+    "MATT FAULK & FRIENDS - Presented by Public Domain\u2122"
+   ],
+   "artists": [
+    {
+     "name": "MATT FAULK & FRIENDS - Presented by Public Domain\u2122"
+    }
+   ],
+   "venue_url": "https://quartyardsd.com/"
   },
   {
    "id": "soda-bar:2027-02-28:blu-khrysis",
@@ -9040,17 +8849,10 @@
    ],
    "artists": [
     {
-     "name": "Moontricks",
-     "mbid": "23fc6dff-c119-432e-b9e8-2f712a0bdd6d",
-     "listen_url": "https://open.spotify.com/artist/6o52orvClP7ba1qV4zMVlg",
-     "listen_service": "Spotify"
+     "name": "Moontricks"
     },
     {
-     "name": "Will Evans",
-     "mbid": "617696c0-178d-4d44-915d-b346e751d5b2",
-     "official_url": "https://www.willevans.com/",
-     "listen_url": "https://open.spotify.com/artist/73spEk5voL22ZXjoSXZmh8",
-     "listen_service": "Spotify"
+     "name": "Will Evans"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -9172,8 +8974,7 @@
      "name": "Grieves Grieves Horrorshow"
     },
     {
-     "name": "Street Sweepers",
-     "mbid": "27057538-3ca6-44bc-a875-4f2ab238a52d"
+     "name": "Street Sweepers"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -9387,19 +9188,10 @@
    ],
    "artists": [
     {
-     "name": "Beach Bunny",
-     "mbid": "bdb2e504-7372-4f5b-a6c7-d578021c53b5",
-     "official_url": "https://www.beachbunnymusic.com/",
-     "listen_url": "https://beachbunny.bandcamp.com/track/july-3",
-     "listen_service": "Bandcamp",
-     "listen_title": "July"
+     "name": "Beach Bunny"
     },
     {
-     "name": "Daisy Grenade",
-     "mbid": "2362c421-77e7-487a-9949-6b0642f60bd2",
-     "official_url": "https://www.daisygrenade.com/",
-     "listen_url": "https://open.spotify.com/artist/3Pj6dfWTnH3sYHctX0EZMH",
-     "listen_service": "Spotify"
+     "name": "Daisy Grenade"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -9438,10 +9230,7 @@
    ],
    "artists": [
     {
-     "name": "veggi",
-     "mbid": "922450bc-7268-4f2c-b9c9-eea10dea289c",
-     "listen_url": "https://open.spotify.com/artist/1hrOvw6197WGlXcIBJAp7v",
-     "listen_service": "Spotify"
+     "name": "veggi"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -10259,6 +10048,21 @@
    "venue_url": "https://www.houseofblues.com/sandiego"
   },
   {
+   "id": "soda-bar:2027-03-17:bay-ledges",
+   "date": "2027-03-17",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Bay Ledges"
+   ],
+   "artists": [
+    {
+     "name": "Bay Ledges"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
    "id": "the-magnolia:2027-03-17:black-jacket-symphony",
    "date": "2027-03-17",
    "venue": "The Magnolia",
@@ -10490,11 +10294,7 @@
    ],
    "artists": [
     {
-     "name": "Noah Rinker",
-     "mbid": "ed61b679-e58e-4061-bc82-717f03fc3bd0",
-     "official_url": "https://www.noahrinker.com/",
-     "listen_url": "https://open.spotify.com/artist/7Iz5t3KpNWPtB2uB2YyeN6",
-     "listen_service": "Spotify"
+     "name": "Noah Rinker"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -10694,8 +10494,7 @@
    ],
    "artists": [
     {
-     "name": "Oscar Lindsey",
-     "mbid": "6198dafd-9515-49a5-925c-1cb056d92ae4"
+     "name": "Oscar Lindsey"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -11330,6 +11129,25 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "casbah:2027-04-04:mike-watt",
+   "date": "2027-04-04",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "mike watt",
+    "the missingmen"
+   ],
+   "artists": [
+    {
+     "name": "mike watt"
+    },
+    {
+     "name": "the missingmen"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
    "id": "soma:2027-04-04:delta-sleep",
    "date": "2027-04-04",
    "venue": "SOMA",
@@ -11797,18 +11615,10 @@
    ],
    "artists": [
     {
-     "name": "almost a.m.",
-     "mbid": "bb02d517-3c0d-4f6f-8538-9888ad105070",
-     "official_url": "https://almost-am.com/",
-     "listen_url": "https://open.spotify.com/artist/4Z2wzyq0l5fihW1OrsGtMt",
-     "listen_service": "Spotify"
+     "name": "almost a.m."
     },
     {
-     "name": "moony",
-     "mbid": "d1548f19-4d62-4ab0-b5ec-14554e1b6fb1",
-     "official_url": "http://www.moony.it/",
-     "listen_url": "https://open.spotify.com/artist/1FXHK05nyBt3fmMYfQljRi",
-     "listen_service": "Spotify"
+     "name": "moony"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -11929,12 +11739,7 @@
    ],
    "artists": [
     {
-     "name": "Earth Tongue",
-     "mbid": "e8953f62-0a60-4450-8d2a-482281ec966e",
-     "official_url": "https://earthtongue.co.nz/",
-     "listen_url": "https://earthtongue.bandcamp.com/track/dimly-lit-cadaver",
-     "listen_service": "Bandcamp",
-     "listen_title": "Dimly Lit Cadaver"
+     "name": "Earth Tongue"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -12179,10 +11984,7 @@
    ],
    "artists": [
     {
-     "name": "The Robert Cray Band",
-     "mbid": "9adffe09-8bea-4f08-a409-923ecb3d029d",
-     "listen_url": "https://open.spotify.com/artist/6cAtGdArQhrU7tTBoeWY3P",
-     "listen_service": "Spotify"
+     "name": "The Robert Cray Band"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -13560,18 +13362,10 @@
    ],
    "artists": [
     {
-     "name": "Whitney",
-     "mbid": "0307edfc-437c-4b48-8700-80680e66a228",
-     "official_url": "http://www.whitneyhouston.com/",
-     "listen_url": "https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP",
-     "listen_service": "Spotify"
+     "name": "Whitney"
     },
     {
-     "name": "Tyler Ballgame",
-     "mbid": "b354fdfa-5d8e-46ef-b76e-5bd1ed05a59c",
-     "listen_url": "https://tylerballgame.bandcamp.com/track/live-it-down",
-     "listen_service": "Bandcamp",
-     "listen_title": "Live It Down"
+     "name": "Tyler Ballgame"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -13712,6 +13506,21 @@
     }
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark"
+  },
+  {
+   "id": "casbah:2027-05-27:runner-and-bobby",
+   "date": "2027-05-27",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Runner and Bobby"
+   ],
+   "artists": [
+    {
+     "name": "Runner and Bobby"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
   },
   {
    "id": "pechanga-resort-casino:2027-05-31:heart",
@@ -14513,25 +14322,13 @@
    ],
    "artists": [
     {
-     "name": "Fall Out Boy",
-     "mbid": "516cef4d-0718-4007-9939-f9b38af3f784",
-     "official_url": "https://www.falloutboy.com/",
-     "listen_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
-     "listen_service": "Spotify"
+     "name": "Fall Out Boy"
     },
     {
-     "name": "The Offspring",
-     "mbid": "23a03e33-a603-404e-bcbf-2c00159d7067",
-     "official_url": "https://www.offspring.com/",
-     "listen_url": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ",
-     "listen_service": "Spotify"
+     "name": "The Offspring"
     },
     {
-     "name": "Good Charlotte",
-     "mbid": "b267ca80-034e-4dc1-9ed4-ec45f1fed41d",
-     "official_url": "http://www.goodcharlotte.com/",
-     "listen_url": "https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS",
-     "listen_service": "Spotify"
+     "name": "Good Charlotte"
     },
     {
      "name": "The Story So Far",

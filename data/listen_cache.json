@@ -1427,7 +1427,7 @@
       "reason": null
     },
     "https://cruecifer.bandcamp.com/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -1879,7 +1879,7 @@
       "reason": null
     },
     "https://rayburger.bandcamp.com/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -3432,13 +3432,13 @@
       "reason": null
     },
     "https://theteskeybrothers.bandcamp.com/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
     },
     "https://bigsandyandhisflyriteboys.bandcamp.com/": {
-      "checked_at": "2026-12-04T13:48:56.491511+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://bigsandyandhisflyriteboys.bandcamp.com/track/power-of-the-45",
@@ -3449,7 +3449,7 @@
       "reason": null
     },
     "https://deathvalleygirls.bandcamp.com/": {
-      "checked_at": "2026-12-04T13:48:56.491511+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://deathvalleygirls.bandcamp.com/track/welcome-to-earth",
@@ -3460,7 +3460,7 @@
       "reason": null
     },
     "https://sevendust.bandcamp.com/": {
-      "checked_at": "2026-12-04T13:48:56.491511+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://sevendust.bandcamp.com/track/unbreakable",
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-10T18:41:23.201416+00:00",
+      "checked_at": "2026-12-11T19:54:48.491611+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
