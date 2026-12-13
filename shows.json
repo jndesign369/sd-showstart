@@ -1,182 +1,11 @@
 {
- "generated_at": "2026-12-12T10:38:32-08:00",
+ "generated_at": "2026-12-13T10:06:37-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 11, 2026"
  },
  "shows": [
-  {
-   "id": "3oz-dive-club:2026-12-12:shaking-presented-by-for-those-who-need-records",
-   "date": "2026-12-12",
-   "venue": "3OZ Dive Club",
-   "city": "San Diego",
-   "performers": [
-    "SHAKING - Presented by For Those Who Need Records"
-   ],
-   "artists": [
-    {
-     "name": "SHAKING - Presented by For Those Who Need Records"
-    }
-   ],
-   "venue_url": "https://3ozdiveclub.com/"
-  },
-  {
-   "id": "casbah:2026-12-12:ramonesx",
-   "date": "2026-12-12",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Ramonesx",
-    "Living Eyes"
-   ],
-   "artists": [
-    {
-     "name": "Ramonesx"
-    },
-    {
-     "name": "Living Eyes",
-     "mbid": "21ab4acc-3b6c-4c0e-b4e8-7f15963a1d76"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-12:michele-lundeen",
-   "date": "2026-12-12",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Michele Lundeen",
-    "Groove Squad"
-   ],
-   "artists": [
-    {
-     "name": "Michele Lundeen"
-    },
-    {
-     "name": "Groove Squad",
-     "mbid": "0f8a441b-bf98-4460-9657-647f7dfec548",
-     "listen_url": "https://open.spotify.com/artist/00PIxbW3vjktPYCCIvB2PL",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "pechanga-resort-casino:2026-12-12:ruco-chan",
-   "date": "2026-12-12",
-   "venue": "Pechanga Resort & Casino",
-   "city": "Temecula",
-   "performers": [
-    "Ruco Chan",
-    "Elaine Yiu"
-   ],
-   "artists": [
-    {
-     "name": "Ruco Chan"
-    },
-    {
-     "name": "Elaine Yiu"
-    }
-   ],
-   "venue_url": "https://www.pechanga.com/"
-  },
-  {
-   "id": "quartyard:2026-12-12:harbour",
-   "date": "2026-12-12",
-   "venue": "Quartyard",
-   "city": "San Diego",
-   "performers": [
-    "HARBOUR"
-   ],
-   "artists": [
-    {
-     "name": "HARBOUR",
-     "mbid": "068f4d3e-94d0-4bfb-a145-c08e08eeaed7",
-     "official_url": "http://harbourtheband.com/",
-     "listen_url": "https://harbourtheband.bandcamp.com/track/livin",
-     "listen_service": "Bandcamp",
-     "listen_title": "Livin'"
-    }
-   ],
-   "venue_url": "https://quartyardsd.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-12:cumbia-kult",
-   "date": "2026-12-12",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Cumbia Kult"
-   ],
-   "artists": [
-    {
-     "name": "Cumbia Kult"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-magnolia:2026-12-12:san-diego-gay-men-s-chorus",
-   "date": "2026-12-12",
-   "venue": "The Magnolia",
-   "city": "El Cajon",
-   "performers": [
-    "San Diego Gay Men's Chorus"
-   ],
-   "artists": [
-    {
-     "name": "San Diego Gay Men's Chorus"
-    }
-   ],
-   "venue_url": "https://www.magnoliasd.com/"
-  },
-  {
-   "id": "the-sound:2026-12-12:the-string-cheese-incident",
-   "date": "2026-12-12",
-   "venue": "The Sound",
-   "city": "Del Mar",
-   "performers": [
-    "The String Cheese Incident"
-   ],
-   "artists": [
-    {
-     "name": "The String Cheese Incident",
-     "mbid": "cff95140-6d57-498a-8834-10eb72865b29",
-     "official_url": "https://www.stringcheeseincident.com/",
-     "listen_url": "https://open.spotify.com/artist/7N3JfLDzzjXdPbsyco7X0l",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://thesoundsd.com/"
-  },
-  {
-   "id": "the-tower-bar:2026-12-12:the-zeros",
-   "date": "2026-12-12",
-   "venue": "The Tower Bar",
-   "city": "San Diego",
-   "performers": [
-    "The Zeros",
-    "Juvenile Wrecks",
-    "Homless Sexuals"
-   ],
-   "artists": [
-    {
-     "name": "The Zeros",
-     "mbid": "170ad651-7b80-4baf-b772-43841efab031",
-     "listen_url": "https://open.spotify.com/artist/39KwCUfxTyIasDijrgwhRn",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Juvenile Wrecks"
-    },
-    {
-     "name": "Homless Sexuals"
-    }
-   ],
-   "venue_url": "https://www.thetowerbar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-13:the-bobby-lees",
    "date": "2026-12-13",
@@ -927,10 +756,18 @@
    ],
    "artists": [
     {
-     "name": "Dark Chisme"
+     "name": "Dark Chisme",
+     "mbid": "2df279da-29e0-42d8-9e1e-0e3fd722f3d3",
+     "listen_url": "https://darkchisme.bandcamp.com/track/raw",
+     "listen_service": "Bandcamp",
+     "listen_title": "Raw"
     },
     {
-     "name": "Twin Ritual"
+     "name": "Twin Ritual",
+     "mbid": "766ed2a7-cb50-4ed4-bea2-81a9e22c237e",
+     "listen_url": "https://twinritual.bandcamp.com/track/move-to-the-music",
+     "listen_service": "Bandcamp",
+     "listen_title": "Move to the Music"
     },
     {
      "name": "Disco Goth (DJ set)"
@@ -1239,6 +1076,7 @@
     {
      "name": "SVDDEN DEATH",
      "mbid": "b8fe4acb-c28e-44be-aff9-ebf572f85d47",
+     "official_url": "http://www.svddendeath.com/",
      "listen_url": "https://svddendeath.bandcamp.com/track/slb-2026-bass-canyon-vip",
      "listen_service": "Bandcamp",
      "listen_title": "SLB 2026 BASS CANYON VIP"
@@ -1333,10 +1171,18 @@
      "mbid": "e2da30e1-04d1-4b6d-81e9-56719ae3a47e"
     },
     {
-     "name": "MOANS"
+     "name": "MOANS",
+     "mbid": "38cc6f1d-bb1e-4a80-bec2-d2cf4ae07786",
+     "listen_url": "https://themoans.bandcamp.com/track/cyber-knife",
+     "listen_service": "Bandcamp",
+     "listen_title": "Cyber-Knife"
     },
     {
-     "name": "BRUIN"
+     "name": "BRUIN",
+     "mbid": "f22287f0-4949-4cd8-917b-f52c762b60b7",
+     "listen_url": "https://tenseimusic.bandcamp.com/track/stormspirit",
+     "listen_service": "Bandcamp",
+     "listen_title": "Stormspirit"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"

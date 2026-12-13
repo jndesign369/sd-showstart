@@ -211410,564 +211410,564 @@
       }
     },
     "/artist/b8fe4acb-c28e-44be-aff9-ebf572f85d47?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-05T11:16:33.385991+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "end-area": null,
-        "country": "US",
-        "id": "b8fe4acb-c28e-44be-aff9-ebf572f85d47",
-        "life-span": {
-          "ended": false,
-          "end": null,
-          "begin": null
-        },
-        "type": "Person",
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
-        "area": {
-          "disambiguation": "",
-          "type": null,
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "type-id": null,
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "name": "United States",
-          "sort-name": "United States"
-        },
-        "gender": "Male",
-        "begin-area": null,
         "isnis": [],
-        "disambiguation": "DJ and producer",
-        "ipis": [
-          "00821350475",
-          "00821350671"
-        ],
-        "name": "SVDDEN DEATH",
-        "sort-name": "SVDDEN DEATH",
+        "life-span": {
+          "begin": null,
+          "end": null,
+          "ended": false
+        },
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "begin-area": null,
         "relations": [
           {
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "Sudden Death",
-            "target-type": "url",
+            "type": "bandcamp",
+            "attributes": [],
             "url": {
               "resource": "https://svddendeath.bandcamp.com/",
               "id": "a7d0c5bb-3a3e-4d34-8760-927433671e49"
             },
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "begin": null,
+            "target-type": "url",
             "ended": false,
             "end": null,
-            "type": "bandcamp",
-            "attributes": [],
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88"
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "Sudden Death"
           },
           {
-            "end": "2025-12-17",
-            "ended": true,
+            "type": "discography page",
+            "attributes": [],
+            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
             "url": {
               "id": "e816aba4-1dd1-4c5c-b7c9-c341cfb0a602",
               "resource": "https://jaxsta.com/profile/c544d532-5d46-59e4-9448-f8e2fba7212a/catalogue"
             },
-            "direction": "forward",
-            "attribute-values": {},
-            "target-credit": "",
-            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
-            "attributes": [],
-            "type": "discography page",
-            "attribute-ids": {},
             "begin": null,
             "target-type": "url",
-            "source-credit": ""
+            "ended": true,
+            "end": "2025-12-17",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": ""
           },
           {
+            "target-credit": "",
             "source-credit": "Sudden Death",
-            "target-type": "url",
-            "begin": null,
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
             "attribute-ids": {},
             "type": "discogs",
             "attributes": [],
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "direction": "forward",
-            "attribute-values": {},
-            "target-credit": "",
             "url": {
               "id": "54dedcd0-932f-4fcb-842a-2faa6843b72c",
               "resource": "https://www.discogs.com/artist/5375145"
             },
-            "end": null,
-            "ended": false
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "begin": null,
+            "target-type": "url"
           },
           {
-            "end": null,
-            "ended": false,
             "direction": "forward",
-            "attribute-values": {},
+            "source-credit": "",
             "target-credit": "",
+            "target-type": "url",
+            "begin": null,
             "url": {
               "resource": "https://monstercat.fandom.com/wiki/SVDDEN_DEATH",
               "id": "bb43b08a-3e58-48fb-be77-95e2637300b9"
             },
-            "attributes": [],
             "type-id": "f484f897-81cc-406e-96f9-cd799a04ee24",
             "type": "fanpage",
-            "attribute-ids": {},
-            "begin": null,
-            "target-type": "url",
-            "source-credit": ""
-          },
-          {
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null,
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "attributes": [],
-            "type": "free streaming",
-            "ended": false,
-            "end": null,
-            "url": {
-              "id": "c0406355-d10e-430e-939a-125acc2ce103",
-              "resource": "https://open.spotify.com/artist/2u01kCKA5wDvvztuH8lyT0"
-            },
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward"
-          },
-          {
-            "ended": false,
-            "end": null,
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
-            "url": {
-              "id": "b58729d2-80ed-4190-82c1-033f75218bdd",
-              "resource": "https://www.deezer.com/artist/12428974"
-            },
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attributes": [],
-            "type": "free streaming",
             "attribute-ids": {},
-            "begin": null,
-            "target-type": "url",
-            "source-credit": ""
-          },
-          {
-            "url": {
-              "id": "8f11d982-4e48-4961-9e7f-00ea0bbd805d",
-              "resource": "https://www.monstercat.com/artist/svdden-death"
-            },
-            "direction": "forward",
             "attribute-values": {},
-            "target-credit": "",
-            "end": null,
-            "ended": false,
-            "type": "free streaming",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url"
-          },
-          {
-            "source-credit": "",
-            "target-type": "url",
-            "begin": null,
-            "attribute-ids": {},
-            "type": "lyrics",
-            "attributes": [],
-            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
-            "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
-            "url": {
-              "id": "4be97bf4-562a-4e6e-b85d-f6d2240dc1ca",
-              "resource": "https://genius.com/artists/Svdden-death"
-            },
             "end": null,
             "ended": false
           },
           {
+            "end": null,
+            "ended": false,
             "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "url": {
+              "id": "c0406355-d10e-430e-939a-125acc2ce103",
+              "resource": "https://open.spotify.com/artist/2u01kCKA5wDvvztuH8lyT0"
+            },
+            "type": "free streaming",
+            "attributes": [],
+            "target-type": "url",
+            "begin": null,
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "url": {
+              "id": "b58729d2-80ed-4190-82c1-033f75218bdd",
+              "resource": "https://www.deezer.com/artist/12428974"
+            },
+            "attributes": [],
+            "type": "free streaming",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "free streaming",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "url": {
+              "id": "8f11d982-4e48-4961-9e7f-00ea0bbd805d",
+              "resource": "https://www.monstercat.com/artist/svdden-death"
+            },
             "begin": null,
             "target-type": "url",
-            "source-credit": "",
             "ended": false,
             "end": null,
-            "url": {
-              "id": "a11ba992-5eef-44bb-83b1-a6ff30c65a5f",
-              "resource": "http://www.svddendeath.com/"
-            },
-            "target-credit": "",
             "attribute-values": {},
-            "direction": "forward",
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "attribute-ids": {}
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "begin": null,
+            "target-type": "url",
+            "type": "lyrics",
             "attributes": [],
-            "type": "official homepage"
+            "url": {
+              "resource": "https://genius.com/artists/Svdden-death",
+              "id": "4be97bf4-562a-4e6e-b85d-f6d2240dc1ca"
+            },
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
+          },
+          {
+            "type": "official homepage",
+            "attributes": [],
+            "url": {
+              "resource": "http://www.svddendeath.com/",
+              "id": "a11ba992-5eef-44bb-83b1-a6ff30c65a5f"
+            },
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "begin": null,
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": ""
           },
           {
             "end": null,
             "ended": false,
-            "direction": "forward",
-            "attribute-values": {},
-            "target-credit": "",
-            "url": {
-              "id": "6fa6a8b2-ad71-4f46-8a80-513952c8bc20",
-              "resource": "https://rateyourmusic.com/artist/svdden-death"
-            },
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attributes": [],
-            "type": "other databases",
             "attribute-ids": {},
-            "begin": null,
+            "attribute-values": {},
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/svdden-death",
+              "id": "6fa6a8b2-ad71-4f46-8a80-513952c8bc20"
+            },
+            "type": "other databases",
+            "attributes": [],
             "target-type": "url",
+            "begin": null,
+            "direction": "forward",
+            "target-credit": "",
             "source-credit": "Sudden Death"
           },
           {
-            "attribute-ids": {},
-            "begin": null,
             "target-type": "url",
-            "source-credit": "",
-            "end": null,
-            "ended": false,
+            "begin": null,
             "url": {
-              "id": "a54cbd42-ee11-4ed3-9453-fb1dc4850b91",
-              "resource": "https://open.qobuz.com/artist/3955559"
+              "resource": "https://open.qobuz.com/artist/3955559",
+              "id": "a54cbd42-ee11-4ed3-9453-fb1dc4850b91"
             },
-            "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
             "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
             "attributes": [],
-            "type": "purchase for download"
+            "type": "purchase for download",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": ""
           },
           {
-            "attributes": [],
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "type": "purchase for download",
-            "end": null,
-            "ended": false,
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": "",
+            "target-type": "url",
+            "begin": null,
             "url": {
               "resource": "https://www.beatport.com/artist/svdden-death/619296",
               "id": "fbf54d9a-4095-41af-bbde-3d0972c7da79"
             },
-            "direction": "forward",
-            "attribute-values": {},
-            "target-credit": "",
-            "target-type": "url",
-            "source-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "type": "purchase for download",
+            "attributes": [],
             "attribute-ids": {},
-            "begin": null
+            "attribute-values": {},
+            "end": null,
+            "ended": false
           },
           {
-            "attribute-ids": {},
-            "begin": null,
-            "target-type": "url",
+            "target-credit": "",
             "source-credit": "",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
             "end": null,
             "ended": false,
-            "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
+            "target-type": "url",
+            "begin": null,
             "url": {
               "id": "8caa2295-6dfb-49b5-8291-8d8b8054f3fa",
               "resource": "https://twitter.com/svddendeath"
             },
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attributes": [],
-            "type": "social network"
+            "type": "social network",
+            "attributes": []
           },
           {
-            "attribute-ids": {},
-            "begin": null,
             "target-type": "url",
-            "source-credit": "",
-            "ended": false,
-            "end": null,
-            "target-credit": "",
-            "attribute-values": {},
-            "direction": "forward",
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "url": {
               "resource": "https://www.facebook.com/danny.howland.3",
               "id": "fe123297-d2cb-4170-abce-e5c1815e1379"
             },
             "attributes": [],
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network"
-          },
-          {
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attributes": [],
             "type": "social network",
+            "attribute-ids": {},
+            "attribute-values": {},
             "end": null,
             "ended": false,
-            "url": {
-              "id": "9f537f4a-6cfa-41f3-8966-e17b52c08e6f",
-              "resource": "https://www.facebook.com/suddendeath"
-            },
             "direction": "forward",
-            "attribute-values": {},
             "target-credit": "",
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null
+            "source-credit": ""
           },
           {
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "target-type": "url",
             "attributes": [],
             "type": "social network",
-            "end": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "url": {
+              "resource": "https://www.facebook.com/suddendeath",
+              "id": "9f537f4a-6cfa-41f3-8966-e17b52c08e6f"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
             "ended": false,
-            "url": {
-              "id": "33bba74d-c050-44ac-80be-664332965017",
-              "resource": "https://www.instagram.com/svddendeath/"
-            },
+            "end": null,
             "direction": "forward",
             "target-credit": "",
-            "attribute-values": {},
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null
+            "source-credit": ""
           },
           {
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward",
+            "begin": null,
+            "target-type": "url",
             "type": "social network",
             "attributes": [],
+            "url": {
+              "resource": "https://www.instagram.com/svddendeath/",
+              "id": "33bba74d-c050-44ac-80be-664332965017"
+            },
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null
+          },
+          {
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": true,
+            "target-type": "url",
+            "begin": null,
             "url": {
               "resource": "https://twitter.com/suddendeathdub",
               "id": "377681b9-0cc3-471e-8d94-eff514f3f24f"
             },
-            "target-credit": "",
-            "attribute-values": {},
-            "direction": "forward",
-            "ended": true,
-            "end": null,
-            "source-credit": "Sudden Death",
-            "target-type": "url",
-            "begin": null,
-            "attribute-ids": {}
-          },
-          {
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null,
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attributes": [],
             "type": "social network",
-            "ended": true,
-            "end": null,
-            "attribute-values": {},
-            "target-credit": "",
             "direction": "forward",
-            "url": {
-              "id": "407ed217-9cf0-473f-bde2-ef7f4d71bbbd",
-              "resource": "https://twitter.com/svddendeathdub"
-            }
-          },
-          {
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://soundcloud.com/enterthevoyd/",
-              "id": "5b23318e-8f1f-4618-bd9f-1c4ab9364a7c"
-            },
-            "ended": false,
-            "end": null,
-            "type": "soundcloud",
-            "attributes": [],
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url"
-          },
-          {
-            "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
-            "url": {
-              "resource": "https://soundcloud.com/sudden-death-music",
-              "id": "725b8435-fb86-4ade-9f60-98a7ab418016"
-            },
-            "end": null,
-            "ended": false,
-            "type": "soundcloud",
-            "attributes": [],
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "begin": null,
-            "attribute-ids": {},
             "source-credit": "Sudden Death",
-            "target-type": "url"
+            "target-credit": ""
           },
           {
-            "type": "soundcloud",
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "attributes": [],
             "direction": "forward",
             "target-credit": "",
-            "attribute-values": {},
+            "source-credit": "",
+            "begin": null,
+            "target-type": "url",
+            "type": "social network",
+            "attributes": [],
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "url": {
-              "resource": "https://soundcloud.com/svddendeath",
-              "id": "27a26cf6-e6eb-4843-a9e7-52f0ec223d94"
+              "resource": "https://twitter.com/svddendeathdub",
+              "id": "407ed217-9cf0-473f-bde2-ef7f4d71bbbd"
             },
-            "end": null,
-            "ended": false,
-            "source-credit": "",
-            "target-type": "url",
-            "begin": null,
-            "attribute-ids": {}
-          },
-          {
-            "source-credit": "",
-            "target-type": "url",
-            "begin": null,
+            "attribute-values": {},
             "attribute-ids": {},
-            "type": "streaming",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attributes": [],
-            "target-credit": "",
-            "attribute-values": {},
-            "direction": "forward",
-            "url": {
-              "resource": "https://music.apple.com/us/artist/1236984166",
-              "id": "bf1cbd99-916e-4c9b-a228-b9d02d296a0d"
-            },
-            "ended": false,
+            "ended": true,
             "end": null
           },
           {
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attributes": [],
-            "type": "streaming",
-            "ended": false,
-            "end": null,
-            "target-credit": "",
-            "attribute-values": {},
-            "direction": "forward",
-            "url": {
-              "resource": "https://open.qobuz.com/artist/3955559",
-              "id": "a54cbd42-ee11-4ed3-9453-fb1dc4850b91"
-            },
-            "target-type": "url",
             "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
             "attribute-ids": {},
-            "begin": null
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "url": {
+              "id": "5b23318e-8f1f-4618-bd9f-1c4ab9364a7c",
+              "resource": "https://soundcloud.com/enterthevoyd/"
+            },
+            "type": "soundcloud",
+            "attributes": []
           },
           {
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url",
-            "direction": "forward",
-            "attribute-values": {},
-            "target-credit": "",
-            "url": {
-              "id": "eddb7994-acdc-4cc7-86bb-3dbda47080ab",
-              "resource": "https://player.monstercat.app/artist/svdden-death"
-            },
-            "end": null,
-            "ended": false,
-            "type": "streaming",
-            "attributes": [],
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161"
-          },
-          {
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "type": "streaming",
             "ended": false,
             "end": null,
-            "url": {
-              "id": "5beeb49e-4742-4d9e-90da-53abde75a980",
-              "resource": "https://tidal.com/artist/8757024"
-            },
-            "target-credit": "",
             "attribute-values": {},
+            "attribute-ids": {},
+            "type": "soundcloud",
+            "attributes": [],
+            "url": {
+              "id": "725b8435-fb86-4ade-9f60-98a7ab418016",
+              "resource": "https://soundcloud.com/sudden-death-music"
+            },
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "begin": null,
+            "target-type": "url",
+            "target-credit": "",
+            "source-credit": "Sudden Death",
             "direction": "forward"
           },
           {
             "source-credit": "",
-            "target-type": "url",
-            "begin": null,
-            "attribute-ids": {},
-            "type": "wikidata",
-            "attributes": [],
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "url": {
-              "id": "0a9f3ccb-4d49-400d-9ecb-4e61aa7f193d",
-              "resource": "https://www.wikidata.org/wiki/Q67100836"
-            },
-            "attribute-values": {},
             "target-credit": "",
             "direction": "forward",
+            "begin": null,
+            "target-type": "url",
+            "type": "soundcloud",
+            "attributes": [],
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "url": {
+              "id": "27a26cf6-e6eb-4843-a9e7-52f0ec223d94",
+              "resource": "https://soundcloud.com/svddendeath"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
             "ended": false,
             "end": null
           },
           {
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null,
-            "type-id": "29651736-fa6d-48e4-aadc-a557c6add1cb",
-            "attributes": [],
-            "type": "wikipedia",
             "ended": false,
             "end": null,
-            "target-credit": "",
             "attribute-values": {},
-            "direction": "forward",
+            "attribute-ids": {},
+            "type": "streaming",
+            "attributes": [],
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "url": {
-              "resource": "https://www.wikidata.org/wiki/Q67100836",
-              "id": "0a9f3ccb-4d49-400d-9ecb-4e61aa7f193d"
-            }
+              "resource": "https://music.apple.com/us/artist/1236984166",
+              "id": "bf1cbd99-916e-4c9b-a228-b9d02d296a0d"
+            },
+            "begin": null,
+            "target-type": "url",
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "resource": "https://open.qobuz.com/artist/3955559",
+              "id": "a54cbd42-ee11-4ed3-9453-fb1dc4850b91"
+            },
+            "type": "streaming",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward"
+          },
+          {
+            "attributes": [],
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "resource": "https://player.monstercat.app/artist/svdden-death",
+              "id": "eddb7994-acdc-4cc7-86bb-3dbda47080ab"
+            },
+            "begin": null,
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "type": "streaming",
+            "attributes": [],
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "resource": "https://tidal.com/artist/8757024",
+              "id": "5beeb49e-4742-4d9e-90da-53abde75a980"
+            },
+            "begin": null,
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "begin": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "wikidata",
+            "url": {
+              "id": "0a9f3ccb-4d49-400d-9ecb-4e61aa7f193d",
+              "resource": "https://www.wikidata.org/wiki/Q67100836"
+            },
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null
           },
           {
             "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
             "target-type": "url",
+            "type": "wikipedia",
+            "attributes": [],
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q67100836",
+              "id": "0a9f3ccb-4d49-400d-9ecb-4e61aa7f193d"
+            },
+            "type-id": "29651736-fa6d-48e4-aadc-a557c6add1cb",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "begin": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "youtube",
             "url": {
               "resource": "https://www.youtube.com/channel/UC7KzjYfJvfCTFvbMbw_BhUw",
               "id": "dbd790ce-f8f6-459e-bc96-9e7795e2aea3"
             },
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
             "direction": "forward",
-            "attribute-values": {},
             "target-credit": "",
-            "end": null,
-            "ended": false,
-            "type": "youtube",
-            "attributes": [],
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0"
+            "source-credit": ""
           },
           {
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "begin": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "youtube music",
             "url": {
               "id": "9a8dd602-fade-4330-a753-54b55c267e18",
               "resource": "https://music.youtube.com/channel/UCnBoBwOynW4PKWA-lAZ_xEQ"
             },
-            "direction": "forward",
-            "attribute-values": {},
-            "target-credit": "",
-            "end": null,
-            "ended": false,
-            "type": "youtube music",
-            "attributes": [],
-            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url"
+            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4"
           }
-        ]
+        ],
+        "ipis": [
+          "00821350475",
+          "00821350671"
+        ],
+        "gender": "Male",
+        "name": "SVDDEN DEATH",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "disambiguation": "DJ and producer",
+        "area": {
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "disambiguation": "",
+          "sort-name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null,
+          "type": null,
+          "name": "United States"
+        },
+        "sort-name": "SVDDEN DEATH",
+        "id": "b8fe4acb-c28e-44be-aff9-ebf572f85d47",
+        "end-area": null
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Gigi De Lana\\\"\"}": {
@@ -352899,9 +352899,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"MOANS\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "created": "2026-11-09T11:54:44.271Z",
+        "created": "2026-12-13T18:08:24.641Z",
         "count": 8,
         "offset": 0,
         "artists": [
@@ -353082,99 +353082,99 @@
       }
     },
     "/artist/38cc6f1d-bb1e-4a80-bec2-d2cf4ae07786?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
+        "name": "the MOANS",
+        "relations": [
+          {
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "e36bec61-f804-4be9-81da-7ec28d310e33",
+              "resource": "https://themoans.bandcamp.com/"
+            },
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "source-credit": "",
+            "type": "bandcamp",
+            "begin": null
+          },
+          {
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "41ab306f-ca48-423a-ab18-53cdf5f9acd3",
+              "resource": "https://www.discogs.com/artist/2886562"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "discogs",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "55c0e34b-c436-42e5-abe2-3619157cf4b5",
+              "resource": "https://www.facebook.com/themoans"
+            },
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "source-credit": "",
+            "type": "social network",
+            "begin": null,
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": []
+          }
+        ],
         "gender-id": null,
-        "ipis": [],
         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "38cc6f1d-bb1e-4a80-bec2-d2cf4ae07786",
+        "country": "US",
+        "begin-area": null,
+        "sort-name": "MOANS, the",
+        "life-span": {
+          "begin": null,
+          "ended": false,
+          "end": null
+        },
+        "ipis": [],
+        "isnis": [],
+        "end-area": null,
+        "gender": null,
+        "disambiguation": "",
+        "type": "Group",
         "area": {
           "iso-3166-1-codes": [
             "US"
           ],
           "type": null,
           "sort-name": "United States",
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "type-id": null,
           "disambiguation": "",
-          "name": "United States"
-        },
-        "disambiguation": "",
-        "end-area": null,
-        "relations": [
-          {
-            "url": {
-              "resource": "https://themoans.bandcamp.com/",
-              "id": "e36bec61-f804-4be9-81da-7ec28d310e33"
-            },
-            "end": null,
-            "source-credit": "",
-            "target-credit": "",
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "begin": null,
-            "attribute-ids": {},
-            "attributes": [],
-            "attribute-values": {},
-            "target-type": "url",
-            "ended": false,
-            "direction": "forward",
-            "type": "bandcamp"
-          },
-          {
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "url": {
-              "id": "41ab306f-ca48-423a-ab18-53cdf5f9acd3",
-              "resource": "https://www.discogs.com/artist/2886562"
-            },
-            "type": "discogs",
-            "attribute-ids": {},
-            "begin": null,
-            "attribute-values": {},
-            "attributes": [],
-            "ended": false,
-            "target-type": "url",
-            "direction": "forward"
-          },
-          {
-            "url": {
-              "resource": "https://www.facebook.com/themoans",
-              "id": "55c0e34b-c436-42e5-abe2-3619157cf4b5"
-            },
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "source-credit": "",
-            "target-credit": "",
-            "end": null,
-            "direction": "forward",
-            "target-type": "url",
-            "ended": false,
-            "attributes": [],
-            "attribute-values": {},
-            "begin": null,
-            "attribute-ids": {},
-            "type": "social network"
-          }
-        ],
-        "isnis": [],
-        "country": "US",
-        "type": "Group",
-        "sort-name": "MOANS, the",
-        "begin-area": null,
-        "id": "38cc6f1d-bb1e-4a80-bec2-d2cf4ae07786",
-        "name": "the MOANS",
-        "life-span": {
-          "end": null,
-          "begin": null,
-          "ended": false
-        },
-        "gender": null
+          "name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"BRUIN\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "created": "2026-11-09T11:54:46.515Z",
+        "created": "2026-12-13T18:08:56.623Z",
         "count": 46,
         "offset": 0,
         "artists": [
@@ -353440,31 +353440,6 @@
             }
           },
           {
-            "id": "9284d07d-4af8-49f1-9afa-d949dd04fe9d",
-            "type": "Person",
-            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-            "score": 99,
-            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
-            "name": "Onne Bruin",
-            "sort-name": "Bruin, Onne",
-            "gender": "male",
-            "country": "NL",
-            "area": {
-              "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
-              "type": "Country",
-              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
-              "name": "Netherlands",
-              "sort-name": "Netherlands",
-              "life-span": {
-                "ended": null
-              }
-            },
-            "disambiguation": "Dutch drummer",
-            "life-span": {
-              "ended": null
-            }
-          },
-          {
             "id": "06831f04-b540-470f-b564-1147b56ff1e1",
             "type": "Person",
             "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
@@ -353503,239 +353478,248 @@
               "begin": "1988",
               "ended": null
             }
+          },
+          {
+            "id": "f97d45f7-68a7-4359-bfc5-c787605575d6",
+            "score": 99,
+            "name": "Bruin Mandje",
+            "sort-name": "Bruin Mandje",
+            "life-span": {
+              "ended": null
+            }
           }
         ]
       }
     },
     "/artist/f22287f0-4949-4cd8-917b-f52c762b60b7?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "gender": "Male",
-        "ipis": [],
-        "isnis": [],
-        "sort-name": "Bruin, de, Joren",
-        "area": {
-          "name": "Amsterdam",
-          "disambiguation": "",
-          "type-id": null,
-          "sort-name": "Amsterdam",
-          "type": null,
-          "id": "e8e317a1-268c-4e46-9db1-f10af959ffca"
-        },
-        "type": "Person",
-        "end-area": null,
-        "life-span": {
-          "end": null,
-          "begin": null,
-          "ended": false
-        },
-        "id": "f22287f0-4949-4cd8-917b-f52c762b60b7",
-        "begin-area": null,
+        "name": "Joren de Bruin",
         "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "disambiguation": "video game arrangement",
         "relations": [
           {
-            "direction": "forward",
-            "source-credit": "Tensei",
-            "ended": false,
-            "begin": null,
-            "type": "bandcamp",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
             "target-type": "url",
+            "end": null,
             "attribute-ids": {},
-            "attribute-values": {},
+            "attributes": [],
+            "source-credit": "Tensei",
+            "type": "bandcamp",
+            "begin": null,
             "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
             "url": {
-              "resource": "https://tenseimusic.bandcamp.com/",
-              "id": "3b3bad44-c390-4e09-852a-830eb66ac61d"
+              "id": "3b3bad44-c390-4e09-852a-830eb66ac61d",
+              "resource": "https://tenseimusic.bandcamp.com/"
             }
           },
           {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": true,
-            "begin": null,
-            "type": "blog",
-            "target-credit": "",
             "attributes": [],
+            "attribute-ids": {},
             "end": null,
             "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
+            "begin": null,
+            "type": "blog",
+            "source-credit": "",
+            "target-credit": "",
             "type-id": "eb535226-f8ca-499d-9b18-6a144df4ae6f",
             "url": {
               "id": "ebf45ef5-b8f7-4035-890f-95d8ac407e90",
               "resource": "http://tenseimusic.tumblr.com/"
-            }
+            },
+            "attribute-values": {},
+            "ended": true,
+            "direction": "forward"
           },
           {
             "direction": "forward",
-            "source-credit": "Tensei",
             "ended": false,
-            "begin": null,
-            "type": "discogs",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "attribute-ids": {},
             "attribute-values": {},
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
             "url": {
               "id": "4bcb2fe1-cbce-4ea9-95db-f77124ed4727",
               "resource": "https://www.discogs.com/artist/12965859"
-            }
-          },
-          {
-            "type": "discogs",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "direction": "forward",
-            "source-credit": "Joren de Bruin",
-            "ended": false,
-            "begin": null,
-            "url": {
-              "resource": "https://www.discogs.com/artist/4327457",
-              "id": "9f9f5daa-b9b5-42ae-bdbf-fdb0c970f2ea"
             },
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-credit": "",
+            "source-credit": "Tensei",
+            "type": "discogs",
+            "begin": null,
+            "end": null,
             "target-type": "url",
             "attribute-ids": {},
+            "attributes": []
+          },
+          {
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "discogs",
+            "source-credit": "Joren de Bruin",
+            "target-credit": "",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "url": {
+              "id": "9f9f5daa-b9b5-42ae-bdbf-fdb0c970f2ea",
+              "resource": "https://www.discogs.com/artist/4327457"
+            },
             "attribute-values": {},
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4"
+            "ended": false,
+            "direction": "forward"
           },
           {
             "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "fanpage",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
+            "type-id": "f484f897-81cc-406e-96f9-cd799a04ee24",
+            "attribute-values": {},
             "url": {
               "resource": "https://hsmusic.wiki/artist/tensei/",
               "id": "5381e570-bf53-4d7c-8010-a93b68b772ee"
             },
-            "type-id": "f484f897-81cc-406e-96f9-cd799a04ee24",
-            "attribute-values": {},
+            "direction": "forward",
+            "ended": false,
+            "attributes": [],
             "target-type": "url",
-            "attribute-ids": {}
+            "end": null,
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "fanpage"
           },
           {
-            "target-type": "url",
+            "type": "other databases",
+            "source-credit": "",
+            "begin": null,
             "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "resource": "https://ocremix.org/artist/5012/joren-de-bruin",
+              "id": "e79c2f99-a7ff-4fc6-b647-24816e5916c6"
+            },
             "attribute-values": {},
             "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "url": {
-              "id": "e79c2f99-a7ff-4fc6-b647-24816e5916c6",
-              "resource": "https://ocremix.org/artist/5012/joren-de-bruin"
-            },
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "other databases",
-            "target-credit": "",
-            "end": null,
-            "attributes": []
+            "target-credit": ""
           },
           {
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
             "attribute-values": {},
-            "attribute-ids": {},
-            "target-type": "url",
             "url": {
               "resource": "https://twitter.com/TenseiSan",
               "id": "fca2b5a5-3cb1-46d8-8af2-1a7f5915dbbb"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
             "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
             "attributes": [],
-            "target-credit": "",
-            "type": "social network"
+            "source-credit": "",
+            "type": "social network",
+            "begin": null
           },
           {
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-type": "url",
+            "ended": false,
+            "direction": "forward",
             "url": {
               "resource": "https://soundcloud.com/tensei-1",
               "id": "ff22415b-16cb-491e-b487-ad90b504ea17"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "end": null,
-            "attributes": [],
+            "attribute-values": {},
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
             "target-credit": "",
-            "type": "soundcloud"
+            "type": "soundcloud",
+            "source-credit": "",
+            "begin": null,
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": []
           },
           {
-            "type": "vgmdb",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
+            "attribute-values": {},
             "url": {
               "id": "840006ac-2491-4c56-804a-c66fc7667e9d",
               "resource": "https://vgmdb.net/artist/5467"
             },
-            "attribute-ids": {},
-            "target-type": "url",
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
             "type-id": "0af15ab3-c615-46d6-b95b-a5fcd2a92ed9",
-            "attribute-values": {}
+            "begin": null,
+            "source-credit": "",
+            "type": "vgmdb",
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {}
           },
           {
-            "target-type": "url",
-            "attribute-ids": {},
+            "direction": "forward",
+            "ended": false,
             "attribute-values": {},
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
             "url": {
               "resource": "https://www.youtube.com/channel/UC28gpwqybpWsPO9u47-ol4w",
               "id": "ffb7ec7e-c4d6-4962-98a1-e7a4dc585812"
             },
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "youtube",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
             "target-credit": "",
-            "attributes": [],
-            "end": null
+            "source-credit": "",
+            "type": "youtube",
+            "begin": null,
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": []
           },
           {
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "youtube",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.youtube.com/user/Noir6666",
-              "id": "cfcd6c91-acb8-4866-9750-6a6f7536e49b"
-            },
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
             "attribute-values": {},
-            "attribute-ids": {},
-            "target-type": "url"
+            "url": {
+              "id": "cfcd6c91-acb8-4866-9750-6a6f7536e49b",
+              "resource": "https://www.youtube.com/user/Noir6666"
+            },
+            "direction": "forward",
+            "ended": false,
+            "target-credit": "",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "begin": null,
+            "source-credit": "",
+            "type": "youtube",
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {}
           }
         ],
-        "name": "Joren de Bruin",
-        "country": "NL"
+        "country": "NL",
+        "id": "f22287f0-4949-4cd8-917b-f52c762b60b7",
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "ipis": [],
+        "sort-name": "Bruin, de, Joren",
+        "begin-area": null,
+        "isnis": [],
+        "end-area": null,
+        "gender": "Male",
+        "disambiguation": "video game arrangement",
+        "type": "Person",
+        "area": {
+          "type-id": null,
+          "type": null,
+          "sort-name": "Amsterdam",
+          "disambiguation": "",
+          "id": "e8e317a1-268c-4e46-9db1-f10af959ffca",
+          "name": "Amsterdam"
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"FREE SHOW\\\"\"}": {
@@ -376664,9 +376648,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Seashell Radio\\\"\"}": {
-      "fetched_at": "2026-11-10T21:22:05.391212+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "created": "2026-11-10T21:22:07.683Z",
+        "created": "2026-12-13T18:08:13.006Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -377266,9 +377250,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Dark Chisme\\\"\"}": {
-      "fetched_at": "2026-11-10T21:22:05.391212+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "created": "2026-11-10T21:22:42.734Z",
+        "created": "2026-12-13T18:07:08.828Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -377298,78 +377282,78 @@
       }
     },
     "/artist/2df279da-29e0-42d8-9e1e-0e3fd722f3d3?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-10T21:22:05.391212+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
         "isnis": [],
+        "begin-area": null,
+        "disambiguation": "Seattle Artist",
+        "end-area": null,
         "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "gender-id": null,
         "sort-name": "Dark Chisme",
         "gender": null,
-        "ipis": [],
-        "country": "US",
-        "life-span": {
-          "end": null,
-          "begin": null,
-          "ended": false
-        },
-        "type": "Person",
         "area": {
-          "type-id": null,
-          "name": "Seattle",
-          "id": "10adc6b5-63bf-4b4e-993e-ed83b05c22fc",
           "sort-name": "Seattle",
           "disambiguation": "",
-          "type": null
+          "name": "Seattle",
+          "type": null,
+          "type-id": null,
+          "id": "10adc6b5-63bf-4b4e-993e-ed83b05c22fc"
         },
-        "disambiguation": "Seattle Artist",
-        "begin-area": null,
-        "gender-id": null,
-        "name": "Dark Chisme",
+        "ipis": [],
+        "life-span": {
+          "ended": false,
+          "begin": null,
+          "end": null
+        },
         "id": "2df279da-29e0-42d8-9e1e-0e3fd722f3d3",
+        "country": "US",
         "relations": [
           {
-            "attributes": [],
-            "direction": "forward",
             "ended": false,
-            "target-credit": "",
-            "attribute-ids": {},
+            "attribute-values": {},
             "end": null,
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "direction": "forward",
+            "attribute-ids": {},
             "type": "bandcamp",
+            "target-type": "url",
+            "attributes": [],
             "begin": null,
             "url": {
-              "id": "a43207d0-9b8b-45f5-9d28-ccb61bd70910",
-              "resource": "https://darkchisme.bandcamp.com/"
+              "resource": "https://darkchisme.bandcamp.com/",
+              "id": "a43207d0-9b8b-45f5-9d28-ccb61bd70910"
             },
-            "target-type": "url",
             "source-credit": "",
-            "attribute-values": {}
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": ""
           },
           {
-            "source-credit": "",
-            "target-type": "url",
             "url": {
               "id": "194bb4a5-3875-449b-ad24-2d01ef8440f3",
               "resource": "https://www.deezer.com/artist/230028715"
             },
-            "attribute-values": {},
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "end": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-credit": "",
-            "direction": "forward",
             "attributes": [],
             "begin": null,
-            "type": "free streaming"
+            "target-credit": "",
+            "source-credit": "",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "end": null,
+            "attribute-values": {},
+            "ended": false,
+            "target-type": "url",
+            "type": "free streaming",
+            "attribute-ids": {},
+            "direction": "forward"
           }
         ],
-        "end-area": null
+        "name": "Dark Chisme",
+        "type": "Person"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Twin Ritual\\\"\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "created": "2026-11-11T11:15:59.125Z",
+        "created": "2026-12-13T18:07:40.756Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -377403,112 +377387,216 @@
             },
             "life-span": {
               "ended": null
-            }
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "post-punk"
+              },
+              {
+                "count": 1,
+                "name": "synth-pop"
+              },
+              {
+                "count": 1,
+                "name": "synth pop"
+              }
+            ]
           }
         ]
       }
     },
     "/artist/766ed2a7-cb50-4ed4-bea2-81a9e22c237e?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "area": {
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "type": null,
-          "name": "United States",
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "sort-name": "United States",
-          "disambiguation": "",
-          "type-id": null
-        },
-        "gender": null,
-        "sort-name": "Twin Ritual",
-        "id": "766ed2a7-cb50-4ed4-bea2-81a9e22c237e",
         "isnis": [],
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "type": "Group",
-        "gender-id": null,
-        "end-area": null,
-        "begin-area": {
-          "name": "San Diego",
-          "type-id": null,
-          "type": null,
-          "disambiguation": "",
-          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
-          "sort-name": "San Diego"
-        },
+        "id": "766ed2a7-cb50-4ed4-bea2-81a9e22c237e",
         "relations": [
           {
             "end": null,
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "attribute-values": {},
             "attribute-ids": {},
-            "direction": "forward",
             "attributes": [],
-            "target-credit": "",
             "url": {
-              "id": "19c491c6-53f1-4f54-8870-9bd6bcb90514",
-              "resource": "https://twinritual.bandcamp.com/"
+              "resource": "https://twinritual.bandcamp.com/",
+              "id": "19c491c6-53f1-4f54-8870-9bd6bcb90514"
             },
-            "ended": false,
-            "source-credit": "",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
             "begin": null,
             "target-type": "url",
-            "type": "bandcamp"
+            "direction": "forward",
+            "ended": false,
+            "source-credit": "",
+            "type": "bandcamp",
+            "target-credit": "",
+            "attribute-values": {}
           },
           {
-            "ended": false,
-            "begin": null,
-            "source-credit": "",
-            "target-type": "url",
-            "type": "free streaming",
-            "target-credit": "",
             "url": {
               "id": "cbaae73d-5598-4ef6-bf94-839cc618fc93",
               "resource": "https://open.spotify.com/artist/7MntLrvvSs3EloUaQ8shvI"
             },
-            "direction": "forward",
-            "attribute-ids": {},
-            "attributes": [],
             "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "ended": false,
+            "type": "free streaming",
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": "",
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {}
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url"
           },
           {
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "type": "free streaming",
+            "source-credit": "",
+            "target-credit": "",
             "attribute-values": {},
             "end": null,
             "attributes": [],
-            "direction": "forward",
             "attribute-ids": {},
-            "target-credit": "",
             "url": {
-              "id": "62c9d488-c6af-4b42-8ed2-aef541d6f69b",
-              "resource": "https://www.instagram.com/twinritual/"
+              "resource": "https://www.deezer.com/artist/13395569",
+              "id": "ce7ae9eb-398c-4259-9a19-24be107224f0"
+            }
+          },
+          {
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null,
+            "url": {
+              "id": "bd9a9496-9659-4f73-878e-33fbce93ecb3",
+              "resource": "https://open.qobuz.com/artist/4662995"
             },
             "target-type": "url",
+            "direction": "forward",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "begin": null,
+            "source-credit": "",
+            "type": "purchase for download",
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "target-credit": "",
+            "attribute-values": {},
+            "source-credit": "",
             "type": "social network",
             "ended": false,
+            "target-type": "url",
+            "direction": "forward",
             "begin": null,
-            "source-credit": ""
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "url": {
+              "resource": "https://www.instagram.com/twinritual/",
+              "id": "62c9d488-c6af-4b42-8ed2-aef541d6f69b"
+            },
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null
+          },
+          {
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://music.apple.com/gb/artist/1298273672",
+              "id": "ce58c061-9490-4e33-93ba-067f22fad855"
+            },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url",
+            "ended": false,
+            "type": "streaming",
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-values": {}
+          },
+          {
+            "url": {
+              "resource": "https://open.qobuz.com/artist/4662995",
+              "id": "bd9a9496-9659-4f73-878e-33fbce93ecb3"
+            },
+            "attribute-ids": {},
+            "attributes": [],
+            "end": null,
+            "source-credit": "",
+            "type": "streaming",
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null
+          },
+          {
+            "url": {
+              "resource": "https://tidal.com/artist/9208058",
+              "id": "21920d51-2b97-4bcf-8e80-166357d323c2"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "type": "streaming",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161"
           }
         ],
+        "ipis": [],
+        "gender": null,
+        "sort-name": "Twin Ritual",
         "life-span": {
+          "begin": null,
           "ended": false,
-          "end": null,
-          "begin": null
+          "end": null
         },
-        "country": "US",
-        "disambiguation": "",
+        "end-area": null,
         "name": "Twin Ritual",
-        "ipis": []
+        "begin-area": {
+          "sort-name": "San Diego",
+          "type": null,
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "disambiguation": "",
+          "type-id": null,
+          "name": "San Diego"
+        },
+        "disambiguation": "",
+        "area": {
+          "name": "United States",
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "type-id": null,
+          "type": null,
+          "sort-name": "United States",
+          "disambiguation": "",
+          "id": "489ce91b-6658-3307-9877-795b68554c98"
+        },
+        "type": "Group",
+        "country": "US",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "gender-id": null
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Disco Goth (DJ set)\\\"\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-13T18:06:37.721991+00:00",
       "data": {
-        "created": "2026-11-11T11:16:00.906Z",
+        "created": "2026-12-13T18:08:12.646Z",
         "count": 0,
         "offset": 0,
         "artists": []
