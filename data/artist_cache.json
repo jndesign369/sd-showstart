@@ -406758,9 +406758,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Jae Stephens\\\"\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-15T23:31:09.189650+00:00",
       "data": {
-        "created": "2026-11-13T21:28:54.079Z",
+        "created": "2026-12-15T23:31:40.034Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -406801,234 +406801,234 @@
       }
     },
     "/artist/265d1eaf-902d-447f-b060-a9d6b20543cf?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-15T23:31:09.189650+00:00",
       "data": {
-        "gender": "Female",
-        "name": "Jae Stephens",
-        "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
-        "isnis": [],
-        "type": "Person",
         "country": "US",
-        "end-area": null,
-        "area": {
-          "type-id": null,
-          "disambiguation": "",
-          "name": "Los Angeles",
-          "type": null,
-          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
-          "sort-name": "Los Angeles"
-        },
-        "sort-name": "Stephens, Jae",
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "disambiguation": "",
-        "begin-area": null,
-        "ipis": [],
-        "id": "265d1eaf-902d-447f-b060-a9d6b20543cf",
         "life-span": {
-          "begin": null,
           "ended": false,
+          "begin": null,
           "end": null
         },
+        "begin-area": null,
+        "area": {
+          "type-id": null,
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+          "name": "Los Angeles",
+          "type": null,
+          "disambiguation": "",
+          "sort-name": "Los Angeles"
+        },
+        "disambiguation": "",
+        "id": "265d1eaf-902d-447f-b060-a9d6b20543cf",
         "relations": [
           {
-            "type": "discogs",
-            "ended": false,
-            "attribute-ids": {},
-            "attributes": [],
-            "url": {
-              "id": "6d51cc07-23e0-4102-9370-bcaa966146a4",
-              "resource": "https://www.discogs.com/artist/8756911"
-            },
-            "target-credit": "",
             "begin": null,
+            "url": {
+              "resource": "https://www.discogs.com/artist/8756911",
+              "id": "6d51cc07-23e0-4102-9370-bcaa966146a4"
+            },
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "type": "discogs",
+            "attribute-ids": {},
+            "target-credit": "",
+            "attribute-values": {},
+            "attributes": [],
+            "source-credit": "",
             "end": null,
             "target-type": "url",
             "direction": "forward",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "source-credit": "",
-            "attribute-values": {}
+            "ended": false
           },
           {
             "direction": "forward",
-            "target-type": "url",
             "end": null,
-            "attribute-values": {},
-            "source-credit": "",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-ids": {},
+            "target-type": "url",
             "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "attribute-ids": {},
             "type": "free streaming",
-            "begin": null,
             "url": {
               "id": "d3d47cea-d4ab-4344-add5-9e9fccabdaf2",
               "resource": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
             },
-            "target-credit": "",
-            "attributes": []
-          },
-          {
-            "attribute-ids": {},
-            "ended": false,
-            "type": "free streaming",
             "begin": null,
-            "url": {
-              "id": "387daf4f-11ce-4873-af8c-a7611d1e53e7",
-              "resource": "https://www.deezer.com/artist/6728787"
-            },
-            "target-credit": "",
-            "attributes": [],
-            "direction": "forward",
-            "target-type": "url",
-            "end": null,
-            "source-credit": "",
-            "attribute-values": {},
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
           },
           {
+            "type": "free streaming",
+            "attribute-ids": {},
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "begin": null,
+            "url": {
+              "resource": "https://www.deezer.com/artist/6728787",
+              "id": "387daf4f-11ce-4873-af8c-a7611d1e53e7"
+            },
+            "ended": false,
+            "end": null,
             "target-type": "url",
             "direction": "forward",
-            "end": null,
-            "attribute-values": {},
             "source-credit": "",
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "ended": false,
+            "attributes": [],
+            "attribute-values": {},
+            "target-credit": ""
+          },
+          {
             "attribute-ids": {},
             "type": "last.fm",
-            "target-credit": "",
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
             "url": {
-              "id": "6b2aa6d0-26d5-4b11-80de-355fbda63372",
-              "resource": "https://www.last.fm/music/Jae+Stephens"
+              "resource": "https://www.last.fm/music/Jae+Stephens",
+              "id": "6b2aa6d0-26d5-4b11-80de-355fbda63372"
             },
             "begin": null,
-            "attributes": []
+            "ended": false,
+            "direction": "forward",
+            "end": null,
+            "target-type": "url",
+            "source-credit": "",
+            "attributes": [],
+            "attribute-values": {},
+            "target-credit": ""
           },
           {
-            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
-            "attribute-values": {},
-            "source-credit": "",
-            "end": null,
             "direction": "forward",
             "target-type": "url",
-            "attributes": [],
-            "begin": null,
+            "end": null,
+            "ended": false,
             "target-credit": "",
-            "url": {
-              "id": "c21327d8-5032-4ec3-bcba-17f7e071ffc2",
-              "resource": "https://genius.com/artists/Jae-stephens"
-            },
+            "attribute-values": {},
+            "attributes": [],
+            "source-credit": "",
+            "attribute-ids": {},
             "type": "lyrics",
-            "attribute-ids": {},
-            "ended": false
-          },
-          {
-            "target-credit": "",
             "url": {
-              "id": "c6c521ca-38cc-48ea-aabb-c74a9d10244f",
-              "resource": "http://jaestephens.com/"
+              "resource": "https://genius.com/artists/Jae-stephens",
+              "id": "c21327d8-5032-4ec3-bcba-17f7e071ffc2"
             },
             "begin": null,
-            "attributes": [],
-            "ended": false,
-            "attribute-ids": {},
-            "type": "official homepage",
-            "attribute-values": {},
-            "source-credit": "",
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed"
+          },
+          {
             "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "begin": null,
+            "url": {
+              "resource": "http://jaestephens.com/",
+              "id": "c6c521ca-38cc-48ea-aabb-c74a9d10244f"
+            },
+            "type": "official homepage",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "ended": false,
+            "end": null,
             "target-type": "url",
-            "direction": "forward",
-            "end": null
+            "direction": "forward"
           },
           {
             "attribute-ids": {},
-            "ended": false,
             "type": "other databases",
-            "begin": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "url": {
-              "resource": "https://rateyourmusic.com/artist/jae_stephens",
-              "id": "bbe4447b-1e3b-4ffd-90f4-3e68d0bbaff6"
+              "id": "bbe4447b-1e3b-4ffd-90f4-3e68d0bbaff6",
+              "resource": "https://rateyourmusic.com/artist/jae_stephens"
             },
-            "target-credit": "",
-            "attributes": [],
+            "begin": null,
+            "ended": false,
             "direction": "forward",
             "target-type": "url",
             "end": null,
-            "attribute-values": {},
             "source-credit": "",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
+            "attributes": [],
+            "attribute-values": {},
+            "target-credit": ""
           },
           {
-            "end": null,
-            "direction": "forward",
-            "target-type": "url",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "source-credit": "",
-            "attribute-values": {},
             "type": "social network",
             "attribute-ids": {},
-            "ended": false,
-            "attributes": [],
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "begin": null,
-            "target-credit": "",
             "url": {
               "id": "c500394e-7489-4fb8-a9ee-4631db7cd59d",
               "resource": "https://www.facebook.com/pg/jaestephensmusic"
-            }
+            },
+            "ended": false,
+            "target-type": "url",
+            "end": null,
+            "direction": "forward",
+            "attributes": [],
+            "source-credit": "",
+            "attribute-values": {},
+            "target-credit": ""
           },
           {
+            "ended": false,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "source-credit": "",
             "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "type": "soundcloud",
+            "attribute-ids": {},
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
             "begin": null,
             "url": {
               "id": "c7b9b3cc-1f30-4eac-b46a-5f04e39aaf5e",
               "resource": "https://soundcloud.com/jaestephens"
-            },
-            "target-credit": "",
-            "type": "soundcloud",
-            "attribute-ids": {},
-            "ended": false,
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "attribute-values": {},
-            "source-credit": "",
-            "end": null,
-            "direction": "forward",
-            "target-type": "url"
+            }
           },
           {
-            "end": null,
-            "target-type": "url",
-            "direction": "forward",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
-            "source-credit": "",
-            "type": "streaming",
-            "ended": false,
-            "attribute-ids": {},
-            "attributes": [],
             "target-credit": "",
-            "url": {
-              "id": "772e99d4-3c86-4236-9c39-6a681b8330f4",
-              "resource": "https://tidal.com/artist/5909586"
-            },
-            "begin": null
-          },
-          {
+            "attribute-values": {},
+            "attributes": [],
+            "source-credit": "",
+            "target-type": "url",
             "end": null,
             "direction": "forward",
-            "target-type": "url",
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "source-credit": "",
-            "attribute-values": {},
-            "type": "wikidata",
-            "attribute-ids": {},
             "ended": false,
-            "attributes": [],
             "begin": null,
+            "url": {
+              "resource": "https://tidal.com/artist/5909586",
+              "id": "772e99d4-3c86-4236-9c39-6a681b8330f4"
+            },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
+            "attribute-ids": {}
+          },
+          {
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
             "url": {
               "id": "cf0fc5c7-ccc9-413c-8be0-10df2bf735eb",
               "resource": "https://www.wikidata.org/wiki/Q137793991"
             },
-            "target-credit": ""
+            "begin": null,
+            "attribute-ids": {},
+            "type": "wikidata",
+            "source-credit": "",
+            "attributes": [],
+            "attribute-values": {},
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "end": null
           }
-        ]
+        ],
+        "sort-name": "Stephens, Jae",
+        "end-area": null,
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "gender": "Female",
+        "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+        "isnis": [],
+        "type": "Person",
+        "ipis": [],
+        "name": "Jae Stephens"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SNOOKO\\\"\"}": {
