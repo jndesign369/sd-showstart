@@ -1,144 +1,11 @@
 {
- "generated_at": "2026-12-15T15:31:08-08:00",
+ "generated_at": "2026-12-16T06:39:31-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 14, 2026"
  },
  "shows": [
-  {
-   "id": "dizzy-s-jazz:2026-12-15:grossmont-college-jazz-ensemble-cadence-vocal-jazz",
-   "date": "2026-12-15",
-   "venue": "Dizzy's Jazz",
-   "city": "San Diego",
-   "performers": [
-    "Grossmont College Jazz Ensemble & Cadence Vocal Jazz"
-   ],
-   "artists": [
-    {
-     "name": "Grossmont College Jazz Ensemble & Cadence Vocal Jazz"
-    }
-   ],
-   "venue_url": "https://dizzysjazz.com/"
-  },
-  {
-   "id": "house-of-blues:2026-12-15:amigo-the-devil",
-   "date": "2026-12-15",
-   "venue": "House of Blues",
-   "city": "San Diego",
-   "performers": [
-    "Amigo The Devil",
-    "Nate Bergman"
-   ],
-   "artists": [
-    {
-     "name": "Amigo The Devil",
-     "mbid": "70c19341-6d59-499f-b74d-fc9f99b5d0a9",
-     "official_url": "https://amigothedevil.com/",
-     "listen_url": "https://amigothedevil.bandcamp.com/track/hanging-by-the-roots",
-     "listen_service": "Bandcamp",
-     "listen_title": "Hanging by the Roots"
-    },
-    {
-     "name": "Nate Bergman",
-     "mbid": "6263ca16-ed7f-4c23-8790-625380f40ea7",
-     "official_url": "https://www.natebergmansings.com/"
-    }
-   ],
-   "venue_url": "https://www.houseofblues.com/sandiego"
-  },
-  {
-   "id": "lou-lou-s:2026-12-15:santa-is-real",
-   "date": "2026-12-15",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "Santa Is Real"
-   ],
-   "artists": [
-    {
-     "name": "Santa Is Real"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "music-box:2026-12-15:feeble-little-horse",
-   "date": "2026-12-15",
-   "venue": "Music Box",
-   "city": "San Diego",
-   "performers": [
-    "feeble little horse",
-    "MOP"
-   ],
-   "artists": [
-    {
-     "name": "feeble little horse",
-     "mbid": "56252a59-5731-4a3b-96d2-fea7fe88a5d6",
-     "official_url": "https://www.feeblelittlehorse.com/",
-     "listen_url": "https://feeblelittlehorse.bandcamp.com/track/doorway",
-     "listen_service": "Bandcamp",
-     "listen_title": "Doorway"
-    },
-    {
-     "name": "MOP",
-     "mbid": "dbe35fab-1b3a-469b-87f0-6a54ef8de3c4",
-     "official_url": "https://web.archive.org/web/20060710034042/http://www.themashoutposse.com/",
-     "listen_url": "https://mashoutposse.bandcamp.com/track/welcome-2-brooklyn-feat-maino",
-     "listen_service": "Bandcamp",
-     "listen_title": "Welcome 2 Brooklyn (feat. Maino)"
-    }
-   ],
-   "venue_url": "https://www.musicboxsd.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-15:fight-naked",
-   "date": "2026-12-15",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Fight Naked",
-    "Crawl Space Junior",
-    "Mothafunka"
-   ],
-   "artists": [
-    {
-     "name": "Fight Naked"
-    },
-    {
-     "name": "Crawl Space Junior",
-     "mbid": "25794b45-230d-41f9-9faf-8c75e665fefa"
-    },
-    {
-     "name": "Mothafunka"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "viejas-arena:2026-12-15:tyla",
-   "date": "2026-12-15",
-   "venue": "Viejas Arena",
-   "city": "San Diego",
-   "performers": [
-    "Tyla",
-    "Jae Stephens"
-   ],
-   "artists": [
-    {
-     "name": "Tyla",
-     "mbid": "2bf761c6-4bcf-4cfc-a388-8fcb2eea8cc8"
-    },
-    {
-     "name": "Jae Stephens",
-     "mbid": "265d1eaf-902d-447f-b060-a9d6b20543cf",
-     "official_url": "http://jaestephens.com/",
-     "listen_url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://as.sdsu.edu/viejas_arena/"
-  },
   {
    "id": "belly-up-tavern:2026-12-16:venice",
    "date": "2026-12-16",
@@ -278,11 +145,7 @@
      "name": "Vinyl Wednesday"
     },
     {
-     "name": "Vamp",
-     "mbid": "dd3d5cef-feda-4dd4-aa15-bee252134dd6",
-     "official_url": "http://www.vamp.no/",
-     "listen_url": "https://open.spotify.com/artist/5kOdtYNbevIlgUOQkhASnk",
-     "listen_service": "Spotify"
+     "name": "Vamp"
     }
    ],
    "venue_url": "https://www.kensingtonclub1935.com/"
