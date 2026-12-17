@@ -1,155 +1,11 @@
 {
- "generated_at": "2026-12-16T06:39:31-08:00",
+ "generated_at": "2026-12-17T02:12:25-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 14, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-16:venice",
-   "date": "2026-12-16",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Venice"
-   ],
-   "artists": [
-    {
-     "name": "Venice",
-     "mbid": "3a884d9f-3fa7-4f49-87ae-74580c5cfcd0",
-     "official_url": "http://www.venicetheband.com/",
-     "listen_url": "https://open.spotify.com/artist/26JaNQ7qRfxF49Paqhjg5l",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2026-12-16:lion-cut-friends",
-   "date": "2026-12-16",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Lion Cut & Friends",
-    "The Dimes",
-    "DJ Krys Da Cat"
-   ],
-   "artists": [
-    {
-     "name": "Lion Cut & Friends"
-    },
-    {
-     "name": "The Dimes",
-     "mbid": "909d5dfc-7d01-4664-a8cf-6a8f18837bd5",
-     "official_url": "http://www.thedimes.com/",
-     "listen_url": "https://thedimes.bandcamp.com/track/stars-and-the-moon",
-     "listen_service": "Bandcamp",
-     "listen_title": "Stars and the Moon"
-    },
-    {
-     "name": "DJ Krys Da Cat"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-16:anthony-cullins",
-   "date": "2026-12-16",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Anthony Cullins"
-   ],
-   "artists": [
-    {
-     "name": "Anthony Cullins",
-     "mbid": "e2a22cdd-7138-4fe1-989c-2e51829a7d95",
-     "official_url": "https://www.fallbrookkid.com/"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-16:john-reynolds-septet-a-charlie-brown-christmas",
-   "date": "2026-12-16",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "JOHN REYNOLDS SEPTET ~ A CHARLIE BROWN CHRISTMAS"
-   ],
-   "artists": [
-    {
-     "name": "JOHN REYNOLDS SEPTET ~ A CHARLIE BROWN CHRISTMAS"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "music-box:2026-12-16:venna",
-   "date": "2026-12-16",
-   "venue": "Music Box",
-   "city": "San Diego",
-   "performers": [
-    "Venna",
-    "Khal!l"
-   ],
-   "artists": [
-    {
-     "name": "Venna",
-     "mbid": "c529a57c-bc28-48f2-bad2-cdacae48c4af",
-     "listen_url": "https://venna.bandcamp.com/track/yoshi-intro",
-     "listen_service": "Bandcamp",
-     "listen_title": "Yoshi' Intro"
-    },
-    {
-     "name": "Khal!l",
-     "mbid": "fc15300c-4de9-4abf-adbd-26aa217570ec",
-     "listen_url": "https://open.spotify.com/artist/4tlDGVrh821Y1AXIWarzNe",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://www.musicboxsd.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-16:the-tones",
-   "date": "2026-12-16",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "The Tones",
-    "Pool Surfers"
-   ],
-   "artists": [
-    {
-     "name": "The Tones",
-     "mbid": "80721b51-3c9e-48cc-809b-d10d28537046"
-    },
-    {
-     "name": "Pool Surfers"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-16:vinyl-wednesday",
-   "date": "2026-12-16",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Vinyl Wednesday",
-    "Vamp"
-   ],
-   "artists": [
-    {
-     "name": "Vinyl Wednesday"
-    },
-    {
-     "name": "Vamp"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
   {
    "id": "balboa-theatre:2026-12-17:dave-koz",
    "date": "2026-12-17",
@@ -439,7 +295,10 @@
    ],
    "artists": [
     {
-     "name": "SNOOKO"
+     "name": "SNOOKO",
+     "mbid": "426a7224-ee4d-45cb-bb51-e13e80930d4f",
+     "listen_url": "https://open.spotify.com/artist/0KAsH8x2fuBX1ExPyXaHMx",
+     "listen_service": "Spotify"
     },
     {
      "name": "w special guest DAVE ROSE"
@@ -693,7 +552,11 @@
    ],
    "artists": [
     {
-     "name": "SMOKE & MIRRORS SOUND SYSTEM"
+     "name": "SMOKE & MIRRORS SOUND SYSTEM",
+     "mbid": "3074c329-4e06-41a4-9ce9-a1792449f0fa",
+     "listen_url": "https://smokeandmirrorssoundsystem.bandcamp.com/track/signed-sealed-delivered",
+     "listen_service": "Bandcamp",
+     "listen_title": "Signed, Sealed, Delivered"
     }
    ],
    "venue_url": "https://www.loulousclub.com/"
@@ -977,10 +840,18 @@
    ],
    "artists": [
     {
-     "name": "Milk & Bone"
+     "name": "Milk & Bone",
+     "mbid": "e0b5ecf3-3860-4080-8dc0-165224157c92",
+     "official_url": "http://www.milknbone.com/",
+     "listen_url": "https://milkandbone.bandcamp.com/track/all-for-love",
+     "listen_service": "Bandcamp",
+     "listen_title": "All For Love"
     },
     {
-     "name": "Chloe Saavedra"
+     "name": "Chloe Saavedra",
+     "mbid": "0135d2f8-fb95-403d-a5cb-66a50865140d",
+     "listen_url": "https://open.spotify.com/artist/1XTUskgTkqfmBtc054iA98",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -1921,10 +1792,19 @@
    ],
    "artists": [
     {
-     "name": "Starcrawler"
+     "name": "Starcrawler",
+     "mbid": "6c11309a-264e-4d39-a4c6-6f028c6da747",
+     "official_url": "https://www.starcrawlermusic.com/",
+     "listen_url": "https://open.spotify.com/artist/0ZhtrY2Lt1s9klwm03lu8i",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Plague Vendor"
+     "name": "Plague Vendor",
+     "mbid": "0647615c-474d-411d-af43-b3089e39a3fc",
+     "official_url": "http://www.plaguevendor.com/",
+     "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
+     "listen_service": "Bandcamp",
+     "listen_title": "Rumble"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -2151,7 +2031,12 @@
      "name": "Casbah and Borgcube Productions present Starcrawler"
     },
     {
-     "name": "Plague Vendor"
+     "name": "Plague Vendor",
+     "mbid": "0647615c-474d-411d-af43-b3089e39a3fc",
+     "official_url": "http://www.plaguevendor.com/",
+     "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
+     "listen_service": "Bandcamp",
+     "listen_title": "Rumble"
     },
     {
      "name": "Microblades"

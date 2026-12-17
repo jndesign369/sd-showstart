@@ -353723,27 +353723,27 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"FREE SHOW\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:54:48.825Z",
+        "created": "2026-12-17T10:13:06.496Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"21+ with Valid ID\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:54:50.269Z",
+        "created": "2026-12-17T10:13:07.702Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Milk & Bone\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:54:50.843Z",
+        "created": "2026-12-17T10:13:08.697Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -353915,412 +353915,412 @@
       }
     },
     "/artist/e0b5ecf3-3860-4080-8dc0-165224157c92?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "disambiguation": "",
-        "begin-area": {
-          "name": "Montréal",
-          "id": "c3cc624e-b963-49cf-ad0b-e318cb341963",
-          "disambiguation": "city",
-          "type-id": null,
-          "sort-name": "Montréal",
-          "type": null
-        },
-        "id": "e0b5ecf3-3860-4080-8dc0-165224157c92",
-        "isnis": [],
         "name": "Milk & Bone",
-        "ipis": [],
-        "sort-name": "Milk & Bone",
         "area": {
-          "disambiguation": "",
-          "type-id": null,
-          "name": "Québec",
-          "id": "a510b9b1-404d-4e23-8db8-0f6585909ed8",
-          "sort-name": "Québec",
-          "type": null,
           "iso-3166-2-codes": [
             "CA-QC"
-          ]
+          ],
+          "id": "a510b9b1-404d-4e23-8db8-0f6585909ed8",
+          "name": "Québec",
+          "disambiguation": "",
+          "type-id": null,
+          "type": null,
+          "sort-name": "Québec"
         },
-        "gender": null,
+        "isnis": [],
+        "end-area": null,
+        "id": "e0b5ecf3-3860-4080-8dc0-165224157c92",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
         "gender-id": null,
+        "sort-name": "Milk & Bone",
         "country": "CA",
+        "gender": null,
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": "2013"
+        },
         "relations": [
           {
-            "ended": false,
             "begin": null,
             "end": null,
-            "target-type": "url",
+            "source-credit": "",
+            "target-credit": "",
             "attributes": [],
-            "direction": "forward",
+            "ended": false,
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
             "type": "allmusic",
             "url": {
               "resource": "https://www.allmusic.com/artist/mn0003374409",
               "id": "eeb5b805-e5fb-41a2-84d0-f002222fdff9"
             },
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-credit": "",
-            "source-credit": ""
-          },
-          {
-            "source-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": "",
-            "url": {
-              "resource": "https://milkandbone.bandcamp.com/",
-              "id": "6c7a332c-f40c-4b3b-b1da-3c1f9bb36439"
-            },
-            "type": "bandcamp",
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "ended": false,
-            "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "begin": null,
-            "direction": "forward"
-          },
-          {
-            "source-credit": "",
-            "target-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "type": "discogs",
-            "url": {
-              "id": "4fd2740a-6883-4863-9169-1de94cc7cffc",
-              "resource": "https://www.discogs.com/artist/3592716"
-            },
             "direction": "forward",
             "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "begin": null,
-            "ended": false
-          },
-          {
-            "direction": "forward",
-            "ended": false,
-            "begin": null,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "type": "free streaming",
-            "url": {
-              "resource": "https://open.spotify.com/artist/4fmvA5uVlZUNsje29D1PaW",
-              "id": "3ace6bd4-1a76-43dc-bfef-5d7c249fb700"
-            },
-            "target-credit": "",
-            "attribute-values": {},
-            "attribute-ids": {},
-            "source-credit": ""
-          },
-          {
-            "source-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": "",
-            "type": "free streaming",
-            "url": {
-              "resource": "https://www.deezer.com/artist/6078558",
-              "id": "8a73bf48-23d7-4cfc-a440-b460c9d8cd00"
-            },
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "begin": null,
-            "direction": "forward"
-          },
-          {
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": "",
-            "source-credit": "",
-            "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "begin": null,
-            "ended": false,
-            "direction": "forward",
-            "url": {
-              "id": "4a58145e-c833-472b-aa4f-3cd3a7462c9b",
-              "resource": "https://www.last.fm/music/Milk%20&%20Bone"
-            },
-            "type": "last.fm",
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f"
-          },
-          {
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-credit": "",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "end": null,
-            "target-type": "url",
-            "attributes": [],
-            "direction": "forward",
-            "type": "official homepage",
-            "url": {
-              "resource": "http://www.milknbone.com/",
-              "id": "d5ca75ba-084a-4d47-9202-ed01c2893731"
-            },
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15"
-          },
-          {
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": "",
-            "source-credit": "",
-            "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "begin": null,
-            "ended": false,
-            "direction": "forward",
-            "type": "other databases",
-            "url": {
-              "resource": "https://rateyourmusic.com/artist/milk_and_bone",
-              "id": "f4ec4eb2-7ce2-4a71-a9cf-f81fff23a135"
-            },
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
-          },
-          {
-            "url": {
-              "id": "816cb53a-2cc0-4049-8175-c76908594e65",
-              "resource": "https://play.google.com/store/music/artist?id=Al2ugkc2rciwdfqoktunioc6tsu"
-            },
-            "type": "purchase for download",
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "ended": true,
-            "begin": null,
-            "end": "2020-10-12",
-            "target-type": "url",
-            "attributes": [],
-            "direction": "forward",
-            "source-credit": "",
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-credit": ""
-          },
-          {
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-credit": "",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "direction": "forward",
-            "url": {
-              "id": "57190e6b-3ecf-49e0-8d99-8766ed1fa3aa",
-              "resource": "https://itunes.apple.com/ca/artist/id675265030"
-            },
-            "type": "purchase for download",
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203"
-          },
-          {
-            "direction": "forward",
-            "ended": false,
-            "end": null,
-            "target-type": "url",
-            "attributes": [],
-            "begin": null,
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network",
-            "url": {
-              "resource": "https://twitter.com/milknbone",
-              "id": "27c27e4e-ce4a-4e3a-a39c-f974cfe549c1"
-            },
-            "target-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "source-credit": ""
-          },
-          {
-            "direction": "forward",
-            "ended": false,
-            "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "begin": null,
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network",
-            "url": {
-              "id": "636d277c-f186-4e97-a694-2eb68945032a",
-              "resource": "https://www.facebook.com/milkandbone"
-            },
-            "target-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "source-credit": ""
-          },
-          {
-            "end": null,
-            "target-type": "url",
-            "attributes": [],
-            "begin": null,
-            "ended": false,
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.instagram.com/milknbone/",
-              "id": "dcd667d2-c30e-401f-856d-d94da352d2f3"
-            },
-            "type": "social network",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": "",
-            "source-credit": ""
-          },
-          {
-            "url": {
-              "id": "87ca6ab6-9b98-4fe4-a518-f0602a4cdecb",
-              "resource": "https://soundcloud.com/milk-bone"
-            },
-            "type": "soundcloud",
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "begin": null,
-            "ended": false,
-            "direction": "forward",
-            "source-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": ""
-          },
-          {
-            "type": "streaming",
-            "url": {
-              "id": "546bb707-5c5b-4f27-9a74-08c7dccaa157",
-              "resource": "https://music.apple.com/ca/artist/675265030"
-            },
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "target-credit": ""
-          },
-          {
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "url": {
-              "resource": "https://tidal.com/artist/5814627",
-              "id": "4c27ec5d-7dbd-4452-8e60-118ac3da8f35"
-            },
-            "type": "streaming",
-            "direction": "forward",
-            "ended": false,
-            "attributes": [],
-            "target-type": "url",
-            "end": null,
-            "begin": null,
-            "source-credit": "",
-            "target-credit": "",
             "attribute-ids": {},
             "attribute-values": {}
           },
           {
+            "begin": null,
+            "end": null,
             "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "type": "bandcamp",
+            "attributes": [],
+            "url": {
+              "id": "6c7a332c-f40c-4b3b-b1da-3c1f9bb36439",
+              "resource": "https://milkandbone.bandcamp.com/"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "type": "discogs",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
             "attribute-values": {},
             "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "4fd2740a-6883-4863-9169-1de94cc7cffc",
+              "resource": "https://www.discogs.com/artist/3592716"
+            }
+          },
+          {
+            "url": {
+              "resource": "https://open.spotify.com/artist/4fmvA5uVlZUNsje29D1PaW",
+              "id": "3ace6bd4-1a76-43dc-bfef-5d7c249fb700"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "free streaming",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "attributes": [],
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "ended": false,
+            "type": "free streaming",
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://www.deezer.com/artist/6078558",
+              "id": "8a73bf48-23d7-4cfc-a440-b460c9d8cd00"
+            }
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "last.fm",
+            "ended": false,
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "4a58145e-c833-472b-aa4f-3cd3a7462c9b",
+              "resource": "https://www.last.fm/music/Milk%20&%20Bone"
+            }
+          },
+          {
+            "url": {
+              "resource": "http://www.milknbone.com/",
+              "id": "d5ca75ba-084a-4d47-9202-ed01c2893731"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "official homepage",
+            "ended": false,
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "url": {
+              "id": "f4ec4eb2-7ce2-4a71-a9cf-f81fff23a135",
+              "resource": "https://rateyourmusic.com/artist/milk_and_bone"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "end": "2020-10-12",
+            "begin": null,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "ended": true,
+            "type": "purchase for download",
+            "attributes": [],
+            "source-credit": "",
             "target-credit": "",
             "url": {
-              "id": "045ea347-4473-4cba-8620-55f2d45c6c2b",
-              "resource": "https://vimeo.com/milkbone"
+              "id": "816cb53a-2cc0-4049-8175-c76908594e65",
+              "resource": "https://play.google.com/store/music/artist?id=Al2ugkc2rciwdfqoktunioc6tsu"
             },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "type": "purchase for download",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "57190e6b-3ecf-49e0-8d99-8766ed1fa3aa",
+              "resource": "https://itunes.apple.com/ca/artist/id675265030"
+            }
+          },
+          {
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "social network",
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "url": {
+              "id": "27c27e4e-ce4a-4e3a-a39c-f974cfe549c1",
+              "resource": "https://twitter.com/milknbone"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.facebook.com/milkandbone",
+              "id": "636d277c-f186-4e97-a694-2eb68945032a"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "social network",
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "end": null
+          },
+          {
+            "url": {
+              "resource": "https://www.instagram.com/milknbone/",
+              "id": "dcd667d2-c30e-401f-856d-d94da352d2f3"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "begin": null,
+            "type": "social network",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "id": "87ca6ab6-9b98-4fe4-a518-f0602a4cdecb",
+              "resource": "https://soundcloud.com/milk-bone"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "ended": false,
+            "type": "soundcloud",
+            "attributes": [],
+            "begin": null,
+            "end": null
+          },
+          {
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "546bb707-5c5b-4f27-9a74-08c7dccaa157",
+              "resource": "https://music.apple.com/ca/artist/675265030"
+            }
+          },
+          {
+            "url": {
+              "id": "4c27ec5d-7dbd-4452-8e60-118ac3da8f35",
+              "resource": "https://tidal.com/artist/5814627"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://vimeo.com/milkbone",
+              "id": "045ea347-4473-4cba-8620-55f2d45c6c2b"
+            },
+            "target-credit": "",
+            "source-credit": "",
             "type": "video channel",
             "type-id": "d86c9450-b6d0-4760-a275-e7547495b48b",
             "ended": false,
-            "begin": null,
-            "target-type": "url",
-            "end": null,
             "attributes": [],
-            "direction": "forward"
+            "begin": null,
+            "end": null
           },
           {
-            "source-credit": "",
-            "target-credit": "",
             "attribute-ids": {},
             "attribute-values": {},
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "target-type": "url",
+            "direction": "forward",
             "url": {
               "resource": "https://www.wikidata.org/wiki/Q20657333",
               "id": "b7aa34f1-2d08-4108-904f-9df83bdd8187"
             },
+            "attributes": [],
             "type": "wikidata",
-            "direction": "forward",
-            "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "begin": null,
-            "ended": false
-          },
-          {
-            "source-credit": "",
-            "target-credit": "",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "29651736-fa6d-48e4-aadc-a557c6add1cb",
-            "type": "wikipedia",
-            "url": {
-              "resource": "https://en.wikipedia.org/wiki/Milk_%26_Bone",
-              "id": "d6941e18-369b-4e0e-9b35-9a476475d8e2"
-            },
-            "direction": "forward",
             "ended": false,
-            "target-type": "url",
-            "attributes": [],
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "target-credit": "",
+            "source-credit": "",
             "end": null,
             "begin": null
           },
           {
-            "direction": "forward",
+            "url": {
+              "id": "d6941e18-369b-4e0e-9b35-9a476475d8e2",
+              "resource": "https://en.wikipedia.org/wiki/Milk_%26_Bone"
+            },
             "target-type": "url",
-            "attributes": [],
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "wikipedia",
+            "type-id": "29651736-fa6d-48e4-aadc-a557c6add1cb",
+            "ended": false,
+            "attributes": []
+          },
+          {
             "end": null,
             "begin": null,
-            "ended": false,
+            "attributes": [],
+            "type": "youtube",
             "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
             "url": {
               "resource": "https://www.youtube.com/channel/UCtQ8ilFw8YbAL7phfECctfg",
               "id": "56abaa33-70b2-473b-9a31-237feaee6dd7"
             },
-            "type": "youtube",
-            "target-credit": "",
             "attribute-ids": {},
             "attribute-values": {},
-            "source-credit": ""
+            "target-type": "url",
+            "direction": "forward"
           }
         ],
-        "life-span": {
-          "end": null,
-          "begin": "2013",
-          "ended": false
+        "disambiguation": "",
+        "begin-area": {
+          "id": "c3cc624e-b963-49cf-ad0b-e318cb341963",
+          "name": "Montréal",
+          "disambiguation": "city",
+          "type-id": null,
+          "type": null,
+          "sort-name": "Montréal"
         },
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "end-area": null,
-        "type": "Group"
+        "ipis": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Chloe Saavedra\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:54:53.044Z",
+        "created": "2026-12-17T10:13:20.805Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -354365,165 +354365,183 @@
       }
     },
     "/artist/0135d2f8-fb95-403d-a5cb-66a50865140d?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
+        "disambiguation": "",
         "type": "Person",
-        "life-span": {
-          "begin": "1994-03-05",
-          "end": null,
-          "ended": false
-        },
-        "id": "0135d2f8-fb95-403d-a5cb-66a50865140d",
-        "country": "US",
-        "end-area": null,
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
         "area": {
+          "type": null,
+          "sort-name": "United States",
+          "disambiguation": "",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "name": "United States",
+          "type-id": null,
           "iso-3166-1-codes": [
             "US"
-          ],
-          "sort-name": "United States",
-          "name": "United States",
-          "disambiguation": "",
-          "type": null,
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "type-id": null
+          ]
         },
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
         "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
-        "disambiguation": "",
-        "ipis": [],
-        "isnis": [],
-        "begin-area": null,
-        "gender": "Female",
         "relations": [
           {
             "url": {
               "resource": "https://www.discogs.com/artist/1039215",
               "id": "f57f839b-1352-4821-953a-b90ce9d31309"
             },
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward",
-            "ended": false,
-            "end": null,
-            "type": "discogs",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
             "attributes": [],
-            "begin": null,
             "attribute-ids": {},
+            "end": null,
+            "target-credit": "",
+            "attribute-values": {},
             "source-credit": "Chloe",
-            "target-type": "url"
-          },
-          {
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null,
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attributes": [],
             "type": "discogs",
             "ended": false,
-            "end": null,
-            "url": {
-              "resource": "https://www.discogs.com/artist/6676509",
-              "id": "0e4c6662-94ff-4c73-a437-a1253d80df4d"
-            },
-            "attribute-values": {},
-            "target-credit": "",
-            "direction": "forward"
-          },
-          {
-            "type": "free streaming",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attributes": [],
-            "url": {
-              "resource": "https://open.spotify.com/artist/1XTUskgTkqfmBtc054iA98",
-              "id": "edf31ac7-63c8-4276-a129-0c1a7a42a0c2"
-            },
             "direction": "forward",
-            "target-credit": "",
-            "attribute-values": {},
-            "end": null,
-            "ended": false,
-            "source-credit": "",
             "target-type": "url",
             "begin": null,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4"
+          },
+          {
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "url": {
+              "resource": "https://www.discogs.com/artist/5895413",
+              "id": "d03f8e6f-2195-4cf1-9ea3-f7b73beaa34b"
+            },
+            "begin": null,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-type": "url",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "Chloe Weisenhaus",
+            "type": "discogs"
+          },
+          {
+            "ended": false,
+            "source-credit": "",
+            "type": "discogs",
+            "target-credit": "",
+            "attribute-values": {},
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "0e4c6662-94ff-4c73-a437-a1253d80df4d",
+              "resource": "https://www.discogs.com/artist/6676509"
+            },
+            "end": null,
+            "attributes": [],
             "attribute-ids": {}
           },
           {
-            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
-            "attributes": [],
-            "type": "IMDb",
-            "end": null,
-            "ended": false,
             "direction": "forward",
-            "target-credit": "",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "attribute-values": {},
+            "target-credit": "",
+            "type": "free streaming",
+            "source-credit": "",
+            "ended": false,
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "url": {
+              "resource": "https://open.spotify.com/artist/1XTUskgTkqfmBtc054iA98",
+              "id": "edf31ac7-63c8-4276-a129-0c1a7a42a0c2"
+            }
+          },
+          {
             "url": {
               "id": "2b9b44ce-37eb-4bed-ad2b-621caf8e0295",
               "resource": "https://www.imdb.com/name/nm7693402/"
             },
-            "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
-            "begin": null
-          },
-          {
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "attributes": [],
-            "type": "other databases",
-            "ended": false,
+            "attribute-ids": {},
             "end": null,
+            "source-credit": "",
+            "type": "IMDb",
             "attribute-values": {},
             "target-credit": "",
+            "ended": false,
             "direction": "forward",
-            "url": {
-              "resource": "https://rateyourmusic.com/artist/chloe-saavedra",
-              "id": "2e01cf01-6c4c-4ac1-9ae7-4babcd87b638"
-            },
             "target-type": "url",
-            "source-credit": "",
-            "attribute-ids": {},
+            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
             "begin": null
           },
           {
+            "attribute-values": {},
+            "target-credit": "",
+            "type": "other databases",
             "source-credit": "",
+            "ended": false,
+            "direction": "forward",
             "target-type": "url",
             "begin": null,
-            "attribute-ids": {},
-            "type": "other databases",
-            "attributes": [],
             "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "url": {
+              "id": "2e01cf01-6c4c-4ac1-9ae7-4babcd87b638",
+              "resource": "https://rateyourmusic.com/artist/chloe-saavedra"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null
+          },
+          {
             "url": {
               "id": "a7dd569e-6737-40ca-b363-a18cc56fd011",
               "resource": "https://www.themoviedb.org/person/3193889"
             },
-            "direction": "forward",
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
             "attribute-values": {},
             "target-credit": "",
-            "end": null,
-            "ended": false
+            "source-credit": "",
+            "type": "other databases",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
           },
           {
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "direction": "forward",
-            "attribute-values": {},
+            "target-type": "url",
+            "ended": false,
             "target-credit": "",
+            "attribute-values": {},
+            "type": "social network",
+            "source-credit": "",
+            "end": null,
+            "attributes": [],
+            "attribute-ids": {},
             "url": {
               "resource": "https://www.instagram.com/chloesaavedra/",
               "id": "8e99e006-712d-435e-8955-7ffea22b5c46"
-            },
-            "end": null,
-            "ended": false,
-            "type": "social network",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "source-credit": "",
-            "target-type": "url"
+            }
           }
         ],
+        "ipis": [],
+        "isnis": [],
+        "id": "0135d2f8-fb95-403d-a5cb-66a50865140d",
+        "gender": "Female",
+        "sort-name": "Saavedra, Chloe",
+        "end-area": null,
         "name": "Chloe Saavedra",
-        "sort-name": "Saavedra, Chloe"
+        "life-span": {
+          "begin": "1994-03-05",
+          "ended": false,
+          "end": null
+        },
+        "begin-area": null
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Horse Rider\\\"\"}": {
@@ -354536,18 +354554,18 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Child Eater\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:54:56.341Z",
+        "created": "2026-12-17T10:14:32.088Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Thee Heart Tones x The McCharmlys\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:54:57.440Z",
+        "created": "2026-12-17T10:14:32.841Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -354563,9 +354581,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Plague Vendor\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-09T11:55:00.674Z",
+        "created": "2026-12-17T10:14:40.531Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -354606,352 +354624,352 @@
       }
     },
     "/artist/0647615c-474d-411d-af43-b3089e39a3fc?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "end-area": null,
+        "id": "0647615c-474d-411d-af43-b3089e39a3fc",
+        "sort-name": "Plague Vendor",
         "gender-id": null,
         "disambiguation": "",
-        "country": "US",
+        "area": {
+          "name": "United States",
+          "type-id": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type": null,
+          "sort-name": "United States",
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "disambiguation": ""
+        },
+        "gender": null,
+        "ipis": [],
+        "name": "Plague Vendor",
         "relations": [
           {
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "attribute-values": {},
-            "attribute-ids": {},
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": "",
+            "begin": null,
             "target-type": "url",
+            "type": "allmusic",
+            "attributes": [],
             "url": {
               "resource": "https://www.allmusic.com/artist/mn0003228236",
               "id": "70be68e9-620c-478f-8310-62c39f89f01e"
             },
-            "begin": null,
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "attribute-values": {},
+            "attribute-ids": {},
             "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "allmusic"
+            "end": null
           },
           {
             "source-credit": "",
+            "target-credit": "",
             "direction": "forward",
-            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
             "ended": false,
+            "end": null,
+            "begin": null,
+            "target-type": "url",
             "type": "bandcamp",
             "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
             "url": {
               "id": "5527f103-b02c-46dc-8f4b-baf3bf716fac",
               "resource": "https://plaguelyfe.bandcamp.com/"
-            }
+            },
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88"
           },
           {
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
-            "url": {
-              "id": "8d3c935f-36c9-4166-988f-400ff312a4a6",
-              "resource": "https://www.discogs.com/artist/3822364"
-            },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
             "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
             "type": "discogs",
-            "end": null,
             "attributes": [],
-            "target-credit": ""
-          },
-          {
-            "attribute-values": {},
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
-              "resource": "https://open.spotify.com/artist/680qtSVCs3xqNWqZd4khh5",
-              "id": "4bda9ce2-3a81-4213-a9fb-f84d8494fcd4"
+              "resource": "https://www.discogs.com/artist/3822364",
+              "id": "8d3c935f-36c9-4166-988f-400ff312a4a6"
             },
-            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
             "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "free streaming"
-          },
-          {
-            "url": {
-              "resource": "https://www.deezer.com/artist/5587324",
-              "id": "776e9317-b15d-453d-a12a-13f257ee1084"
-            },
-            "attribute-ids": {},
             "target-type": "url",
-            "attribute-values": {},
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "type": "free streaming",
-            "end": null,
-            "attributes": [],
             "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
-          },
-          {
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "attribute-values": {},
-            "url": {
-              "resource": "https://www.last.fm/music/Plague+Vendor",
-              "id": "b41d4c02-efb8-4291-bad1-78d6d64cc1ee"
-            },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "last.fm",
-            "attributes": [],
-            "end": null,
-            "target-credit": ""
-          },
-          {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "official homepage",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "url": {
-              "id": "afa00bca-39e6-44fc-a498-547206420a26",
-              "resource": "http://www.plaguevendor.com/"
-            }
-          },
-          {
-            "url": {
-              "id": "caa3c19e-2782-4dd5-bbfb-422520dc1f8b",
-              "resource": "https://rateyourmusic.com/artist/plague_vendor"
-            },
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "other databases",
-            "begin": null,
-            "ended": false,
             "source-credit": "",
             "direction": "forward"
           },
           {
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "other databases",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
             "direction": "forward",
-            "url": {
-              "resource": "https://www.musik-sammler.de/artist/plague-vendor/",
-              "id": "8935941f-19d4-42c1-8e1e-82bcbc404e19"
-            },
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "end": null,
             "attribute-values": {},
             "attribute-ids": {},
+            "type": "free streaming",
+            "attributes": [],
+            "url": {
+              "resource": "https://open.spotify.com/artist/680qtSVCs3xqNWqZd4khh5",
+              "id": "4bda9ce2-3a81-4213-a9fb-f84d8494fcd4"
+            },
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "begin": null,
             "target-type": "url"
           },
           {
-            "target-credit": "",
-            "attributes": [],
             "end": null,
-            "type": "other databases",
             "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "url": {
+              "id": "776e9317-b15d-453d-a12a-13f257ee1084",
+              "resource": "https://www.deezer.com/artist/5587324"
+            },
+            "attributes": [],
+            "type": "free streaming",
+            "target-type": "url",
             "begin": null,
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
+            "url": {
+              "resource": "https://www.last.fm/music/Plague+Vendor",
+              "id": "b41d4c02-efb8-4291-bad1-78d6d64cc1ee"
+            },
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "attributes": [],
+            "type": "last.fm"
+          },
+          {
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
+            "url": {
+              "id": "afa00bca-39e6-44fc-a498-547206420a26",
+              "resource": "http://www.plaguevendor.com/"
+            },
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "type": "official homepage",
+            "attributes": [],
             "direction": "forward",
             "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/plague_vendor",
+              "id": "caa3c19e-2782-4dd5-bbfb-422520dc1f8b"
+            },
+            "attributes": [],
+            "type": "other databases",
+            "target-type": "url",
+            "begin": null,
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "type": "other databases",
+            "attributes": [],
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "url": {
+              "id": "8935941f-19d4-42c1-8e1e-82bcbc404e19",
+              "resource": "https://www.musik-sammler.de/artist/plague-vendor/"
+            },
+            "begin": null,
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "attributes": [],
+            "type": "other databases",
             "url": {
               "id": "1f039adb-e30c-487e-bdcb-9ca81c3014e1",
               "resource": "http://www.worldcat.org/identities/lccn-no2014-94298/"
             },
             "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {}
+            "begin": null,
+            "target-type": "url"
           },
           {
-            "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-values": {},
-            "url": {
-              "id": "41fc2cb2-419f-4797-ad82-f326271e938c",
-              "resource": "https://itunes.apple.com/us/artist/id831152905"
-            },
             "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "purchase for download",
             "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "type": "purchase for download",
             "attributes": [],
-            "end": null
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "url": {
+              "resource": "https://itunes.apple.com/us/artist/id831152905",
+              "id": "41fc2cb2-419f-4797-ad82-f326271e938c"
+            },
+            "begin": null,
+            "target-type": "url"
           },
           {
             "attribute-ids": {},
-            "target-type": "url",
             "attribute-values": {},
-            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
-            "url": {
-              "id": "7bc2882d-8c63-41bd-95de-035738b11c93",
-              "resource": "https://www.setlist.fm/setlists/plague-vendor-43da7b87.html"
-            },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "setlistfm",
             "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
+            "url": {
+              "resource": "https://www.setlist.fm/setlists/plague-vendor-43da7b87.html",
+              "id": "7bc2882d-8c63-41bd-95de-035738b11c93"
+            },
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
             "attributes": [],
+            "type": "setlistfm",
+            "direction": "forward",
+            "source-credit": "",
             "target-credit": ""
           },
           {
-            "ended": false,
-            "begin": null,
             "direction": "forward",
-            "source-credit": "",
             "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "social network",
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "target-type": "url",
+            "source-credit": "",
             "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
             "url": {
-              "id": "8b69abfc-917b-4efb-86ce-38f15e38cd16",
-              "resource": "https://twitter.com/plaguevendor"
-            }
+              "resource": "https://twitter.com/plaguevendor",
+              "id": "8b69abfc-917b-4efb-86ce-38f15e38cd16"
+            },
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "attributes": []
           },
           {
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "target-type": "url",
-            "attribute-ids": {},
+            "begin": null,
             "url": {
               "resource": "https://www.facebook.com/PLAGUEVENDOR",
               "id": "bcbf4211-fa90-41df-b857-be9d23b9c79a"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attributes": [],
+            "type": "social network",
+            "attribute-ids": {},
+            "attribute-values": {},
             "end": null,
-            "type": "social network"
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
           },
           {
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
             "direction": "forward",
-            "end": null,
-            "attributes": [],
+            "source-credit": "",
             "target-credit": "",
-            "type": "songkick",
-            "attribute-values": {},
-            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
-            "attribute-ids": {},
             "target-type": "url",
+            "begin": null,
             "url": {
               "resource": "https://www.songkick.com/artists/2402008",
               "id": "2900b523-e7e0-49d5-b41d-80eb5845f737"
-            }
+            },
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
+            "attributes": [],
+            "type": "songkick",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false
           },
           {
-            "target-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
             "end": null,
+            "begin": null,
+            "target-type": "url",
             "attributes": [],
             "type": "soundcloud",
-            "ended": false,
-            "begin": null,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "url": {
+              "resource": "https://soundcloud.com/plaguevendor",
+              "id": "ca05e072-6f39-4725-ba40-80e8764de8a2"
+            },
             "direction": "forward",
             "source-credit": "",
-            "url": {
-              "id": "ca05e072-6f39-4725-ba40-80e8764de8a2",
-              "resource": "https://soundcloud.com/plaguevendor"
-            },
-            "attribute-values": {},
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "target-type": "url",
-            "attribute-ids": {}
+            "target-credit": ""
           },
           {
+            "ended": false,
+            "end": null,
             "attribute-values": {},
-            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
             "attribute-ids": {},
-            "target-type": "url",
+            "type": "VIAF",
+            "attributes": [],
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
             "url": {
-              "resource": "http://viaf.org/viaf/309850246",
-              "id": "b7566f1e-2d8a-4d0e-8619-8683050959a4"
+              "id": "b7566f1e-2d8a-4d0e-8619-8683050959a4",
+              "resource": "http://viaf.org/viaf/309850246"
             },
             "begin": null,
-            "ended": false,
-            "source-credit": "",
+            "target-type": "url",
             "direction": "forward",
-            "end": null,
-            "attributes": [],
             "target-credit": "",
-            "type": "VIAF"
+            "source-credit": ""
           }
         ],
-        "name": "Plague Vendor",
-        "id": "0647615c-474d-411d-af43-b3089e39a3fc",
-        "life-span": {
-          "begin": "2009",
-          "end": null,
-          "ended": false
-        },
         "begin-area": {
           "name": "Whittier",
           "type-id": null,
-          "disambiguation": "",
+          "id": "7c352427-a5b8-4315-9bee-1a76c0184ac7",
           "type": null,
           "sort-name": "Whittier",
-          "id": "7c352427-a5b8-4315-9bee-1a76c0184ac7"
-        },
-        "end-area": null,
-        "isnis": [],
-        "gender": null,
-        "ipis": [],
-        "area": {
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "sort-name": "United States",
-          "type": null,
-          "type-id": null,
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "disambiguation": "",
-          "name": "United States"
+          "disambiguation": ""
         },
         "type": "Group",
-        "sort-name": "Plague Vendor"
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "US",
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "2009"
+        },
+        "isnis": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The McCharmlys x Thee Heart Tones\\\"\"}": {
@@ -407032,9 +407050,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SNOOKO\\\"\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-13T21:28:56.276Z",
+        "created": "2026-12-17T10:12:27.406Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -407066,141 +407084,141 @@
       }
     },
     "/artist/426a7224-ee4d-45cb-bb51-e13e80930d4f?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
         "isnis": [],
-        "sort-name": "Snooko",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "area": {
+          "type-id": null,
+          "disambiguation": "",
+          "id": "4a9aeb42-3763-4234-8fb8-1167ac1dfdfe",
+          "type": null,
+          "name": "Miami",
+          "sort-name": "Miami"
+        },
+        "ipis": [],
+        "gender": "Male",
+        "life-span": {
+          "begin": null,
+          "ended": false,
+          "end": null
+        },
         "relations": [
           {
-            "ended": false,
-            "target-type": "url",
+            "direction": "forward",
             "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
+            "attribute-values": {},
             "source-credit": "",
             "end": null,
-            "target-credit": "",
-            "attribute-values": {},
-            "type": "discogs",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
             "url": {
               "id": "13f78751-18cf-4e63-a73a-50e612c3d276",
               "resource": "https://www.discogs.com/artist/7609163"
             },
-            "direction": "forward"
-          },
-          {
-            "end": null,
-            "source-credit": "",
+            "target-type": "url",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "ended": false,
             "attributes": [],
             "begin": null,
-            "attribute-ids": {},
+            "target-credit": "",
+            "type": "discogs"
+          },
+          {
             "ended": false,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "target-type": "url",
-            "direction": "forward",
             "url": {
               "id": "c934fc68-fcf7-48c9-bc4c-4e4013909674",
               "resource": "https://open.spotify.com/artist/0KAsH8x2fuBX1ExPyXaHMx"
             },
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {},
-            "type": "free streaming",
-            "target-credit": ""
-          },
-          {
-            "direction": "forward",
-            "url": {
-              "id": "009d8596-6bb5-49c9-857b-5a7f4b188a86",
-              "resource": "https://www.instagram.com/snooko_ofc/"
-            },
-            "type": "social network",
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "target-credit": "",
             "end": null,
             "source-credit": "",
-            "begin": null,
-            "attributes": [],
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {}
-          },
-          {
-            "begin": null,
-            "attributes": [],
-            "target-type": "url",
-            "ended": false,
+            "attribute-values": {},
             "attribute-ids": {},
-            "end": null,
-            "source-credit": "",
+            "direction": "forward",
+            "type": "free streaming",
             "target-credit": "",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "ended": false,
+            "target-type": "url",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "source-credit": "",
             "url": {
-              "resource": "https://soundcloud.com/snooko",
-              "id": "8e530782-0bd7-427c-a5d0-4b371e85225e"
+              "resource": "https://www.instagram.com/snooko_ofc/",
+              "id": "009d8596-6bb5-49c9-857b-5a7f4b188a86"
+            },
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {},
+            "type": "social network",
+            "target-credit": "",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "ended": false,
+            "target-type": "url",
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "source-credit": "",
+            "attribute-values": {},
+            "end": null,
+            "url": {
+              "id": "8e530782-0bd7-427c-a5d0-4b371e85225e",
+              "resource": "https://soundcloud.com/snooko"
             },
             "direction": "forward",
-            "attribute-values": {},
+            "attribute-ids": {},
             "type": "soundcloud",
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710"
+            "target-credit": "",
+            "begin": null,
+            "attributes": []
           }
         ],
-        "name": "Snooko",
-        "gender": "Male",
-        "area": {
-          "type": null,
-          "id": "4a9aeb42-3763-4234-8fb8-1167ac1dfdfe",
-          "type-id": null,
-          "sort-name": "Miami",
-          "name": "Miami",
-          "disambiguation": ""
-        },
-        "ipis": [],
+        "type": "Person",
         "end-area": null,
-        "id": "426a7224-ee4d-45cb-bb51-e13e80930d4f",
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "begin-area": null,
         "disambiguation": "Eric Jimenez",
         "country": "US",
-        "life-span": {
-          "ended": false,
-          "begin": null,
-          "end": null
-        },
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "type": "Person"
+        "sort-name": "Snooko",
+        "name": "Snooko",
+        "id": "426a7224-ee4d-45cb-bb51-e13e80930d4f"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"w special guest DAVE ROSE\\\"\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-13T21:28:58.477Z",
+        "created": "2026-12-17T10:12:34.726Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Hemogoblins\\\"\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-13T21:29:29.947Z",
+        "created": "2026-12-17T10:13:52.565Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Saint Nicks\\\"\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-13T21:29:30.086Z",
+        "created": "2026-12-17T10:13:58.879Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Seatherny\\\"\"}": {
-      "fetched_at": "2026-11-13T21:28:13.740394+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-13T21:29:31.189Z",
+        "created": "2026-12-17T10:13:59.024Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -412129,9 +412147,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"GILBERT CASTELLANOS & THE NEW LATIN JAZZ SEXTET - SUPPERCLUB\\\"\"}": {
-      "fetched_at": "2026-11-14T19:59:08.065755+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-14T20:00:01.369Z",
+        "created": "2026-12-17T10:12:26.749Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -415559,9 +415577,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Gravebeat\\\"\"}": {
-      "fetched_at": "2026-11-16T11:49:07.972666+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-16T11:49:16.848Z",
+        "created": "2026-12-17T10:12:34.870Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -415625,9 +415643,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Vinyl Wednesday\\\"\"}": {
-      "fetched_at": "2026-11-16T11:49:07.972666+00:00",
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
       "data": {
-        "created": "2026-11-16T11:49:50.555Z",
+        "created": "2026-12-17T10:14:30.495Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -533031,6 +533049,406 @@
         "country": null,
         "id": "5a513490-bdf4-47c7-9c86-d004ebd2162a",
         "name": "Prosecute"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SMOKE & MIRRORS SOUND SYSTEM\\\"\"}": {
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
+      "data": {
+        "created": "2026-12-17T10:13:06.339Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "3074c329-4e06-41a4-9ce9-a1792449f0fa",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Smoke and Mirrors Sound System",
+            "sort-name": "Smoke and Mirrors Sound System",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SD Soul Soul Club\\\"\"}": {
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
+      "data": {
+        "created": "2026-12-17T10:13:52.417Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"DJs Sasqu\\u00e1 & Strange Bouquets\\\"\"}": {
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
+      "data": {
+        "created": "2026-12-17T10:14:30.640Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Starcrawler\\\"\"}": {
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
+      "data": {
+        "created": "2026-12-17T10:14:39.284Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "6c11309a-264e-4d39-a4c6-6f028c6da747",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Starcrawler",
+            "sort-name": "Starcrawler",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Los Angeles",
+              "sort-name": "Los Angeles",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "American rock band",
+            "life-span": {
+              "begin": "2015",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "punk rock"
+              },
+              {
+                "count": 1,
+                "name": "female vocals"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/6c11309a-264e-4d39-a4c6-6f028c6da747?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
+      "data": {
+        "country": "US",
+        "id": "6c11309a-264e-4d39-a4c6-6f028c6da747",
+        "gender-id": null,
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "relations": [
+          {
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "allmusic",
+            "source-credit": "",
+            "begin": null,
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "17ddf64d-502a-43cc-ab9f-d2bc64b187c3",
+              "resource": "https://www.allmusic.com/artist/mn0003692170"
+            },
+            "attribute-values": {}
+          },
+          {
+            "source-credit": "",
+            "type": "discogs",
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attributes": [],
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.discogs.com/artist/5768816",
+              "id": "c08644d3-7128-48f3-8525-0fc687171537"
+            },
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-credit": ""
+          },
+          {
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "resource": "https://open.spotify.com/artist/0ZhtrY2Lt1s9klwm03lu8i",
+              "id": "62c627d8-db8e-4e9e-b76a-1f6571a86ba5"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "free streaming",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "3ebd5bd1-0b61-47df-a9b8-233cd52b153f",
+              "resource": "https://www.deezer.com/artist/11423308"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "free streaming",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "last.fm",
+            "target-credit": "",
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.last.fm/music/Starcrawler",
+              "id": "7fa797dc-0104-404c-91e0-617b2b63f586"
+            },
+            "direction": "forward",
+            "ended": false
+          },
+          {
+            "target-credit": "",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "url": {
+              "id": "361a5679-641b-4f48-bda5-845268493a13",
+              "resource": "https://www.starcrawlermusic.com/"
+            },
+            "attribute-values": {},
+            "ended": false,
+            "direction": "forward",
+            "attributes": [],
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "begin": null,
+            "type": "official homepage",
+            "source-credit": ""
+          },
+          {
+            "type": "purchase for download",
+            "source-credit": "",
+            "begin": null,
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "resource": "https://itunes.apple.com/us/artist/id1155687276",
+              "id": "b9cd0327-1bf4-4c16-8447-80d02d513ee0"
+            },
+            "attribute-values": {},
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "target-credit": ""
+          },
+          {
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "ac72e551-5937-41ec-a4c9-8d736c24f381",
+              "resource": "https://twitter.com/thestarcrawler"
+            },
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "type": "social network",
+            "source-credit": "",
+            "begin": null,
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": []
+          },
+          {
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "cf8ed182-6221-4ab9-85a1-b0df29c25514",
+              "resource": "https://www.facebook.com/starcrawlertheband"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": [],
+            "type": "social network",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "social network",
+            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "url": {
+              "id": "f37ca86a-190d-4851-84e2-b5389e62cdc5",
+              "resource": "https://www.instagram.com/starcrawler/"
+            },
+            "direction": "forward",
+            "ended": false
+          },
+          {
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "resource": "https://music.apple.com/gb/artist/1155687276",
+              "id": "3a06bcc5-2207-4200-aae7-c87e25337f4c"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "streaming",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "url": {
+              "id": "3672ce3f-9ecc-4d5b-957e-c56ee687996d",
+              "resource": "https://tidal.com/artist/8306890"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "streaming",
+            "source-credit": "",
+            "begin": null
+          },
+          {
+            "source-credit": "",
+            "type": "wikidata",
+            "begin": null,
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "id": "ca3d619b-d032-4cea-b63a-ee946d9d0224",
+              "resource": "https://www.wikidata.org/wiki/Q52159440"
+            },
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "target-credit": ""
+          }
+        ],
+        "name": "Starcrawler",
+        "ipis": [],
+        "life-span": {
+          "begin": "2015",
+          "ended": false,
+          "end": null
+        },
+        "sort-name": "Starcrawler",
+        "begin-area": {
+          "name": "Los Angeles",
+          "type": null,
+          "sort-name": "Los Angeles",
+          "disambiguation": "",
+          "type-id": null,
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
+        },
+        "gender": null,
+        "end-area": null,
+        "isnis": [],
+        "area": {
+          "disambiguation": "",
+          "sort-name": "United States",
+          "type": null,
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null,
+          "name": "United States"
+        },
+        "type": "Group",
+        "disambiguation": "American rock band"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Timmy Trumpet BLKLGHT | Gustavo Cristobal\\\"\"}": {
+      "fetched_at": "2026-12-17T10:12:26.213374+00:00",
+      "data": {
+        "created": "2026-12-17T10:14:42.780Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
       }
     }
   }
