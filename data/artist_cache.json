@@ -533450,6 +533450,127 @@
         "offset": 0,
         "artists": []
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SD Soul Soul Club - DJ SHADES OF SORROW DJS\\\"\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "created": "2026-12-18T19:53:32.635Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"YAYA BYRD\\\"\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "created": "2026-12-18T19:53:38.035Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"OLD MAN JOHNSON\\\"\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "created": "2026-12-18T19:53:53.671Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"DXS\\\"\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "created": "2026-12-18T19:53:53.855Z",
+        "count": 3,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "276575dc-4d69-4c0a-bdaf-86ff277ca2f5",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "DXS",
+            "sort-name": "DXS",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "2406bf12-9709-4d1e-95b0-91dcd1163161",
+            "score": 97,
+            "name": "DXS",
+            "sort-name": "DXS",
+            "country": "FR",
+            "area": {
+              "id": "08310658-51eb-3801-80de-5a0739207115",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "France",
+              "sort-name": "France",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "FR | hip hop",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "750fd830-8cbb-4d34-958f-cb5e14cbb66c",
+            "score": 87,
+            "name": "dxs_art",
+            "sort-name": "dxs_art",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/276575dc-4d69-4c0a-bdaf-86ff277ca2f5?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "area": null,
+        "name": "DXS",
+        "end-area": null,
+        "isnis": [],
+        "id": "276575dc-4d69-4c0a-bdaf-86ff277ca2f5",
+        "country": null,
+        "sort-name": "DXS",
+        "gender-id": null,
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "relations": [],
+        "disambiguation": "",
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": null
+        },
+        "gender": null,
+        "begin-area": null,
+        "ipis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"CHARMING SUEDEHEAD\\\"\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "created": "2026-12-18T19:54:05.589Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"STACK-ALY\\\"\"}": {
+      "fetched_at": "2026-12-18T19:53:26.990379+00:00",
+      "data": {
+        "created": "2026-12-18T19:54:05.772Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
     }
   }
 }
