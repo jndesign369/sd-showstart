@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:28:50-08:00",
+ "generated_at": "2026-12-19T11:11:33-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -1886,7 +1886,8 @@
      "name": "Samer Bakri"
     },
     {
-     "name": "Katie Tucker"
+     "name": "Katie Tucker",
+     "mbid": "823982ab-ddc2-4137-bef6-2b582ae03cd3"
     },
     {
      "name": "Windsprints"
@@ -1906,7 +1907,11 @@
    ],
    "artists": [
     {
-     "name": "Perennial"
+     "name": "Perennial",
+     "mbid": "ab88030c-19bf-4059-9349-16f21ae63f80",
+     "listen_url": "https://perennialtheband.bandcamp.com/track/modernism-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Modernism"
     },
     {
      "name": "Khymera"
@@ -2922,9 +2927,9 @@
      "name": "Magoo",
      "mbid": "d8ab968a-af4e-4135-946a-990e4fd81174",
      "official_url": "https://www.magootheband.com/",
-     "listen_url": "https://magootheband.bandcamp.com/track/one-way-track-14",
+     "listen_url": "https://magootheband.bandcamp.com/track/sweet-blue-eyed-darlin-14",
      "listen_service": "Bandcamp",
-     "listen_title": "One Way Track"
+     "listen_title": "Sweet Blue Eyed Darlin'"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -8660,9 +8665,9 @@
      "name": "Loukeman",
      "mbid": "e1f02b74-ea76-4f39-b6db-0d0db0ab5862",
      "official_url": "https://loukeman.com/",
-     "listen_url": "https://loukeman.bandcamp.com/track/baby-youre-a-star",
+     "listen_url": "https://loukeman.bandcamp.com/track/4-da-wild-horses-loukeman-edit",
      "listen_service": "Bandcamp",
-     "listen_title": "Baby You're A Star"
+     "listen_title": "4 Da Wild Horses [Loukeman Edit]"
     },
     {
      "name": "\u00d8TTA",
@@ -11579,9 +11584,8 @@
      "name": "Tally Hall",
      "mbid": "407d7ae0-c297-491c-bd19-4185e2b12ef2",
      "official_url": "http://tallyhall.com/",
-     "listen_url": "https://tallyhall.bandcamp.com/track/another-minute-live-at-the-frieze-basement-december-2002",
-     "listen_service": "Bandcamp",
-     "listen_title": "Another Minute (Live at the Frieze Basement, December 2002)"
+     "listen_url": "https://open.spotify.com/artist/7lqaPghwYv2mE9baz5XQmL",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://thesoundsd.com/"
@@ -11601,25 +11605,22 @@
      "name": "Queens of the Stone Age",
      "mbid": "7dc8f5bd-9d0b-4087-9f73-dc164950bbd8",
      "official_url": "https://qotsa.com/",
-     "listen_url": "https://qotsa.bandcamp.com/track/insignificant-other",
-     "listen_service": "Bandcamp",
-     "listen_title": "Insignificant Other"
+     "listen_url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn",
+     "listen_service": "Spotify"
     },
     {
      "name": "Pixies",
      "mbid": "b6b2bb8d-54a9-491f-9607-7b546023b433",
      "official_url": "https://www.pixiesmusic.com/",
-     "listen_url": "https://pixies.bandcamp.com/track/brackish-boy",
-     "listen_service": "Bandcamp",
-     "listen_title": "Brackish Boy"
+     "listen_url": "https://open.spotify.com/artist/6zvul52xwTWzilBZl6BUbT",
+     "listen_service": "Spotify"
     },
     {
      "name": "Wheelchair Sports Camp",
      "mbid": "006563e0-f23c-4134-8813-85dd7f7d852b",
      "official_url": "http://wheelchairsportscamp.co/",
-     "listen_url": "https://wheelchairsportscamp.bandcamp.com/track/make-it-make-sense-ft-jello-biafra-radio-pete",
-     "listen_service": "Bandcamp",
-     "listen_title": "MAKE it MAKE SENSE ft. Jello Biafra + Radio Pete"
+     "listen_url": "https://open.spotify.com/artist/3C1F7vJUS70lvKcYR0Bpdm",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/"
@@ -11862,9 +11863,8 @@
      "name": "Cleopatrick",
      "mbid": "69c8cacb-12a6-4cee-9221-02eb3c396c04",
      "official_url": "https://cleopatrick.com/",
-     "listen_url": "https://cleopatrick.bandcamp.com/track/intro",
-     "listen_service": "Bandcamp",
-     "listen_title": "intro"
+     "listen_url": "https://open.spotify.com/artist/6VTvaLJ9arNmKi8e1ekOwW",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -11882,9 +11882,8 @@
      "name": "Too Many Zooz",
      "mbid": "e44ef539-1ec9-4cb2-bee7-852e84618308",
      "official_url": "http://toomanyzooz.com/",
-     "listen_url": "https://toomanyzooz.bandcamp.com/track/keyboard-jam-live",
-     "listen_service": "Bandcamp",
-     "listen_title": "Keyboard Jam - Live"
+     "listen_url": "https://open.spotify.com/artist/72rZmJbRFSY6IFJAysfOdr",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -12067,9 +12066,8 @@
      "name": "Avatar",
      "mbid": "a8d77515-f7b7-4d71-9646-8446a3b2a341",
      "official_url": "https://avatarmetal.com/",
-     "listen_url": "https://avatarmetal.bandcamp.com/track/silence-in-the-age-of-apes-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Silence In The Age Of Apes"
+     "listen_url": "https://open.spotify.com/artist/4jpaXieuls7LVzG1uma5Rs",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.snapdragonstadium.com/"
@@ -12133,17 +12131,13 @@
     },
     {
      "name": "Chain Whip",
-     "mbid": "a9efd7bd-7d9a-4e21-94a1-02f3854fab1b",
-     "listen_url": "https://chainwhip.bandcamp.com/track/call-of-the-knife",
-     "listen_service": "Bandcamp",
-     "listen_title": "Call of the Knife"
+     "mbid": "a9efd7bd-7d9a-4e21-94a1-02f3854fab1b"
     },
     {
      "name": "Gymshorts",
      "mbid": "f8c98984-e732-472a-8b55-63f79bf07ab4",
-     "listen_url": "https://gymshorts.bandcamp.com/track/pmdd",
-     "listen_service": "Bandcamp",
-     "listen_title": "PMDD"
+     "listen_url": "https://open.spotify.com/artist/7beEZjleJaaPl01bT6S4bz",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
@@ -12262,9 +12256,8 @@
      "name": "Powerman 5000",
      "mbid": "0a41f86c-ced1-44e0-95a2-5c8b2368ab1d",
      "official_url": "http://www.powerman5000.com/",
-     "listen_url": "https://powerman5000.bandcamp.com/track/black-lipstick-die-krupps-remix",
-     "listen_service": "Bandcamp",
-     "listen_title": "Black Lipstick (Die Krupps Remix)"
+     "listen_url": "https://open.spotify.com/artist/5imUS9dQyCbAjUEJJ9QyWC",
+     "listen_service": "Spotify"
     },
     {
      "name": "Stone Whiskey",
@@ -12337,16 +12330,14 @@
      "name": "DIIV",
      "mbid": "b5ff61dd-0154-4e80-b46b-c733f87db602",
      "official_url": "https://diiv.net/",
-     "listen_url": "https://diiv.bandcamp.com/track/the-fountain",
-     "listen_service": "Bandcamp",
-     "listen_title": "The Fountain"
+     "listen_url": "https://open.spotify.com/artist/1S1ELqEnD2rQaYeDtApuU6",
+     "listen_service": "Spotify"
     },
     {
      "name": "she's green",
      "mbid": "f23579e2-d625-4fca-a796-ec349d89c3a7",
-     "listen_url": "https://shesgreen.bandcamp.com/track/locket",
-     "listen_service": "Bandcamp",
-     "listen_title": "locket"
+     "listen_url": "https://open.spotify.com/artist/42IX4MHpnREqy3N7HugkLY",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -12420,9 +12411,8 @@
      "name": "Midnight Generation",
      "mbid": "57613605-bb93-444d-980a-6e107692b958",
      "official_url": "https://www.midnightgeneration.com/",
-     "listen_url": "https://midnightgeneration.bandcamp.com/track/impala-1985",
-     "listen_service": "Bandcamp",
-     "listen_title": "Impala 1985"
+     "listen_url": "https://open.spotify.com/artist/4CKIGHCZRzNoiNDSaW5eaq",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -12644,9 +12634,8 @@
      "name": "Ocean Alley",
      "mbid": "8cf32b06-c5a3-4804-a967-376f88d12aad",
      "official_url": "https://oceanalley.com.au/",
-     "listen_url": "https://oceanalley.bandcamp.com/track/paradise-a-burn-live-10-year-anniversary",
-     "listen_service": "Bandcamp",
-     "listen_title": "Paradise A Burn - Live (10 Year Anniversary)"
+     "listen_url": "https://open.spotify.com/artist/18lpwfiys4GtdHWNUu9qQr",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
@@ -13097,25 +13086,22 @@
      "name": "Lizzy McAlpine",
      "mbid": "ee0b11de-0c8a-4267-9886-198f4579e1db",
      "official_url": "https://lizzymcalpine.com/",
-     "listen_url": "https://lizzymcalpine.bandcamp.com/track/learn-something",
-     "listen_service": "Bandcamp",
-     "listen_title": "Lizzy McAlpine feat. Olivia Barton - Learn Something"
+     "listen_url": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS",
+     "listen_service": "Spotify"
     },
     {
      "name": "Searows",
      "mbid": "c1401838-551f-4176-8594-86f0ce28d3c2",
      "official_url": "https://www.searows.com/",
-     "listen_url": "https://searows.bandcamp.com/track/belly-of-the-whale",
-     "listen_service": "Bandcamp",
-     "listen_title": "Belly of the Whale"
+     "listen_url": "https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It",
+     "listen_service": "Spotify"
     },
     {
      "name": "Post Animal",
      "mbid": "40c857d5-6ab0-41f4-aa1d-7614a79a0686",
      "official_url": "https://www.postanimal.us/",
-     "listen_url": "https://postanimal.bandcamp.com/track/leave-overjoyed-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Leave Overjoyed"
+     "listen_url": "https://open.spotify.com/artist/4iaDWP59Z3e62DW7YWDbIE",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://theshell.org/"
@@ -13168,9 +13154,8 @@
      "name": "Stick Figure",
      "mbid": "0c124600-18da-4087-be0d-d7fb6a2526c6",
      "official_url": "http://www.stickfiguremusic.com/",
-     "listen_url": "https://stickfigure.bandcamp.com/track/meet-me-by-the-ocean",
-     "listen_service": "Bandcamp",
-     "listen_title": "Meet Me by the Ocean"
+     "listen_url": "https://open.spotify.com/artist/5SXEylV07TC57eanSxxg4R",
+     "listen_service": "Spotify"
     },
     {
      "name": "The Elovaters",
@@ -13355,9 +13340,8 @@
     {
      "name": "Petey Pablo",
      "mbid": "f9db232d-6513-43b7-b6cd-1d73bcd65a58",
-     "listen_url": "https://peteypablomusic.bandcamp.com/track/brand-new-paper",
-     "listen_service": "Bandcamp",
-     "listen_title": "Brand New Paper"
+     "listen_url": "https://open.spotify.com/artist/4Js9eYwAf9rypNtV8pNSw9",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": null
@@ -13453,9 +13437,8 @@
      "name": "The Story So Far",
      "mbid": "bc303c9e-3ffb-49ca-acf1-088ef4d46ed7",
      "official_url": "http://thestorysofarca.com/",
-     "listen_url": "https://thestorysofar.bandcamp.com/track/big-blind-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "Big Blind"
+     "listen_url": "https://open.spotify.com/artist/6meTcQ79DrfkIuSLPZkpBg",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark"
@@ -13534,10 +13517,7 @@
     {
      "name": "David Wilcox",
      "mbid": "694b6a5a-e984-47f4-9a21-1a1ee76044df",
-     "official_url": "http://davidwilcox.com/",
-     "listen_url": "https://davidwilcox.bandcamp.com/track/my-own-mind",
-     "listen_service": "Bandcamp",
-     "listen_title": "My Own Mind"
+     "official_url": "http://davidwilcox.com/"
     },
     {
      "name": "Jack Tempchin",

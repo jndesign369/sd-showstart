@@ -355727,9 +355727,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Perennial\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T19:11:34.127509+00:00",
       "data": {
-        "created": "2026-11-09T11:55:11.702Z",
+        "created": "2026-12-19T19:11:36.462Z",
         "count": 9,
         "offset": 0,
         "artists": [
@@ -355975,174 +355975,174 @@
       }
     },
     "/artist/ab88030c-19bf-4059-9349-16f21ae63f80?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T19:11:34.127509+00:00",
       "data": {
+        "ipis": [],
+        "disambiguation": "Art-Rock Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Perennial",
+        "country": "US",
+        "gender-id": null,
+        "name": "Perennial",
+        "gender": null,
+        "type": "Group",
+        "isnis": [
+          "0000000469791103"
+        ],
+        "id": "ab88030c-19bf-4059-9349-16f21ae63f80",
+        "end-area": null,
         "begin-area": {
+          "disambiguation": "",
           "iso-3166-2-codes": [
             "US-CT"
           ],
-          "id": "88772016-5866-496a-8de7-4340e922d663",
-          "type-id": null,
           "name": "Connecticut",
-          "disambiguation": "",
+          "id": "88772016-5866-496a-8de7-4340e922d663",
           "sort-name": "Connecticut",
-          "type": null
-        },
-        "life-span": {
-          "begin": "2015",
-          "end": null,
-          "ended": false
-        },
-        "name": "Perennial",
-        "gender-id": null,
-        "area": {
-          "name": "New England",
           "type": null,
+          "type-id": null
+        },
+        "area": {
+          "type-id": null,
+          "type": null,
+          "id": "f9143de8-d9e2-474a-b7d2-4982148d1608",
           "sort-name": "New England",
           "disambiguation": "",
-          "type-id": null,
-          "id": "f9143de8-d9e2-474a-b7d2-4982148d1608"
+          "name": "New England"
         },
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
         "relations": [
           {
-            "target-type": "url",
-            "begin": null,
-            "attribute-ids": {},
-            "target-credit": "",
-            "type": "bandcamp",
-            "source-credit": "",
-            "attribute-values": {},
             "ended": false,
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "direction": "forward",
             "end": null,
+            "direction": "forward",
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "target-type": "url",
             "attributes": [],
+            "source-credit": "",
+            "type": "bandcamp",
             "url": {
               "id": "73a94cd7-b1fb-409b-af6c-4a0e97b3300d",
               "resource": "https://perennialtheband.bandcamp.com/"
-            }
+            },
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "attribute-ids": {}
           },
           {
+            "ended": false,
+            "end": null,
+            "direction": "forward",
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
+            "target-type": "url",
+            "attributes": [],
             "source-credit": "",
             "type": "blog",
-            "target-credit": "",
-            "attribute-ids": {},
-            "begin": null,
-            "target-type": "url",
-            "end": null,
-            "type-id": "eb535226-f8ca-499d-9b18-6a144df4ae6f",
-            "direction": "forward",
-            "ended": false,
-            "attribute-values": {},
             "url": {
               "id": "c7d5ea72-4e22-4339-b0ac-2ab0283b6494",
               "resource": "http://perennialband.tumblr.com/"
             },
-            "attributes": []
+            "type-id": "eb535226-f8ca-499d-9b18-6a144df4ae6f",
+            "attribute-ids": {}
           },
           {
+            "source-credit": "",
+            "type": "free streaming",
             "url": {
               "resource": "https://open.spotify.com/artist/7oLhWWqX188fvNQ6aqxLz3",
               "id": "3083d011-e4f5-4ee6-ae20-c1c26012498a"
             },
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "type": "free streaming",
-            "target-type": "url",
-            "begin": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "attribute-ids": {},
             "ended": false,
             "end": null,
+            "direction": "forward",
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "target-type": "url",
+            "attributes": []
+          },
+          {
+            "url": {
+              "resource": "https://www.deezer.com/artist/11286006",
+              "id": "a6c955ec-253c-44cd-8f02-bb303c133132"
+            },
+            "source-credit": "",
+            "type": "free streaming",
+            "attribute-ids": {},
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "direction": "forward",
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "attributes": [],
+            "target-credit": "",
+            "begin": null,
             "attribute-values": {}
           },
           {
-            "url": {
-              "id": "a6c955ec-253c-44cd-8f02-bb303c133132",
-              "resource": "https://www.deezer.com/artist/11286006"
-            },
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
             "attributes": [],
+            "target-type": "url",
             "ended": false,
             "end": null,
             "direction": "forward",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {},
-            "type": "free streaming",
-            "source-credit": "",
-            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attribute-ids": {},
-            "target-type": "url",
-            "begin": null
-          },
-          {
-            "attributes": [],
+            "source-credit": "",
+            "type": "social network",
             "url": {
               "resource": "https://twitter.com/Perennialband",
               "id": "77f7b3b2-1fc6-4e87-9784-a522260c1600"
-            },
-            "begin": null,
-            "target-type": "url",
-            "attribute-ids": {},
-            "target-credit": "",
-            "source-credit": "",
-            "type": "social network",
-            "attribute-values": {},
-            "direction": "forward",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "end": null,
-            "ended": false
+            }
           },
           {
-            "attributes": [],
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "url": {
               "resource": "https://www.facebook.com/perennialCT",
               "id": "22891879-8253-419e-b609-06b1a0fb6717"
             },
-            "attribute-values": {},
-            "ended": false,
-            "direction": "forward",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "end": null,
-            "attribute-ids": {},
-            "begin": null,
-            "target-type": "url",
             "source-credit": "",
             "type": "social network",
-            "target-credit": ""
+            "target-type": "url",
+            "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "direction": "forward",
+            "ended": false,
+            "end": null
           },
           {
-            "attributes": [],
+            "type": "streaming",
+            "source-credit": "",
             "url": {
-              "resource": "https://music.apple.com/gb/artist/1258341060",
-              "id": "dc927bf5-ee52-4ae8-b95c-d293cdbf37bd"
+              "id": "dc927bf5-ee52-4ae8-b95c-d293cdbf37bd",
+              "resource": "https://music.apple.com/gb/artist/1258341060"
             },
-            "attribute-values": {},
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-ids": {},
             "ended": false,
             "end": null,
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "direction": "forward",
-            "attribute-ids": {},
+            "attribute-values": {},
             "begin": null,
+            "target-credit": "",
             "target-type": "url",
-            "source-credit": "",
-            "type": "streaming",
-            "target-credit": ""
+            "attributes": []
           }
         ],
-        "id": "ab88030c-19bf-4059-9349-16f21ae63f80",
-        "end-area": null,
-        "isnis": [
-          "0000000469791103"
-        ],
-        "gender": null,
-        "country": "US",
-        "disambiguation": "Art-Rock Group",
-        "type": "Group",
-        "sort-name": "Perennial",
-        "ipis": []
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "2015"
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Swirlies\\\"\"}": {
@@ -534846,6 +534846,69 @@
         "count": 0,
         "offset": 0,
         "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Katie Tucker\\\"\"}": {
+      "fetched_at": "2026-12-19T19:11:34.127509+00:00",
+      "data": {
+        "created": "2026-12-19T19:11:34.504Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "823982ab-ddc2-4137-bef6-2b582ae03cd3",
+            "score": 100,
+            "name": "Katie Tucker",
+            "sort-name": "Tucker, Katie",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/823982ab-ddc2-4137-bef6-2b582ae03cd3?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-19T19:11:34.127509+00:00",
+      "data": {
+        "disambiguation": "",
+        "ipis": [],
+        "type-id": null,
+        "sort-name": "Tucker, Katie",
+        "gender-id": null,
+        "country": null,
+        "name": "Katie Tucker",
+        "gender": null,
+        "type": null,
+        "isnis": [],
+        "id": "823982ab-ddc2-4137-bef6-2b582ae03cd3",
+        "end-area": null,
+        "begin-area": null,
+        "area": null,
+        "relations": [
+          {
+            "type": "discogs",
+            "source-credit": "",
+            "url": {
+              "id": "66c2e5b5-f95c-4905-93b0-6698da653dde",
+              "resource": "https://www.discogs.com/artist/6271922"
+            },
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "attribute-ids": {},
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "begin": null,
+            "attribute-values": {},
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": []
+          }
+        ],
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": null
+        }
       }
     }
   }
