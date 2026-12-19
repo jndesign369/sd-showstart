@@ -1626,7 +1626,7 @@
       "reason": null
     },
     "https://nghtmre.bandcamp.com/": {
-      "checked_at": "2026-12-05T12:21:12.360745+00:00",
+      "checked_at": "2026-12-19T09:32:49.211782+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://nghtmre.bandcamp.com/track/street-peekaboo-remix",
@@ -3438,7 +3438,7 @@
       "reason": "no_streamable_track"
     },
     "https://bigsandyandhisflyriteboys.bandcamp.com/": {
-      "checked_at": "2026-12-11T19:54:48.491611+00:00",
+      "checked_at": "2026-12-19T09:32:49.211782+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://bigsandyandhisflyriteboys.bandcamp.com/track/power-of-the-45",
@@ -3449,7 +3449,7 @@
       "reason": null
     },
     "https://deathvalleygirls.bandcamp.com/": {
-      "checked_at": "2026-12-11T19:54:48.491611+00:00",
+      "checked_at": "2026-12-19T09:32:49.211782+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://deathvalleygirls.bandcamp.com/track/welcome-to-earth",
@@ -3460,7 +3460,7 @@
       "reason": null
     },
     "https://sevendust.bandcamp.com/": {
-      "checked_at": "2026-12-11T19:54:48.491611+00:00",
+      "checked_at": "2026-12-19T09:32:49.211782+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://sevendust.bandcamp.com/track/unbreakable",
@@ -4276,6 +4276,17 @@
         "listen_service": "Bandcamp",
         "listen_title": "Saint Francis Satyr",
         "release_url": "https://petrichorva.bandcamp.com/album/ii"
+      },
+      "reason": null
+    },
+    "https://doomfolkstarterkit.bandcamp.com/": {
+      "checked_at": "2026-12-19T09:32:49.211782+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://doomfolkstarterkit.bandcamp.com/track/grow-old-with-u-adam-sandler-cover",
+        "listen_service": "Bandcamp",
+        "listen_title": "grow old with u (adam sandler cover)",
+        "release_url": "https://doomfolkstarterkit.bandcamp.com/track/grow-old-with-u-adam-sandler-cover"
       },
       "reason": null
     }

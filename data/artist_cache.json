@@ -120750,692 +120750,834 @@
       }
     },
     "/artist/70ea63ea-70dc-4b63-951a-2c249d2b3b0a?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-05T03:15:39.978940+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "disambiguation": "Puerto Rican singer, actor, author & king of Latin pop",
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "id": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
+        "isnis": [
+          "0000000110537547"
+        ],
+        "end-area": null,
         "name": "Ricky Martin",
+        "area": {
+          "iso-3166-2-codes": [
+            "US-PR"
+          ],
+          "id": "3906cf32-00a7-32df-93cc-4710c5f5a542",
+          "type-id": null,
+          "type": null,
+          "iso-3166-1-codes": [
+            "PR"
+          ],
+          "sort-name": "Puerto Rico",
+          "name": "Puerto Rico",
+          "disambiguation": ""
+        },
+        "ipis": [
+          "00445217959",
+          "00445218172"
+        ],
+        "begin-area": {
+          "name": "San Juan",
+          "id": "c3503bb7-f32d-4536-a1af-b2623f54ab4f",
+          "disambiguation": "",
+          "type": null,
+          "type-id": null,
+          "sort-name": "San Juan"
+        },
+        "gender": "Male",
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": "1971-12-24"
+        },
         "relations": [
           {
             "source-credit": "",
-            "direction": "forward",
-            "begin": null,
+            "target-credit": "",
+            "attributes": [],
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
             "ended": false,
             "type": "allmusic",
-            "attributes": [],
+            "begin": null,
             "end": null,
-            "target-credit": "",
-            "attribute-ids": {},
+            "direction": "forward",
             "target-type": "url",
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "attribute-ids": {},
             "attribute-values": {},
             "url": {
-              "id": "3591e4a8-d3ae-4098-9999-7cbc9f4a8f0f",
-              "resource": "https://www.allmusic.com/artist/mn0000359026"
+              "resource": "https://www.allmusic.com/artist/mn0000359026",
+              "id": "3591e4a8-d3ae-4098-9999-7cbc9f4a8f0f"
             }
           },
           {
-            "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
-            "attribute-values": {},
-            "attribute-ids": {},
             "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
             "url": {
               "id": "64a7fd59-aad8-4761-9a0e-f35b6f6445bf",
               "resource": "https://www.bandsintown.com/a/844"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "attributes": [],
-            "end": null,
             "target-credit": "",
-            "type": "bandsintown"
+            "source-credit": "",
+            "attributes": [],
+            "type": "bandsintown",
+            "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+            "ended": false,
+            "begin": null,
+            "end": null
           },
           {
-            "url": {
-              "resource": "https://www.bbc.co.uk/music/artists/70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
-              "id": "964c9ae6-1bc4-4ae6-b5c4-b1d0fd11f6f6"
-            },
-            "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
+            "source-credit": "",
             "target-credit": "",
-            "end": "2020-11-19",
-            "attributes": [],
-            "type": "BBC Music page",
             "ended": true,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": ""
-          },
-          {
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
+            "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
+            "type": "BBC Music page",
             "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "biography",
-            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
+            "begin": null,
+            "end": "2020-11-19",
+            "direction": "forward",
+            "target-type": "url",
             "attribute-values": {},
             "attribute-ids": {},
-            "target-type": "url",
+            "url": {
+              "id": "964c9ae6-1bc4-4ae6-b5c4-b1d0fd11f6f6",
+              "resource": "https://www.bbc.co.uk/music/artists/70ea63ea-70dc-4b63-951a-2c249d2b3b0a"
+            }
+          },
+          {
             "url": {
               "resource": "http://edition.cnn.com/SHOWBIZ/Music/9810/22/ricky.martin/",
               "id": "40ef9f5e-d72e-4042-8367-75262b847bc8"
-            }
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
+            "ended": false,
+            "type": "biography",
+            "attributes": []
           },
           {
-            "url": {
-              "resource": "http://www.amillionlives.net/ricky-martin-biography-a-prominent-figure-from-latin-pop-music.html",
-              "id": "ce41f780-04e6-4d63-9cf9-121b1531d6f1"
-            },
-            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
-            "target-credit": "",
-            "attributes": [],
+            "begin": null,
             "end": null,
+            "target-credit": "",
+            "source-credit": "",
             "type": "biography",
             "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": ""
-          },
-          {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "discogs",
-            "target-credit": "",
+            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
             "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
             "url": {
-              "resource": "https://www.discogs.com/artist/56978",
-              "id": "c8a4cde7-6d52-4d71-b9b8-4b70fcfe9ac8"
-            }
+              "id": "ce41f780-04e6-4d63-9cf9-121b1531d6f1",
+              "resource": "http://www.amillionlives.net/ricky-martin-biography-a-prominent-figure-from-latin-pop-music.html"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {}
           },
           {
+            "url": {
+              "id": "c8a4cde7-6d52-4d71-b9b8-4b70fcfe9ac8",
+              "resource": "https://www.discogs.com/artist/56978"
+            },
             "attribute-values": {},
-            "type-id": "f484f897-81cc-406e-96f9-cd799a04ee24",
             "attribute-ids": {},
+            "direction": "forward",
             "target-type": "url",
+            "end": null,
+            "begin": null,
+            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "type": "discogs",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
             "url": {
               "id": "a0d02698-8c25-470c-a097-c44c80caf228",
               "resource": "http://www.rickymartin.com.br/"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
+            "target-type": "url",
             "direction": "forward",
-            "attributes": [],
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
             "end": null,
             "target-credit": "",
-            "type": "fanpage"
+            "source-credit": "",
+            "attributes": [],
+            "type": "fanpage",
+            "ended": false,
+            "type-id": "f484f897-81cc-406e-96f9-cd799a04ee24"
           },
           {
-            "url": {
-              "resource": "https://open.spotify.com/artist/7slfeZO9LsJbWgpkIoXBUJ",
-              "id": "2cafe6bb-a507-47f5-8d99-15d90a72d060"
-            },
+            "type": "free streaming",
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
             "attribute-values": {},
             "attribute-ids": {},
             "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "free streaming",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward"
+            "direction": "forward",
+            "url": {
+              "resource": "https://open.spotify.com/artist/7slfeZO9LsJbWgpkIoXBUJ",
+              "id": "2cafe6bb-a507-47f5-8d99-15d90a72d060"
+            }
           },
           {
-            "type": "free streaming",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
             "url": {
               "resource": "https://www.deezer.com/artist/2789",
               "id": "bdf81278-67e4-4973-b9e5-8496e39f4b76"
             },
-            "attribute-ids": {},
+            "direction": "forward",
             "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {}
+            "type": "free streaming"
           },
           {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "e49b1667-0e73-4cf7-9ef5-d9f32d63c3df",
+              "resource": "https://commons.wikimedia.org/wiki/File:Ricky_Martin_2013.jpg"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
             "type-id": "221132e9-e30e-43f2-a741-15afc4c5fa7c",
+            "ended": false,
+            "type": "image",
+            "begin": null,
+            "end": null
+          },
+          {
             "attribute-values": {},
             "attribute-ids": {},
             "target-type": "url",
+            "direction": "forward",
             "url": {
-              "resource": "https://commons.wikimedia.org/wiki/File:Ricky_Martin_2013.jpg",
-              "id": "e49b1667-0e73-4cf7-9ef5-d9f32d63c3df"
+              "id": "782746d7-0a51-4cad-8529-9fc35a16d00b",
+              "resource": "https://www.imdb.com/name/nm0005193/"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "image"
-          },
-          {
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
             "type": "IMDb",
+            "ended": false,
             "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
-            "url": {
-              "resource": "https://www.imdb.com/name/nm0005193/",
-              "id": "782746d7-0a51-4cad-8529-9fc35a16d00b"
-            }
-          },
-          {
-            "url": {
-              "id": "5e21d5f4-a649-4459-ae52-13c2e26463a9",
-              "resource": "https://www.last.fm/music/Ricky+Martin"
-            },
-            "attribute-values": {},
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "target-type": "url",
-            "attribute-ids": {},
-            "target-credit": "",
             "attributes": [],
-            "end": null,
-            "type": "last.fm",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": ""
-          },
-          {
-            "direction": "forward",
+            "target-credit": "",
             "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "lyrics",
-            "target-credit": "",
             "end": null,
-            "attributes": [],
+            "begin": null
+          },
+          {
             "target-type": "url",
-            "attribute-ids": {},
+            "direction": "forward",
             "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://www.last.fm/music/Ricky+Martin",
+              "id": "5e21d5f4-a649-4459-ae52-13c2e26463a9"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "type": "last.fm",
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "ended": false,
+            "attributes": [],
+            "begin": null,
+            "end": null
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "lyrics",
             "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
             "url": {
               "resource": "http://muzikum.eu/en/122-3790/ricky-martin/lyrics.html",
               "id": "2945a949-f868-4999-b68b-6a4bbd6e4207"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "end": null,
+            "begin": null,
+            "type": "lyrics",
+            "ended": false,
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "url": {
+              "id": "04521c1d-3c51-47f9-a863-9599b0e2df4d",
+              "resource": "https://genius.com/artists/Ricky-martin"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "url": {
+              "resource": "https://muzikum.eu/en/ricky-martin/lyrics",
+              "id": "316de239-2cc1-4be0-a123-0b99d27c025e"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "ended": false,
+            "type": "lyrics"
+          },
+          {
+            "attributes": [],
+            "type": "lyrics",
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.musixmatch.com/artist/Ricky-Martin",
+              "id": "9a5efc14-179d-4ac0-98f2-068ddcdd6dd6"
             }
           },
           {
-            "url": {
-              "resource": "https://genius.com/artists/Ricky-martin",
-              "id": "04521c1d-3c51-47f9-a863-9599b0e2df4d"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
-            "type": "lyrics",
             "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
             "begin": null,
-            "ended": false
-          },
-          {
-            "type": "lyrics",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "url": {
-              "id": "316de239-2cc1-4be0-a123-0b99d27c025e",
-              "resource": "https://muzikum.eu/en/ricky-martin/lyrics"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "e4d73442-3762-45a8-905c-401da65544ed"
-          },
-          {
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "lyrics",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "url": {
-              "id": "9a5efc14-179d-4ac0-98f2-068ddcdd6dd6",
-              "resource": "https://www.musixmatch.com/artist/Ricky-Martin"
-            },
-            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
-            "attribute-values": {},
-            "attribute-ids": {},
-            "target-type": "url"
-          },
-          {
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
+            "type": "myspace",
             "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
             "url": {
               "id": "44102bb7-9749-4456-9c9f-94caa61e5e2c",
               "resource": "https://myspace.com/rickymartin"
             },
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "myspace",
-            "target-credit": "",
-            "attributes": [],
-            "end": null
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward"
           },
           {
             "url": {
-              "id": "672ab601-669f-4fc4-8023-c814da778a34",
-              "resource": "https://rickymartinmusic.com/"
+              "resource": "https://rickymartinmusic.com/",
+              "id": "672ab601-669f-4fc4-8023-c814da778a34"
             },
-            "target-type": "url",
             "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
             "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "attribute-values": {},
             "type": "official homepage",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "direction": "forward",
             "source-credit": "",
-            "ended": false,
-            "begin": null
+            "target-credit": ""
           },
           {
-            "type": "official homepage",
-            "target-credit": "",
-            "attributes": [],
             "end": null,
-            "direction": "forward",
-            "source-credit": "",
+            "begin": null,
+            "attributes": [],
+            "type": "official homepage",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
             "ended": true,
-            "begin": null,
+            "target-credit": "",
+            "source-credit": "",
             "url": {
-              "id": "dda2cfde-70f2-4b9e-ac04-31b23dc7e3c9",
-              "resource": "http://www.rickymartin.com/"
+              "resource": "http://www.rickymartin.com/",
+              "id": "dda2cfde-70f2-4b9e-ac04-31b23dc7e3c9"
             },
-            "target-type": "url",
             "attribute-ids": {},
             "attribute-values": {},
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15"
+            "target-type": "url",
+            "direction": "forward"
           },
           {
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
-            "type": "other databases",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
               "resource": "http://id.loc.gov/authorities/names/no98076760",
               "id": "94dd69a1-79ce-455f-8459-d6057f9868f3"
-            }
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": ""
           },
           {
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "type": "other databases",
+            "attributes": [],
             "url": {
               "resource": "https://catalogue.bnf.fr/ark:/12148/cb140005661",
               "id": "0e46d1b7-1b2f-4e15-a55d-d09222cbee85"
             },
-            "attribute-values": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "target-type": "url",
-            "attribute-ids": {},
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "other databases",
-            "ended": false,
-            "begin": null,
             "direction": "forward",
-            "source-credit": ""
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {}
           },
           {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "source-credit": "",
+            "target-credit": "",
             "url": {
               "resource": "https://d-nb.info/gnd/121317242",
               "id": "bfbfcdae-4d8a-4146-892c-aa9932c7fc27"
             },
-            "target-type": "url",
             "attribute-ids": {},
             "attribute-values": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "type": "other databases",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
             "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null
-          },
-          {
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "other databases",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
-            "url": {
-              "resource": "https://imvdb.com/n/ricky-martin",
-              "id": "6fe7daea-f169-442f-9810-7fc6d16fd61e"
-            }
-          },
-          {
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "url": {
-              "resource": "https://rateyourmusic.com/artist/ricky_martin",
-              "id": "41026c7c-1d84-4827-a294-7941e6f5ec02"
-            },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "other databases",
-            "attributes": [],
-            "end": null,
-            "target-credit": ""
-          },
-          {
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "other databases",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "url": {
-              "id": "1b6a3297-e215-43b7-a921-1a99fc31c2b3",
-              "resource": "https://www.45cat.com/artist/ricky-martin"
-            },
-            "attribute-values": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "target-type": "url",
-            "attribute-ids": {}
-          },
-          {
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
-            "type": "other databases",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "url": {
-              "id": "708810e9-2e39-47d1-bcb3-eaa63608ecfa",
-              "resource": "https://www.ibdb.com/person.php?id=79484"
-            },
-            "attribute-values": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "target-type": "url",
-            "attribute-ids": {}
-          },
-          {
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "other databases",
-            "attribute-values": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-ids": {},
-            "target-type": "url",
-            "url": {
-              "resource": "https://www.livefans.jp/artists/26389",
-              "id": "82418acf-ad14-42c8-a56e-1606b881bbc7"
-            }
-          },
-          {
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "url": {
-              "resource": "https://www.musik-sammler.de/artist/ricky-martin/",
-              "id": "2c3beefb-527a-402a-9a92-4d0f88547982"
-            },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "other databases",
-            "attributes": [],
-            "end": null,
-            "target-credit": ""
-          },
-          {
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "other databases",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.muziekweb.nl/Link/M00000046191/POPULAR/",
-              "id": "b6d6e13c-065b-4a03-b2d8-8e12f954ddb9"
-            },
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "attribute-ids": {},
             "target-type": "url"
           },
           {
-            "target-type": "url",
             "attribute-ids": {},
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "attribute-values": {},
-            "url": {
-              "resource": "https://www.whosampled.com/Ricky-Martin/",
-              "id": "97ff3523-f6d8-4013-b35c-a0c192036bae"
-            },
+            "target-type": "url",
             "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "other databases",
-            "target-credit": "",
+            "url": {
+              "resource": "https://id.ndl.go.jp/auth/ndlna/00835027",
+              "id": "b967ff1a-ea9a-4009-9d38-1dd82f0aade0"
+            },
             "attributes": [],
-            "end": null
+            "type": "other databases",
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
           },
           {
-            "ended": false,
+            "end": null,
             "begin": null,
-            "direction": "forward",
+            "type": "other databases",
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "url": {
+              "id": "74f38e84-5a14-4e9e-8d4d-2410e9b03a04",
+              "resource": "https://id.oclc.org/worldcat/entity/E39PBJckMwbWFHyqbPchC3Tyh3"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "attributes": [],
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "type": "other databases",
             "source-credit": "",
             "target-credit": "",
-            "attributes": [],
             "end": null,
-            "type": "other databases",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "target-type": "url",
+            "begin": null,
             "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
             "url": {
-              "id": "051ceab9-55b8-4435-8ed9-36b98311c63f",
-              "resource": "https://www.worldcat.org/identities/lccn-no98076760"
+              "id": "6fe7daea-f169-442f-9810-7fc6d16fd61e",
+              "resource": "https://imvdb.com/n/ricky-martin"
             }
           },
           {
             "attributes": [],
-            "end": null,
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "source-credit": "",
             "target-credit": "",
-            "type": "purchase for download",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "41026c7c-1d84-4827-a294-7941e6f5ec02",
+              "resource": "https://rateyourmusic.com/artist/ricky_martin"
+            }
+          },
+          {
+            "url": {
+              "resource": "https://www.45cat.com/artist/ricky-martin",
+              "id": "1b6a3297-e215-43b7-a921-1a99fc31c2b3"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
             "begin": null,
             "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "attributes": [],
             "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
             "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "4598c980-2279-4966-a156-ed4206f4e956",
+              "resource": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=35376.html"
+            }
+          },
+          {
+            "attributes": [],
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "708810e9-2e39-47d1-bcb3-eaa63608ecfa",
+              "resource": "https://www.ibdb.com/person.php?id=79484"
+            }
+          },
+          {
+            "url": {
+              "resource": "https://www.idref.fr/052512053",
+              "id": "591451fa-d880-468a-912b-b16a1df03348"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "url": {
+              "resource": "https://www.livefans.jp/artists/26389",
+              "id": "82418acf-ad14-42c8-a56e-1606b881bbc7"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases"
+          },
+          {
+            "url": {
+              "id": "2c3beefb-527a-402a-9a92-4d0f88547982",
+              "resource": "https://www.musik-sammler.de/artist/11836/"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "b6d6e13c-065b-4a03-b2d8-8e12f954ddb9",
+              "resource": "https://www.muziekweb.nl/Link/M00000046191/POPULAR/"
+            }
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "id": "3139b9f2-2471-4989-8702-2c1d7115f7d7",
+              "resource": "https://www.themoviedb.org/person/128057"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "attributes": [],
+            "begin": null,
+            "end": null
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "attributes": [],
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://www.whosampled.com/Ricky-Martin/",
+              "id": "97ff3523-f6d8-4013-b35c-a0c192036bae"
+            }
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.worldcat.org/identities/lccn-no98076760",
+              "id": "051ceab9-55b8-4435-8ed9-36b98311c63f"
+            }
+          },
+          {
             "url": {
               "resource": "https://itunes.apple.com/us/artist/id217142",
               "id": "31a9ffd1-7302-47cd-9d43-d04ed5357e17"
             },
+            "target-type": "url",
+            "direction": "forward",
             "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
             "attribute-ids": {},
-            "target-type": "url"
-          },
-          {
-            "target-credit": "",
-            "attributes": [],
+            "begin": null,
             "end": null,
+            "target-credit": "",
+            "source-credit": "",
             "type": "purchase for download",
             "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "url": {
-              "resource": "https://music.apple.com/us/artist/217142",
-              "id": "e8942218-913f-4120-b0b2-9dc8755a5683"
-            },
-            "attribute-values": {},
             "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "target-type": "url",
-            "attribute-ids": {}
-          },
-          {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "purchase for download",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "url": {
-              "resource": "https://open.qobuz.com/artist/162056",
-              "id": "02abdb11-783a-4b61-beb1-3f9c65e1c52b"
-            }
-          },
-          {
-            "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "target-type": "url",
-            "attribute-ids": {},
-            "url": {
-              "id": "17808e4d-94c6-463b-bb6a-c83aa62f9be9",
-              "resource": "https://www.beatport.com/artist/ricky-martin/280583"
-            },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "purchase for download"
-          },
-          {
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "url": {
-              "resource": "https://www.junodownload.com/artists/Ricky+Martin/releases/",
-              "id": "249209df-018a-4225-adc5-c7700c9dc3ee"
-            },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "purchase for download",
-            "attributes": [],
-            "end": null,
-            "target-credit": ""
-          },
-          {
-            "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
-            "attribute-values": {},
-            "url": {
-              "resource": "https://www.amazon.co.jp/-/e/B000APXN90",
-              "id": "d1464f39-a34a-4cdc-b946-0f9da4a18bac"
-            },
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "purchase for mail-order",
-            "target-credit": "",
-            "end": null,
             "attributes": []
           },
           {
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "purchase for mail-order",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
+            "attribute-values": {},
             "attribute-ids": {},
             "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://music.apple.com/us/artist/217142",
+              "id": "1df415ec-ee1c-4d12-b917-e3a0128184b1"
+            },
+            "type": "purchase for download",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
             "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "id": "02abdb11-783a-4b61-beb1-3f9c65e1c52b",
+              "resource": "https://open.qobuz.com/artist/162056"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "type": "purchase for download",
+            "attributes": [],
+            "begin": null,
+            "end": null
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "purchase for download",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "target-credit": "",
+            "source-credit": "",
+            "url": {
+              "resource": "https://us.7digital.com/artist/ricky-martin-21223",
+              "id": "2c9ea373-9750-4879-a79a-4e0f9328f191"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "type": "purchase for download",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.beatport.com/artist/ricky-martin/280583",
+              "id": "17808e4d-94c6-463b-bb6a-c83aa62f9be9"
+            }
+          },
+          {
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "purchase for download",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "ended": false,
+            "attributes": [],
+            "url": {
+              "id": "249209df-018a-4225-adc5-c7700c9dc3ee",
+              "resource": "https://www.junodownload.com/artists/Ricky+Martin/releases/"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "d1464f39-a34a-4cdc-b946-0f9da4a18bac",
+              "resource": "https://www.amazon.co.jp/-/e/B000APXN90"
+            },
+            "ended": false,
             "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
+            "type": "purchase for mail-order",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "type": "purchase for mail-order",
+            "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
+            "ended": false,
+            "attributes": [],
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
             "url": {
               "resource": "https://www.amazon.com/-/e/B000APXN90",
               "id": "0dce4aa0-3268-4135-8ec1-27e2e28004c1"
@@ -121446,510 +121588,458 @@
               "resource": "https://www.amazon.co.uk/-/e/B000APXN90",
               "id": "d3480403-c969-4e38-8eea-df0aaa946ff5"
             },
-            "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
             "attribute-values": {},
             "attribute-ids": {},
-            "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "purchase for mail-order",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward"
-          },
-          {
-            "type": "purchase for mail-order",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
             "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "url": {
-              "id": "0133d87c-2fe0-45b8-9054-98464be74072",
-              "resource": "https://www.amazon.de/-/e/B000APXN90"
-            },
-            "attribute-ids": {},
             "target-type": "url",
+            "end": null,
+            "begin": null,
             "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
-            "attribute-values": {}
+            "ended": false,
+            "type": "purchase for mail-order",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": ""
           },
           {
+            "attribute-values": {},
+            "attribute-ids": {},
             "direction": "forward",
-            "source-credit": "",
+            "target-type": "url",
+            "url": {
+              "resource": "https://www.amazon.de/-/e/B000APXN90",
+              "id": "0133d87c-2fe0-45b8-9054-98464be74072"
+            },
             "ended": false,
-            "begin": null,
+            "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
             "type": "purchase for mail-order",
+            "attributes": [],
+            "source-credit": "",
             "target-credit": "",
             "end": null,
-            "attributes": [],
+            "begin": null
+          },
+          {
+            "url": {
+              "resource": "https://www.cdjapan.co.jp/person/700163804",
+              "id": "570adffc-5d7e-4afd-a922-5fe80b461577"
+            },
             "target-type": "url",
+            "direction": "forward",
             "attribute-ids": {},
             "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "purchase for mail-order",
             "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
-            "url": {
-              "id": "570adffc-5d7e-4afd-a922-5fe80b461577",
-              "resource": "https://www.cdjapan.co.jp/person/700163804"
-            }
+            "ended": false
           },
           {
             "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "secondhandsongs",
             "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://secondhandsongs.com/artist/12732",
-              "id": "25aaca91-8621-4c66-aa74-f579db3e059b"
-            },
+            "attributes": [],
             "type-id": "79c5b84d-a206-4f4c-9832-78c028c312c3",
-            "attribute-values": {},
+            "ended": false,
+            "type": "secondhandsongs",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "id": "25aaca91-8621-4c66-aa74-f579db3e059b",
+              "resource": "https://secondhandsongs.com/artist/12732"
+            },
             "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
             "target-type": "url"
           },
           {
+            "ended": false,
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
             "type": "setlistfm",
             "attributes": [],
-            "end": null,
-            "target-credit": "",
             "source-credit": "",
-            "direction": "forward",
+            "target-credit": "",
+            "end": null,
             "begin": null,
-            "ended": false,
-            "url": {
-              "id": "229b6c15-ee9f-4c7d-baec-ff6c0b420cc0",
-              "resource": "https://www.setlist.fm/setlists/ricky-martin-4bd6ffbe.html"
-            },
+            "attribute-values": {},
             "attribute-ids": {},
+            "direction": "forward",
             "target-type": "url",
-            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
-            "attribute-values": {}
+            "url": {
+              "resource": "https://www.setlist.fm/setlists/ricky-martin-4bd6ffbe.html",
+              "id": "229b6c15-ee9f-4c7d-baec-ff6c0b420cc0"
+            }
           },
           {
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
+            "ended": false,
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
             "url": {
               "id": "8c477db9-8c4d-4da0-956b-4d13426aa25b",
               "resource": "https://twitter.com/ricky_martin"
-            },
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "social network",
-            "target-credit": "",
-            "attributes": [],
-            "end": null
+            }
           },
           {
-            "url": {
-              "resource": "https://www.facebook.com/RickyMartinOfficialPage",
-              "id": "de9d6e77-b6c4-4778-91d8-049acd9f1c16"
-            },
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network",
+            "begin": null,
+            "end": null,
+            "source-credit": "",
             "target-credit": "",
             "attributes": [],
-            "end": null,
-            "direction": "forward",
-            "source-credit": "",
             "ended": false,
-            "begin": null
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "url": {
+              "id": "de9d6e77-b6c4-4778-91d8-049acd9f1c16",
+              "resource": "https://www.facebook.com/RickyMartinOfficialPage"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {}
           },
           {
             "url": {
               "resource": "https://www.instagram.com/ricky_martin/",
               "id": "9343ccec-f0d2-46bf-ad66-ca8dfa6e7ae7"
             },
-            "target-type": "url",
-            "attribute-ids": {},
             "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
+            "attribute-ids": {},
+            "target-type": "url",
             "direction": "forward",
-            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "type": "social network",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "ended": false,
-            "begin": null
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": ""
           },
           {
-            "type": "social network",
-            "target-credit": "",
             "end": null,
-            "attributes": [],
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
             "begin": null,
+            "type": "social network",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
             "url": {
               "resource": "https://www.pinterest.com/rickymartinoffi/",
               "id": "878b73e2-7c9a-41a4-aac2-acc394d28450"
             },
-            "target-type": "url",
+            "attribute-values": {},
             "attribute-ids": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attribute-values": {}
+            "target-type": "url",
+            "direction": "forward"
           },
           {
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "social network",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
             "url": {
               "id": "30575d1b-4cb5-49f8-bc2e-9cca84a2dccd",
               "resource": "https://www.threads.com/@ricky_martin"
             },
             "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attribute-ids": {},
-            "target-type": "url"
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": ""
           },
           {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "social network",
             "target-credit": "",
-            "end": null,
+            "source-credit": "",
             "attributes": [],
+            "type": "social network",
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "end": null,
             "target-type": "url",
+            "direction": "forward",
             "attribute-ids": {},
             "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "url": {
               "resource": "https://www.tiktok.com/@ricky__martin",
               "id": "2e1812a8-4a5b-46db-a2b2-3bc7b27a68f4"
             }
           },
           {
-            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
-            "attribute-values": {},
             "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
             "target-type": "url",
             "url": {
               "id": "865a3d15-9bda-4477-b119-69509d4afbdd",
               "resource": "https://www.songkick.com/artists/84326"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
             "attributes": [],
-            "end": null,
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
+            "ended": false,
+            "type": "songkick",
+            "source-credit": "",
             "target-credit": "",
-            "type": "songkick"
+            "end": null,
+            "begin": null
           },
           {
-            "url": {
-              "resource": "https://soundcloud.com/ricky-martin-official",
-              "id": "e5c9b6c1-dfcd-4a8c-b313-c63013c636e3"
-            },
-            "attribute-values": {},
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "attribute-ids": {},
-            "target-type": "url",
             "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "soundcloud",
             "begin": null,
+            "attributes": [],
+            "type": "soundcloud",
             "ended": false,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "target-credit": "",
             "source-credit": "",
+            "url": {
+              "id": "e5c9b6c1-dfcd-4a8c-b313-c63013c636e3",
+              "resource": "https://soundcloud.com/ricky-martin-official"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
             "direction": "forward"
           },
           {
             "type": "streaming",
-            "end": "2022-06-08",
+            "ended": true,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "attributes": [],
             "target-credit": "",
             "source-credit": "",
-            "direction": "forward",
+            "end": "2022-06-08",
             "begin": null,
-            "ended": true,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
             "url": {
               "id": "ca5331c5-5a54-41ec-abb3-4c740b6467ea",
               "resource": "https://us.napster.com/artist/ricky-martin"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {}
+            }
           },
           {
             "url": {
-              "resource": "https://music.amazon.com/artists/B001EEM5KY",
-              "id": "4437d752-3522-44a1-a09b-7358115e8970"
+              "id": "4437d752-3522-44a1-a09b-7358115e8970",
+              "resource": "https://music.amazon.com/artists/B001EEM5KY"
             },
-            "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "target-type": "url",
+            "direction": "forward",
             "attribute-ids": {},
-            "target-credit": "",
-            "attributes": [],
+            "attribute-values": {},
+            "begin": null,
             "end": null,
-            "type": "streaming",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": ""
-          },
-          {
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "url": {
-              "id": "1df415ec-ee1c-4d12-b917-e3a0128184b1",
-              "resource": "https://music.apple.com/fr/artist/217142"
-            },
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "streaming",
             "target-credit": "",
+            "source-credit": "",
             "attributes": [],
-            "end": null
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false
           },
           {
-            "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-ids": {},
-            "target-type": "url",
             "url": {
               "resource": "https://music.apple.com/us/artist/217142",
-              "id": "e8942218-913f-4120-b0b2-9dc8755a5683"
+              "id": "1df415ec-ee1c-4d12-b917-e3a0128184b1"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
             "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
             "end": null,
-            "attributes": [],
+            "source-credit": "",
             "target-credit": "",
-            "type": "streaming"
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false,
+            "type": "streaming",
+            "attributes": []
           },
           {
-            "attribute-ids": {},
-            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "streaming",
             "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
             "url": {
               "id": "02abdb11-783a-4b61-beb1-3f9c65e1c52b",
               "resource": "https://open.qobuz.com/artist/162056"
             },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "streaming",
-            "attributes": [],
-            "end": null,
-            "target-credit": ""
-          },
-          {
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "streaming",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://tidal.com/artist/535",
-              "id": "f45c8415-37c2-46c3-8c27-b6fbd7679b3f"
-            },
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
             "attribute-ids": {},
-            "target-type": "url"
-          },
-          {
-            "url": {
-              "id": "c6418d06-c86d-4598-b05e-1a7638faf714",
-              "resource": "https://www.qobuz.com/gb-en/interpreter/ricky-martin/download-streaming-albums"
-            },
+            "attribute-values": {},
             "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
-            "type": "streaming",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null
-          },
-          {
-            "url": {
-              "resource": "https://music.apple.com/gb/artist/217142",
-              "id": "c4558b41-a875-46c5-bc3e-49f6de038737"
-            },
-            "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-ids": {},
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "streaming",
-            "begin": null,
-            "ended": true,
-            "source-credit": "",
             "direction": "forward"
           },
           {
-            "url": {
-              "id": "cf71a48f-55f1-401b-976c-6e79c9ee1f08",
-              "resource": "http://viaf.org/viaf/35309110"
-            },
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
+            "begin": null,
+            "end": null,
+            "direction": "forward",
             "target-type": "url",
             "attribute-ids": {},
             "attribute-values": {},
+            "url": {
+              "resource": "https://tidal.com/artist/535",
+              "id": "f45c8415-37c2-46c3-8c27-b6fbd7679b3f"
+            }
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.qobuz.com/us-en/interpreter/ricky-martin/download-streaming-albums",
+              "id": "c6418d06-c86d-4598-b05e-1a7638faf714"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "end": null
+          },
+          {
+            "url": {
+              "resource": "http://viaf.org/viaf/35309110",
+              "id": "cf71a48f-55f1-401b-976c-6e79c9ee1f08"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
             "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
-            "type": "VIAF",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null
+            "type": "VIAF"
           },
           {
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "url": {
-              "id": "845d7c24-cd43-41d2-a445-9cc0f2aedc64",
-              "resource": "https://www.wikidata.org/wiki/Q128799"
-            },
-            "source-credit": "",
-            "direction": "forward",
+            "end": null,
             "begin": null,
-            "ended": false,
+            "attributes": [],
             "type": "wikidata",
-            "attributes": [],
-            "end": null,
-            "target-credit": ""
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q128799",
+              "id": "845d7c24-cd43-41d2-a445-9cc0f2aedc64"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward"
           },
           {
-            "source-credit": "",
-            "direction": "forward",
             "begin": null,
-            "ended": false,
-            "type": "youtube",
             "end": null,
-            "attributes": [],
             "target-credit": "",
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
+            "source-credit": "",
+            "type": "youtube",
+            "ended": false,
             "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "attributes": [],
+            "url": {
+              "id": "fb96e9f4-8095-4446-9b47-15f5ebd849dc",
+              "resource": "https://www.youtube.com/channel/UCGkkG-VYVXenlhVIqjH-9oA"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "youtube",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "ended": false,
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
             "url": {
               "resource": "https://www.youtube.com/channel/UCNpY5DI8KO-ROA2BxgGWrXg",
               "id": "080b9604-2681-4169-9597-95a6d1280534"
             }
           },
           {
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "youtube",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
             "url": {
               "resource": "https://www.youtube.com/channel/UCoCr23ebwCazGcaOAmHqclg",
               "id": "ebd5b296-db8e-4afb-8b70-0fa69fbe1b9b"
             },
-            "attribute-values": {},
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "direction": "forward",
             "target-type": "url",
-            "attribute-ids": {}
-          },
-          {
-            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
             "attribute-values": {},
             "attribute-ids": {},
-            "target-type": "url",
-            "url": {
-              "resource": "https://music.youtube.com/channel/UC2rtpKv9X9pfwCuaEt9wsrQ",
-              "id": "4782ff21-7485-438e-bf3f-21b76d78aa6f"
-            },
             "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "attributes": [],
             "end": null,
+            "source-credit": "",
             "target-credit": "",
-            "type": "youtube music"
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "ended": false,
+            "type": "youtube",
+            "attributes": []
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "id": "4782ff21-7485-438e-bf3f-21b76d78aa6f",
+              "resource": "https://music.youtube.com/channel/UC2rtpKv9X9pfwCuaEt9wsrQ"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "type": "youtube music",
+            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
+            "ended": false,
+            "attributes": [],
+            "begin": null,
+            "end": null
           }
         ],
-        "country": "PR",
-        "life-span": {
-          "ended": false,
-          "begin": "1971-12-24",
-          "end": null
-        },
-        "id": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
-        "begin-area": {
-          "name": "San Juan",
-          "disambiguation": "",
-          "type-id": null,
-          "sort-name": "San Juan",
-          "type": null,
-          "id": "c3503bb7-f32d-4536-a1af-b2623f54ab4f"
-        },
-        "end-area": null,
-        "gender": "Male",
-        "ipis": [
-          "00445217959",
-          "00445218172"
-        ],
-        "isnis": [
-          "0000000110537547"
-        ],
-        "sort-name": "Martin, Ricky",
+        "disambiguation": "Puerto Rican singer, actor, author & king of Latin pop",
         "type": "Person",
-        "area": {
-          "iso-3166-2-codes": [
-            "US-PR"
-          ],
-          "sort-name": "Puerto Rico",
-          "type": null,
-          "id": "3906cf32-00a7-32df-93cc-4710c5f5a542",
-          "name": "Puerto Rico",
-          "iso-3166-1-codes": [
-            "PR"
-          ],
-          "type-id": null,
-          "disambiguation": ""
-        }
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "country": "PR",
+        "sort-name": "Martin, Ricky"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Father of Peace\\\"\"}": {
@@ -319821,9 +319911,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Blue Park Suites\\\"\"}": {
-      "fetched_at": "2026-11-08T10:37:22.156038+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-08T10:37:32.775Z",
+        "created": "2026-12-19T09:30:49.193Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -354572,9 +354662,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Casbah and Borgcube Productions present Starcrawler\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-09T11:54:58.541Z",
+        "created": "2026-12-19T09:31:01.306Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -354973,18 +355063,18 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The McCharmlys x Thee Heart Tones\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-09T11:55:07.101Z",
+        "created": "2026-12-19T09:30:00.123Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"NGHTMRE\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-09T11:55:07.255Z",
+        "created": "2026-12-19T09:31:13.436Z",
         "count": 2,
         "offset": 0,
         "artists": [
@@ -355022,15 +355112,7 @@
                 "name": "electronic"
               },
               {
-                "count": 0,
-                "name": "edm"
-              },
-              {
-                "count": 2,
-                "name": "trap edm"
-              },
-              {
-                "count": 3,
+                "count": 4,
                 "name": "dubstep"
               },
               {
@@ -355039,19 +355121,39 @@
               },
               {
                 "count": 1,
-                "name": "future bass"
-              },
-              {
-                "count": 0,
-                "name": "electro house"
+                "name": "electropop"
               },
               {
                 "count": 1,
                 "name": "progressive house"
               },
               {
+                "count": 0,
+                "name": "electro house"
+              },
+              {
+                "count": 0,
+                "name": "edm"
+              },
+              {
                 "count": 1,
                 "name": "trap"
+              },
+              {
+                "count": 3,
+                "name": "trap edm"
+              },
+              {
+                "count": 2,
+                "name": "future bass"
+              },
+              {
+                "count": 1,
+                "name": "hybrid trap"
+              },
+              {
+                "count": 1,
+                "name": "festival trap"
               }
             ]
           },
@@ -355059,7 +355161,7 @@
             "id": "41220d4c-d35d-49ab-b529-74a01ba01df7",
             "type": "Person",
             "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-            "score": 81,
+            "score": 79,
             "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
             "name": "Cosy Nghtmre",
             "sort-name": "Cosy Nightmare",
@@ -355083,542 +355185,542 @@
       }
     },
     "/artist/f72e0c57-94fd-447d-afdb-868e70d356d7?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
         "disambiguation": "American DJ Tyler Marenyi",
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "ipis": [],
         "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "NGHTMRE",
         "country": "US",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "name": "NGHTMRE",
+        "gender": "Male",
+        "type": "Person",
+        "isnis": [
+          "000000046642229X"
+        ],
+        "id": "f72e0c57-94fd-447d-afdb-868e70d356d7",
+        "end-area": null,
+        "begin-area": null,
+        "area": {
+          "type-id": null,
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "type": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "sort-name": "United States",
+          "disambiguation": "",
+          "name": "United States"
+        },
         "relations": [
           {
-            "type": "allmusic",
-            "target-credit": "",
-            "attributes": [],
             "end": null,
-            "direction": "forward",
-            "source-credit": "",
             "ended": false,
+            "direction": "forward",
+            "attribute-values": {},
             "begin": null,
-            "url": {
-              "id": "1d115a26-ad86-4fdf-b1cc-c9b9cb734f74",
-              "resource": "https://www.allmusic.com/artist/mn0003329883"
-            },
+            "target-credit": "",
             "target-type": "url",
-            "attribute-ids": {},
+            "attributes": [],
+            "type": "allmusic",
+            "source-credit": "",
+            "url": {
+              "resource": "https://www.allmusic.com/artist/mn0003329883",
+              "id": "1d115a26-ad86-4fdf-b1cc-c9b9cb734f74"
+            },
             "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "attribute-values": {}
+            "attribute-ids": {}
           },
           {
-            "type": "bandcamp",
-            "attributes": [],
-            "end": null,
             "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
+            "attribute-values": {},
             "begin": null,
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
             "ended": false,
+            "direction": "forward",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "attribute-ids": {},
+            "source-credit": "",
+            "type": "bandcamp",
             "url": {
               "id": "23254736-fec7-46e6-bd5a-e642ea24b931",
               "resource": "https://nghtmre.bandcamp.com/"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88"
+            }
           },
           {
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+            "source-credit": "",
+            "type": "bandsintown",
             "url": {
               "resource": "https://www.bandsintown.com/a/10844738",
               "id": "1fd32183-f302-488f-8ebe-ed053be5a653"
             },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "bandsintown",
-            "attributes": [],
+            "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
+            "attribute-ids": {},
             "end": null,
-            "target-credit": ""
+            "ended": false,
+            "direction": "forward",
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "attributes": [],
+            "target-type": "url"
           },
           {
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
               "resource": "https://www.discogs.com/artist/4447697",
               "id": "ce47ab0f-e296-4b2f-83eb-4adfaa23592e"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
+            "type": "discogs",
             "source-credit": "",
-            "target-credit": "",
+            "attribute-ids": {},
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "direction": "forward",
+            "ended": false,
             "end": null,
+            "target-type": "url",
             "attributes": [],
-            "type": "discogs"
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": ""
           },
           {
-            "type": "free streaming",
-            "end": null,
+            "target-type": "url",
             "attributes": [],
             "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
+            "attribute-values": {},
             "begin": null,
+            "direction": "forward",
+            "end": null,
             "ended": false,
+            "attribute-ids": {},
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "url": {
               "resource": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF",
               "id": "693507ef-dd87-46be-949d-839fd31600f0"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {}
+            "source-credit": "",
+            "type": "free streaming"
           },
           {
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "ended": false,
+            "end": null,
+            "direction": "forward",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-ids": {},
             "type": "free streaming",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
             "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
             "url": {
-              "id": "bf6f1065-e015-4594-aa97-9ad9c8a1aedb",
-              "resource": "https://www.deezer.com/artist/6461577"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {}
+              "resource": "https://www.deezer.com/artist/6461577",
+              "id": "bf6f1065-e015-4594-aa97-9ad9c8a1aedb"
+            }
           },
           {
-            "type": "last.fm",
+            "target-type": "url",
             "attributes": [],
-            "end": null,
             "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
             "begin": null,
+            "attribute-values": {},
+            "direction": "forward",
+            "end": null,
             "ended": false,
+            "attribute-ids": {},
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
             "url": {
               "resource": "https://www.last.fm/music/NGHTMRE",
               "id": "55045e92-1aa1-4c63-a15c-6f1e773ee9b3"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f"
+            "source-credit": "",
+            "type": "last.fm"
           },
           {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "other databases",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
             "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-ids": {},
+            "source-credit": "",
+            "type": "other databases",
             "url": {
               "resource": "https://rateyourmusic.com/artist/nghtmre",
               "id": "d7b24170-30e4-4026-a4c3-d7149b718f11"
-            }
+            },
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
+            "attributes": [],
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "direction": "forward"
           },
           {
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "type": "purchase for download",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
             "url": {
               "resource": "https://open.qobuz.com/artist/1936164",
               "id": "af5154a4-c117-4a88-b31b-5299f5fa21d6"
             },
-            "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-ids": {},
-            "target-type": "url"
-          },
-          {
-            "begin": null,
-            "ended": false,
+            "type": "purchase for download",
             "source-credit": "",
+            "attribute-ids": {},
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
             "direction": "forward",
             "end": null,
+            "ended": false,
             "attributes": [],
-            "target-credit": "",
-            "type": "purchase for download",
-            "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-ids": {},
             "target-type": "url",
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": ""
+          },
+          {
             "url": {
               "resource": "https://www.beatport.com/artist/_/429368",
               "id": "0b285ce4-2589-4ae1-83bd-fe7aedff57e2"
-            }
+            },
+            "source-credit": "",
+            "type": "purchase for download",
+            "attribute-ids": {},
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "direction": "forward",
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "attributes": [],
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {}
           },
           {
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "purchase for download",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-values": {},
             "url": {
-              "id": "3745cddc-fe60-4b23-9a80-45a1b44c451d",
-              "resource": "https://www.beatport.com/artist/nghtmre/429368"
-            }
-          },
-          {
-            "direction": "forward",
+              "resource": "https://www.beatport.com/artist/nghtmre/429368",
+              "id": "3745cddc-fe60-4b23-9a80-45a1b44c451d"
+            },
             "source-credit": "",
-            "ended": false,
-            "begin": null,
             "type": "purchase for download",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
             "attribute-ids": {},
             "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-values": {},
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {}
+          },
+          {
             "url": {
               "id": "7d64b620-9048-43ad-9dc7-e775461d5165",
               "resource": "https://www.junodownload.com/artists/Nghtmre/releases"
-            }
+            },
+            "type": "purchase for download",
+            "source-credit": "",
+            "attribute-ids": {},
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": ""
           },
           {
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "social network",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "url": {
               "resource": "https://twitter.com/NGHTMRE",
               "id": "e9b9f1a4-f60b-457b-b6cd-87eb68024e78"
-            }
+            },
+            "type": "social network",
+            "source-credit": "",
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "direction": "forward",
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "attributes": [],
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": ""
           },
           {
+            "begin": null,
+            "attribute-values": {},
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "ended": false,
+            "end": null,
+            "direction": "forward",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-ids": {},
+            "type": "social network",
+            "source-credit": "",
             "url": {
               "id": "941d01f3-a506-41ad-b675-3e43520c83d5",
               "resource": "https://www.facebook.com/nghtmre"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
+            }
           },
           {
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "direction": "forward",
+            "end": null,
+            "ended": false,
             "target-type": "url",
-            "attribute-ids": {},
+            "attributes": [],
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
             "url": {
               "resource": "https://www.instagram.com/nghtmre/",
               "id": "074492af-fb55-4fc5-ba30-b6251dcad859"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
             "source-credit": "",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "social network"
+            "type": "social network",
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
           },
           {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
-            "begin": null,
-            "type": "social network",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attribute-values": {},
             "url": {
               "resource": "https://www.tiktok.com/@nghtmre",
               "id": "39fa8583-235d-4a05-a42c-18650cf0cecf"
-            }
+            },
+            "source-credit": "",
+            "type": "social network",
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "direction": "forward",
+            "end": null,
+            "ended": false,
+            "attributes": [],
+            "target-type": "url",
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null
           },
           {
             "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "url": {
               "id": "322eb27e-fdc7-4a90-a245-ea951b84f4d4",
               "resource": "https://twitter.com/itsNGHTMRE"
             },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": true,
             "type": "social network",
+            "source-credit": "",
+            "target-type": "url",
             "attributes": [],
-            "end": null,
-            "target-credit": ""
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "direction": "forward",
+            "ended": true,
+            "end": null
           },
           {
-            "attribute-values": {},
+            "attribute-ids": {},
             "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
-              "id": "4b4f5a86-0516-4adf-aaa6-7b64a9ff675f",
-              "resource": "https://www.songkick.com/artists/8455678"
+              "resource": "https://www.songkick.com/artists/8455678",
+              "id": "4b4f5a86-0516-4adf-aaa6-7b64a9ff675f"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
+            "type": "songkick",
             "source-credit": "",
-            "target-credit": "",
+            "target-type": "url",
             "attributes": [],
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "direction": "forward",
             "end": null,
-            "type": "songkick"
+            "ended": false
           },
           {
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "attribute-ids": {},
+            "type": "soundcloud",
+            "source-credit": "",
             "url": {
-              "resource": "https://soundcloud.com/nghtmre",
-              "id": "b26b612c-6ee8-4b91-afb6-e0d4e1705d0a"
+              "id": "b26b612c-6ee8-4b91-afb6-e0d4e1705d0a",
+              "resource": "https://soundcloud.com/nghtmre"
             },
             "attribute-values": {},
-            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
-            "target-type": "url",
-            "attribute-ids": {},
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "soundcloud",
-            "ended": false,
             "begin": null,
-            "direction": "forward",
-            "source-credit": ""
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "ended": false,
+            "end": null,
+            "direction": "forward"
           },
           {
-            "type": "streaming",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-ids": {},
             "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
+            "type": "streaming",
             "url": {
               "id": "884d227a-f5c7-4336-9e86-3965c7d7598e",
               "resource": "https://music.amazon.com/artists/B00MZBFBT2"
             },
-            "attribute-ids": {},
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
             "target-type": "url",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {}
+            "attributes": [],
+            "end": null,
+            "ended": false,
+            "direction": "forward"
           },
           {
-            "url": {
-              "resource": "https://music.apple.com/us/artist/910641213",
-              "id": "6ef5adbb-62ab-42f1-b3db-b4c7188e6436"
-            },
-            "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "target-type": "url",
-            "attribute-ids": {},
-            "target-credit": "",
-            "end": null,
             "attributes": [],
-            "type": "streaming",
-            "ended": false,
             "begin": null,
+            "attribute-values": {},
+            "target-credit": "",
             "direction": "forward",
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "id": "6ef5adbb-62ab-42f1-b3db-b4c7188e6436",
+              "resource": "https://music.apple.com/us/artist/910641213"
+            },
+            "type": "streaming",
             "source-credit": ""
           },
           {
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "end": null,
+            "target-type": "url",
             "attributes": [],
             "target-credit": "",
-            "type": "streaming",
             "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "direction": "forward",
+            "ended": false,
+            "end": null,
             "attribute-ids": {},
-            "target-type": "url",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "url": {
-              "resource": "https://open.qobuz.com/artist/1936164",
-              "id": "af5154a4-c117-4a88-b31b-5299f5fa21d6"
-            }
+              "id": "af5154a4-c117-4a88-b31b-5299f5fa21d6",
+              "resource": "https://open.qobuz.com/artist/1936164"
+            },
+            "source-credit": "",
+            "type": "streaming"
           },
           {
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
+            "source-credit": "",
+            "type": "streaming",
             "url": {
               "id": "18e9a959-231e-4320-97ae-c2b6d9d05725",
               "resource": "https://tidal.com/artist/5923456"
             },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-ids": {},
             "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
             "end": null,
+            "direction": "forward",
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
             "attributes": [],
-            "type": "streaming"
+            "target-type": "url"
           },
           {
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "VIAF",
+            "source-credit": "",
             "url": {
               "resource": "http://viaf.org/viaf/7158548581016350898",
               "id": "3d3caee7-fbca-4801-a46b-f400ec9235d6"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
             "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
-            "type": "VIAF",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
+            "attribute-ids": {}
           },
           {
+            "url": {
+              "id": "866e3881-c7dd-4390-90aa-1160d0c0a948",
+              "resource": "https://www.wikidata.org/wiki/Q28056193"
+            },
+            "source-credit": "",
             "type": "wikidata",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "url": {
-              "resource": "https://www.wikidata.org/wiki/Q28056193",
-              "id": "866e3881-c7dd-4390-90aa-1160d0c0a948"
-            },
             "attribute-ids": {},
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "direction": "forward",
+            "ended": false,
+            "end": null,
             "target-type": "url",
-            "attribute-values": {},
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698"
+            "attributes": [],
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {}
           },
           {
             "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
             "end": null,
+            "direction": "forward",
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
+            "target-type": "url",
             "attributes": [],
+            "source-credit": "",
             "type": "youtube",
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
-              "id": "35077a14-5c01-40f9-a2e9-84909d5eb04b",
-              "resource": "https://www.youtube.com/channel/UC3C4pct2trcZuDglWoefaMQ"
-            }
+              "resource": "https://www.youtube.com/channel/UC3C4pct2trcZuDglWoefaMQ",
+              "id": "35077a14-5c01-40f9-a2e9-84909d5eb04b"
+            },
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "attribute-ids": {}
           },
           {
-            "url": {
-              "id": "df895a79-e790-4f7a-901c-1fd045588916",
-              "resource": "https://music.youtube.com/channel/UC6acCbjcMxdILQRPyr6bYGA"
-            },
-            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
-            "attribute-values": {},
             "attribute-ids": {},
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
+            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
+            "url": {
+              "resource": "https://music.youtube.com/channel/UC6acCbjcMxdILQRPyr6bYGA",
+              "id": "df895a79-e790-4f7a-901c-1fd045588916"
+            },
             "type": "youtube music",
-            "begin": null,
-            "ended": false,
             "source-credit": "",
-            "direction": "forward"
+            "target-type": "url",
+            "attributes": [],
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "end": null
           }
         ],
-        "id": "f72e0c57-94fd-447d-afdb-868e70d356d7",
         "life-span": {
-          "end": null,
           "begin": "1990-10-11",
+          "end": null,
           "ended": false
-        },
-        "begin-area": null,
-        "end-area": null,
-        "isnis": [
-          "000000046642229X"
-        ],
-        "ipis": [],
-        "gender": "Male",
-        "area": {
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "sort-name": "United States",
-          "type": null,
-          "disambiguation": "",
-          "type-id": null,
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "name": "United States"
-        },
-        "type": "Person",
-        "sort-name": "NGHTMRE"
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"CRSHOUT\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-09T11:55:09.455Z",
+        "created": "2026-12-19T09:31:19.874Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"TUTWORTH\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-09T11:55:10.577Z",
+        "created": "2026-12-19T09:31:25.215Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -393482,36 +393584,36 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Emo vs. Pop-Punk: Myspace Music Video NYE Party\\\"\"}": {
-      "fetched_at": "2026-11-11T22:05:11.798556+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-11T22:05:31.402Z",
+        "created": "2026-12-19T09:30:01.093Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"San Diego Metal Family Presents New Years Metal Fest\\\"\"}": {
-      "fetched_at": "2026-11-11T22:05:11.798556+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-11T22:05:32.471Z",
+        "created": "2026-12-19T09:31:26.294Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Seapoodle\\\"\"}": {
-      "fetched_at": "2026-11-11T22:05:11.798556+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-11T22:05:38.761Z",
+        "created": "2026-12-19T09:31:48.866Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Pocket Change\\\"\"}": {
-      "fetched_at": "2026-11-11T22:05:11.798556+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
-        "created": "2026-11-11T22:05:38.942Z",
+        "created": "2026-12-19T09:31:49.550Z",
         "count": 6,
         "offset": 0,
         "artists": [
@@ -393641,54 +393743,54 @@
       }
     },
     "/artist/6ffd653b-621a-4c70-b8e5-725b222a751e?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-11T22:05:11.798556+00:00",
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
       "data": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "begin-area": null,
         "relations": [
           {
-            "source-credit": "",
+            "ended": false,
             "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "type": "discogs",
+            "attributes": [],
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
             "url": {
               "resource": "https://www.discogs.com/artist/1200939",
               "id": "b54d6bd5-ae4a-4e2f-9e13-fd970c187092"
             },
-            "ended": false,
-            "attributes": [],
-            "target-type": "url",
-            "attribute-ids": {},
-            "direction": "forward",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
             "begin": null,
+            "target-type": "url",
+            "direction": "forward",
             "target-credit": "",
-            "type": "discogs"
+            "source-credit": ""
           }
         ],
-        "disambiguation": "LA-based smooth jazz group",
-        "id": "6ffd653b-621a-4c70-b8e5-725b222a751e",
-        "ipis": [],
-        "life-span": {
-          "end": null,
-          "begin": null,
-          "ended": false
-        },
-        "begin-area": null,
-        "sort-name": "Pocket Change",
         "gender": null,
-        "area": {
-          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
-          "type-id": null,
-          "name": "Los Angeles",
-          "sort-name": "Los Angeles",
-          "type": null,
-          "disambiguation": ""
-        },
-        "end-area": null,
-        "type": "Group",
+        "ipis": [],
+        "name": "Pocket Change",
         "isnis": [],
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
         "country": "US",
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "6ffd653b-621a-4c70-b8e5-725b222a751e",
+        "end-area": null,
+        "area": {
+          "sort-name": "Los Angeles",
+          "disambiguation": "",
+          "name": "Los Angeles",
+          "type": null,
+          "type-id": null,
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62"
+        },
         "gender-id": null,
-        "name": "Pocket Change"
+        "disambiguation": "LA-based smooth jazz group",
+        "sort-name": "Pocket Change"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Mountain Goats\\\"\"}": {
@@ -533567,6 +533669,1180 @@
       "fetched_at": "2026-12-18T19:53:26.990379+00:00",
       "data": {
         "created": "2026-12-18T19:54:05.772Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"MOTOWN & MISTLETOE\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:29:21.471Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Holiday Hangover - Chango Rey\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:29:21.772Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"DJ Midnight To Six Man\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:29:53.234Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Stack-Aly and Tiki Thomas\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:29:53.480Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Mash Up Meltdown!\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:29:59.813Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Wax Motif Not Not | Clay Goldin\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:30:07.575Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Ricky\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:30:38.238Z",
+        "count": 953,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Martin",
+            "sort-name": "Martin, Ricky",
+            "gender": "male",
+            "country": "PR",
+            "area": {
+              "id": "3906cf32-00a7-32df-93cc-4710c5f5a542",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Puerto Rico",
+              "sort-name": "Puerto Rico",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "c3503bb7-f32d-4536-a1af-b2623f54ab4f",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Juan",
+              "sort-name": "San Juan",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Puerto Rican singer, actor, author & king of Latin pop",
+            "ipis": [
+              "00445217959",
+              "00445218172"
+            ],
+            "isnis": [
+              "0000000110537547"
+            ],
+            "life-span": {
+              "begin": "1971-12-24",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Ricky Marrtin",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "Ricky Marrtin",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Rickey Martin",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "Rickey Martin",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Martín Morales, Enrique",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "Enrique Martín Morales",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 3,
+                "name": "pop"
+              },
+              {
+                "count": 0,
+                "name": "puerto rican"
+              },
+              {
+                "count": 2,
+                "name": "electropop"
+              },
+              {
+                "count": 1,
+                "name": "ballad"
+              },
+              {
+                "count": 4,
+                "name": "dance-pop"
+              },
+              {
+                "count": 5,
+                "name": "latin pop"
+              },
+              {
+                "count": 2,
+                "name": "latin"
+              },
+              {
+                "count": 1,
+                "name": "reggaeton"
+              },
+              {
+                "count": 2,
+                "name": "queer"
+              },
+              {
+                "count": 1,
+                "name": "contemporary pop/rock"
+              },
+              {
+                "count": 2,
+                "name": "electro latino"
+              },
+              {
+                "count": 1,
+                "name": "lgbtqi"
+              },
+              {
+                "count": 1,
+                "name": "music of latin america"
+              }
+            ]
+          },
+          {
+            "id": "1a14063c-9dca-48d5-98c3-89748c74562b",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 92,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Skaggs",
+            "sort-name": "Skaggs, Ricky",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "816ad492-ebd4-4367-b03a-5c91a45dbd68",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Cordell",
+              "sort-name": "Cordell",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "ipis": [
+              "00077800659",
+              "00077800855"
+            ],
+            "isnis": [
+              "0000000055143464"
+            ],
+            "life-span": {
+              "begin": "1954-07-18",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Skaggs, Rick",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Rick Skaggs",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Skaggs, Rickie Lee",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "Rickie Lee Skaggs",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Ricky Skaggs & Friends",
+                "name": "Ricky Skaggs & Friends",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Ricky Scaggs and Friends",
+                "name": "Ricky Scaggs and Friends",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Ricky Scaggs",
+                "name": "Ricky Scaggs",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 2,
+                "name": "folk"
+              },
+              {
+                "count": 3,
+                "name": "bluegrass"
+              },
+              {
+                "count": 3,
+                "name": "country"
+              },
+              {
+                "count": 3,
+                "name": "gospel"
+              },
+              {
+                "count": 1,
+                "name": "neo-traditional country"
+              }
+            ]
+          },
+          {
+            "id": "594975dc-8c10-4b1c-9bc5-ff47f3255981",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 91,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky King",
+            "sort-name": "King, Ricky",
+            "gender": "male",
+            "country": "DE",
+            "area": {
+              "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Germany",
+              "sort-name": "Germany",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "c4ed5fa2-e8e6-4768-81eb-4725b8864f9a",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Rastatt",
+              "sort-name": "Rastatt",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "ipis": [
+              "00059736636"
+            ],
+            "isnis": [
+              "0000000055463230"
+            ],
+            "life-span": {
+              "begin": "1946-03-12",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Lingenfelder, Hans",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "Hans Lingenfelder",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "easy listening"
+              },
+              {
+                "count": 1,
+                "name": "classic schlager"
+              }
+            ]
+          },
+          {
+            "id": "99970f34-8786-49b4-bc65-d3056872df1c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 85,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Gervais",
+            "sort-name": "Gervais, Ricky",
+            "gender": "male",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "9f11c5cc-b4b5-4589-8476-bc863930caa7",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Reading",
+              "sort-name": "Reading",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "UK actor and comedian",
+            "isnis": [
+              "0000000079785832"
+            ],
+            "life-span": {
+              "begin": "1961-06-25",
+              "ended": null
+            }
+          },
+          {
+            "id": "b79247ee-9870-4a26-8cbc-88d13044d7f6",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 85,
+            "name": "Pretty Ricky",
+            "sort-name": "Pretty Ricky",
+            "begin-area": {
+              "id": "4a9aeb42-3763-4234-8fb8-1167ac1dfdfe",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Miami",
+              "sort-name": "Miami",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "US | R&B/hip-hop",
+            "isnis": [
+              "0000000110881700"
+            ],
+            "life-span": {
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "rap"
+              },
+              {
+                "count": 1,
+                "name": "hip hop"
+              },
+              {
+                "count": 1,
+                "name": "hip hop rnb and dance hall"
+              }
+            ]
+          },
+          {
+            "id": "47816e6f-cc2e-4968-bde6-4a4900c6f3f2",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 82,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Van Shelton",
+            "sort-name": "Shelton, Ricky Van",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "2b8d205b-34df-4e02-8a56-4f5018a61892",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Danville",
+              "sort-name": "Danville",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "ipis": [
+              "00127022905"
+            ],
+            "isnis": [
+              "0000000073655295"
+            ],
+            "life-span": {
+              "begin": "1952-01-12",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Rickty Van Shelton",
+                "name": "Rickty Van Shelton",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "country"
+              }
+            ]
+          },
+          {
+            "id": "c1dbfec7-c0ef-4f3a-95d3-066c228d2f3e",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 81,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Eat Acid",
+            "sort-name": "Ricky Eat Acid",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "6b1a0256-bf14-42d5-acc3-048d657adc50",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Silver Spring",
+              "sort-name": "Silver Spring",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "1991-04-25",
+              "ended": null
+            }
+          },
+          {
+            "id": "d290c315-ac30-4da7-8108-dcd5ad4d83ca",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 81,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Warwick",
+            "sort-name": "Warwick, Ricky",
+            "gender": "male",
+            "area": {
+              "id": "6fa1c7da-6689-4cec-85f9-680f853e8a08",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Scotland",
+              "sort-name": "Scotland",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "12c9e0a5-99f3-421b-a9d0-26f3e648519e",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Newtownards",
+              "sort-name": "Newtownards",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "isnis": [
+              "0000000004954726"
+            ],
+            "life-span": {
+              "begin": "1966-07-11",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 2,
+                "name": "rock"
+              },
+              {
+                "count": 1,
+                "name": "heavy metal"
+              },
+              {
+                "count": 1,
+                "name": "folk"
+              },
+              {
+                "count": 1,
+                "name": "hard rock"
+              }
+            ]
+          },
+          {
+            "id": "4efb9e56-42fd-47c5-aed4-f2ec5c4aa75a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 80,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Jamaraz",
+            "sort-name": "Jamaraz, Ricky",
+            "gender": "male",
+            "area": {
+              "id": "f988aff4-5221-4b36-9174-befec694f906",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Nottingham",
+              "sort-name": "Nottingham",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "f988aff4-5221-4b36-9174-befec694f906",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Nottingham",
+              "sort-name": "Nottingham",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2007-10-05",
+              "ended": null
+            }
+          },
+          {
+            "id": "7f59aca1-934a-429f-8844-cb98e18504a9",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 80,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Ricky Wilde",
+            "sort-name": "Wilde, Ricky",
+            "gender": "male",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "London",
+              "sort-name": "London",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "isnis": [
+              "0000000131243695"
+            ],
+            "life-span": {
+              "begin": "1961-11-06",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Wilde, Ricki",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Ricki Wilde",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Smith, Richard James Reginald Steven",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Richard James Reginald Steven Smith",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Wilde, R.",
+                "name": "R. Wilde",
+                "locale": "en",
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "synth-pop"
+              },
+              {
+                "count": 1,
+                "name": "glam rock"
+              },
+              {
+                "count": 1,
+                "name": "synthwave"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Desire4\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:30:49.393Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Night Swim\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:30:55.821Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Microblades\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:31:01.585Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "ff845932-adfb-4eeb-9b2f-445f7f2622a1",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "The Microblades",
+            "sort-name": "The Microblades",
+            "area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Indie Rock",
+            "life-span": {
+              "begin": "2020-03",
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/ff845932-adfb-4eeb-9b2f-445f7f2622a1?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "ipis": [],
+        "disambiguation": "Indie Rock",
+        "type": "Group",
+        "country": "US",
+        "gender-id": null,
+        "sort-name": "The Microblades",
+        "gender": null,
+        "name": "The Microblades",
+        "end-area": null,
+        "id": "ff845932-adfb-4eeb-9b2f-445f7f2622a1",
+        "isnis": [],
+        "relations": [
+          {
+            "attributes": [],
+            "target-type": "url",
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "attribute-ids": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "url": {
+              "resource": "https://www.instagram.com/themicroblades/",
+              "id": "48c7f03f-3851-4e34-88d3-41ca5f02b637"
+            },
+            "source-credit": "",
+            "type": "social network"
+          }
+        ],
+        "area": {
+          "type": null,
+          "type-id": null,
+          "disambiguation": "",
+          "name": "San Diego",
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "sort-name": "San Diego"
+        },
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "2020-03"
+        },
+        "begin-area": {
+          "type": null,
+          "type-id": null,
+          "name": "San Diego",
+          "disambiguation": "",
+          "sort-name": "San Diego",
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10"
+        }
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"12 Rods\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:31:31.654Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "6b69ad23-4b6d-4d58-8818-ff00b4e1b024",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "12 Rods",
+            "sort-name": "12 Rods",
+            "area": {
+              "id": "3e80aaa7-9b71-450f-8147-0ecf101d8f1a",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Minneapolis",
+              "sort-name": "Minneapolis",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "606569b9-687c-4574-a4b6-0fe7e0adf606",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Oxford",
+              "sort-name": "Oxford",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "indie rock band from Minneapolis",
+            "isnis": [
+              "000000010243357X"
+            ],
+            "life-span": {
+              "begin": "1992-05",
+              "end": "2025-06-15",
+              "ended": true
+            },
+            "aliases": [
+              {
+                "sort-name": "twelve Rods",
+                "name": "twelve Rods",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/6b69ad23-4b6d-4d58-8818-ff00b4e1b024?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "id": "6b69ad23-4b6d-4d58-8818-ff00b4e1b024",
+        "isnis": [
+          "000000010243357X"
+        ],
+        "end-area": null,
+        "begin-area": {
+          "type": null,
+          "type-id": null,
+          "disambiguation": "",
+          "name": "Oxford",
+          "id": "606569b9-687c-4574-a4b6-0fe7e0adf606",
+          "sort-name": "Oxford"
+        },
+        "relations": [
+          {
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "begin": null,
+            "attribute-values": {},
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "discogs",
+            "source-credit": "",
+            "url": {
+              "resource": "https://www.discogs.com/artist/485372",
+              "id": "ff7e292f-df50-485b-9768-9e7a6b837bb8"
+            },
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "attribute-ids": {}
+          },
+          {
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-ids": {},
+            "type": "free streaming",
+            "source-credit": "",
+            "url": {
+              "id": "52db6ae8-2551-48a5-b779-3004ba69ac28",
+              "resource": "https://open.spotify.com/artist/4aPT61obombRBkg2Fx69i2"
+            },
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "attributes": [],
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "direction": "forward"
+          },
+          {
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
+            "target-type": "url",
+            "attributes": [],
+            "source-credit": "",
+            "type": "free streaming",
+            "url": {
+              "resource": "https://www.deezer.com/artist/456696",
+              "id": "1754fda7-752e-46b5-a4b1-773d92f67d29"
+            },
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-ids": {}
+          },
+          {
+            "direction": "forward",
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "attributes": [],
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.12rods.site/",
+              "id": "76b8f7b6-48dd-437f-b8bf-fdfbb425ab28"
+            },
+            "source-credit": "",
+            "type": "official homepage",
+            "attribute-ids": {},
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15"
+          },
+          {
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "attributes": [],
+            "target-type": "url",
+            "type": "other databases",
+            "source-credit": "",
+            "url": {
+              "resource": "http://id.loc.gov/authorities/names/no2002011244",
+              "id": "c9b8b15f-681c-4bf0-bfec-7ece517b0264"
+            },
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-ids": {}
+          },
+          {
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "target-type": "url",
+            "attributes": [],
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/12-rods",
+              "id": "8b5e2730-e50d-4248-8d72-3dbf8e565683"
+            },
+            "type": "other databases",
+            "source-credit": "",
+            "attribute-ids": {},
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
+          },
+          {
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "target-credit": "",
+            "begin": null,
+            "attribute-values": {},
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "type": "streaming",
+            "url": {
+              "resource": "https://tidal.com/artist/6367388",
+              "id": "e6be034a-96f8-4b5e-a4d8-bd2ebad9974b"
+            },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-ids": {}
+          },
+          {
+            "ended": false,
+            "end": null,
+            "direction": "forward",
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "VIAF",
+            "source-credit": "",
+            "url": {
+              "id": "a8bb34cf-eac8-417f-90ab-9e66c2647887",
+              "resource": "http://viaf.org/viaf/152777864"
+            },
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "attribute-ids": {}
+          },
+          {
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "attributes": [],
+            "target-type": "url",
+            "end": null,
+            "ended": false,
+            "direction": "forward",
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "attribute-ids": {},
+            "source-credit": "",
+            "type": "wikidata",
+            "url": {
+              "id": "0dbd791e-099f-49bd-9fa2-326aa5c31873",
+              "resource": "https://www.wikidata.org/wiki/Q4548727"
+            }
+          }
+        ],
+        "area": {
+          "name": "Minneapolis",
+          "disambiguation": "",
+          "sort-name": "Minneapolis",
+          "id": "3e80aaa7-9b71-450f-8147-0ecf101d8f1a",
+          "type": null,
+          "type-id": null
+        },
+        "life-span": {
+          "ended": true,
+          "end": "2025-06-15",
+          "begin": "1992-05"
+        },
+        "ipis": [],
+        "disambiguation": "indie rock band from Minneapolis",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "US",
+        "gender-id": null,
+        "sort-name": "12 Rods",
+        "gender": null,
+        "name": "12 Rods",
+        "type": "Group"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Open Oscillator #61\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:31:48.252Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"DoomFolk StarterKit\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:32:11.322Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "5521b5d8-bc0d-4d2c-8689-77feae9ce357",
+            "score": 100,
+            "name": "DoomFolk StarterKit",
+            "sort-name": "DoomFolk StarterKit",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/5521b5d8-bc0d-4d2c-8689-77feae9ce357?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "gender-id": null,
+        "type-id": null,
+        "gender": null,
+        "sort-name": "DoomFolk StarterKit",
+        "area": null,
+        "isnis": [],
+        "end-area": null,
+        "begin-area": null,
+        "disambiguation": "",
+        "name": "DoomFolk StarterKit",
+        "relations": [
+          {
+            "begin": null,
+            "attributes": [],
+            "url": {
+              "resource": "https://doomfolkstarterkit.bandcamp.com/",
+              "id": "2932c1b9-b3bb-4700-b20b-e28222d23cd0"
+            },
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "type": "bandcamp"
+          }
+        ],
+        "type": null,
+        "country": null,
+        "id": "5521b5d8-bc0d-4d2c-8689-77feae9ce357",
+        "life-span": {
+          "end": null,
+          "begin": null,
+          "ended": false
+        },
+        "ipis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Samer Bakri\\\"\"}": {
+      "fetched_at": "2026-12-19T09:28:50.347804+00:00",
+      "data": {
+        "created": "2026-12-19T09:32:17.762Z",
         "count": 0,
         "offset": 0,
         "artists": []

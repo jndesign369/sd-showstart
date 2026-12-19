@@ -1,226 +1,11 @@
 {
- "generated_at": "2026-12-18T11:53:26-08:00",
+ "generated_at": "2026-12-19T01:28:50-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 18, 2026"
  },
  "shows": [
-  {
-   "id": "3oz-dive-club:2026-12-18:snooko",
-   "date": "2026-12-18",
-   "venue": "3OZ Dive Club",
-   "city": "San Diego",
-   "performers": [
-    "SNOOKO",
-    "w special guest DAVE ROSE"
-   ],
-   "artists": [
-    {
-     "name": "SNOOKO",
-     "mbid": "426a7224-ee4d-45cb-bb51-e13e80930d4f",
-     "listen_url": "https://open.spotify.com/artist/0KAsH8x2fuBX1ExPyXaHMx",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "w special guest DAVE ROSE"
-    }
-   ],
-   "venue_url": "https://3ozdiveclub.com/"
-  },
-  {
-   "id": "belly-up-tavern:2026-12-18:gin-blossoms",
-   "date": "2026-12-18",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Gin Blossoms"
-   ],
-   "artists": [
-    {
-     "name": "Gin Blossoms",
-     "mbid": "1c42b705-d3fc-452e-93ee-d0030bdd70f3",
-     "official_url": "http://www.ginblossoms.net/",
-     "listen_url": "https://ginblossoms.bandcamp.com/track/break",
-     "listen_service": "Bandcamp",
-     "listen_title": "Break"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-18:manzanita-blues-band",
-   "date": "2026-12-18",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Manzanita Blues Band",
-    "FMera"
-   ],
-   "artists": [
-    {
-     "name": "Manzanita Blues Band"
-    },
-    {
-     "name": "FMera"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "nova-sd:2026-12-18:bryce-alakai",
-   "date": "2026-12-18",
-   "venue": "Nova SD",
-   "city": "San Diego",
-   "performers": [
-    "Bryce Alakai",
-    "Nina Nevra",
-    "SHESAYISE"
-   ],
-   "artists": [
-    {
-     "name": "Bryce Alakai",
-     "mbid": "00b10e44-c713-4287-9532-99198c4e79ac",
-     "listen_url": "https://open.spotify.com/artist/6xq5N3jccoYOrN19UUbo8B",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Nina Nevra",
-     "mbid": "5a88dd1e-4aeb-4059-a433-7da4aface1ea",
-     "listen_url": "https://open.spotify.com/artist/0LfTLvRKowL8aXYL8NSO7c",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "SHESAYISE"
-    }
-   ],
-   "venue_url": "https://novasandiego.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-18:willi-carlisle",
-   "date": "2026-12-18",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Willi Carlisle"
-   ],
-   "artists": [
-    {
-     "name": "Willi Carlisle",
-     "mbid": "2edad2c2-cff9-4a69-96f6-8a53616051b5",
-     "official_url": "https://www.willicarlisle.com/",
-     "listen_url": "https://willicarlisle.bandcamp.com/track/your-hearts-a-big-tent",
-     "listen_service": "Bandcamp",
-     "listen_title": "Your Heart's a Big Tent"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-18:mica",
-   "date": "2026-12-18",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Mica",
-    "Seashell Radio",
-    "Lovers Guilt: Presented by Local Circuit"
-   ],
-   "artists": [
-    {
-     "name": "Mica",
-     "mbid": "8e999f06-978a-4bff-8f18-9832403c1da6",
-     "official_url": "http://www.micaparis.com/",
-     "listen_url": "https://open.spotify.com/artist/7ooehj86xYi05XJoVNxJGO",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Seashell Radio"
-    },
-    {
-     "name": "Lovers Guilt: Presented by Local Circuit"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-18:funk-all-stars",
-   "date": "2026-12-18",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "Funk All-Stars"
-   ],
-   "artists": [
-    {
-     "name": "Funk All-Stars",
-     "mbid": "5d315a04-2b30-4916-9864-929d44c5ff4c"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-18:gravebeat",
-   "date": "2026-12-18",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Gravebeat"
-   ],
-   "artists": [
-    {
-     "name": "Gravebeat"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-observatory-north-park:2026-12-18:the-vandals",
-   "date": "2026-12-18",
-   "venue": "The Observatory North Park",
-   "city": "San Diego",
-   "performers": [
-    "The Vandals",
-    "Bad Cop Bad Cop",
-    "Sitting On Saturn"
-   ],
-   "artists": [
-    {
-     "name": "The Vandals",
-     "mbid": "f54fc7c3-3a40-4f26-83cf-328d9b097e93",
-     "official_url": "http://vandals.com/",
-     "listen_url": "https://open.spotify.com/artist/4AqIRTZF6DDmKmdorgFug6",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Bad Cop Bad Cop",
-     "mbid": "c24da87b-312a-4bb9-8dbc-1461af2788c9",
-     "listen_url": "https://badcopbadcop.bandcamp.com/track/all-together-now",
-     "listen_service": "Bandcamp",
-     "listen_title": "All Together Now"
-    },
-    {
-     "name": "Sitting On Saturn",
-     "mbid": "d670b13c-6310-439b-a1b3-c9e5323f918b"
-    }
-   ],
-   "venue_url": "https://www.observatorysd.com"
-  },
-  {
-   "id": "the-tower-bar:2026-12-18:bloom-room",
-   "date": "2026-12-18",
-   "venue": "The Tower Bar",
-   "city": "San Diego",
-   "performers": [
-    "Bloom Room"
-   ],
-   "artists": [
-    {
-     "name": "Bloom Room"
-    }
-   ],
-   "venue_url": "https://www.thetowerbar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-19:gin-blossoms",
    "date": "2026-12-19",
@@ -1729,7 +1514,11 @@
    ],
    "artists": [
     {
-     "name": "Ricky"
+     "name": "Ricky",
+     "mbid": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
+     "official_url": "https://rickymartinmusic.com/",
+     "listen_url": "https://open.spotify.com/artist/7slfeZO9LsJbWgpkIoXBUJ",
+     "listen_service": "Spotify"
     },
     {
      "name": "Blue Park Suites"
@@ -1820,7 +1609,8 @@
      "listen_title": "Rumble"
     },
     {
-     "name": "Microblades"
+     "name": "Microblades",
+     "mbid": "ff845932-adfb-4eeb-9b2f-445f7f2622a1"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -1852,7 +1642,11 @@
    ],
    "artists": [
     {
-     "name": "NGHTMRE"
+     "name": "NGHTMRE",
+     "mbid": "f72e0c57-94fd-447d-afdb-868e70d356d7",
+     "listen_url": "https://nghtmre.bandcamp.com/track/street-peekaboo-remix",
+     "listen_service": "Bandcamp",
+     "listen_title": "Street (PEEKABOO Remix)"
     },
     {
      "name": "CRSHOUT"
@@ -1957,7 +1751,11 @@
    ],
    "artists": [
     {
-     "name": "12 Rods"
+     "name": "12 Rods",
+     "mbid": "6b69ad23-4b6d-4d58-8818-ff00b4e1b024",
+     "official_url": "https://www.12rods.site/",
+     "listen_url": "https://open.spotify.com/artist/4aPT61obombRBkg2Fx69i2",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -2059,7 +1857,8 @@
      "name": "Seapoodle"
     },
     {
-     "name": "Pocket Change"
+     "name": "Pocket Change",
+     "mbid": "6ffd653b-621a-4c70-b8e5-725b222a751e"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -2077,7 +1876,11 @@
    ],
    "artists": [
     {
-     "name": "DoomFolk StarterKit"
+     "name": "DoomFolk StarterKit",
+     "mbid": "5521b5d8-bc0d-4d2c-8689-77feae9ce357",
+     "listen_url": "https://doomfolkstarterkit.bandcamp.com/track/grow-old-with-u-adam-sandler-cover",
+     "listen_service": "Bandcamp",
+     "listen_title": "grow old with u (adam sandler cover)"
     },
     {
      "name": "Samer Bakri"
@@ -2253,11 +2056,7 @@
    ],
    "artists": [
     {
-     "name": "Egyptian Lover",
-     "mbid": "31200780-d9e5-4c34-a022-064410996ee0",
-     "listen_url": "https://thegyptianlover.bandcamp.com/track/lets-get-down-tonight-instrumental",
-     "listen_service": "Bandcamp",
-     "listen_title": "Let's Get Down Tonight (Instrumental)"
+     "name": "Egyptian Lover"
     }
    ],
    "venue_url": "https://3ozdiveclub.com/"
@@ -2916,10 +2715,7 @@
      "name": "Omnidisc Showcase - Danny Daze"
     },
     {
-     "name": "Shokh",
-     "mbid": "27dd5f20-7415-444f-b0c8-d635f70731b6",
-     "listen_url": "https://open.spotify.com/artist/4ufIEPfenNRKqn9as7ITyC",
-     "listen_service": "Spotify"
+     "name": "Shokh"
     },
     {
      "name": "Kale"
@@ -3097,16 +2893,10 @@
      "listen_title": "Amiga 40"
     },
     {
-     "name": "Good Terms",
-     "mbid": "f6273305-7947-4565-b791-cc968c8c7c0b",
-     "official_url": "https://goodtermsband.com/",
-     "listen_url": "https://open.spotify.com/artist/6L1oTvVHQOHmsmoVewQpuB",
-     "listen_service": "Spotify"
+     "name": "Good Terms"
     },
     {
-     "name": "Trxvis",
-     "mbid": "9cb553e4-a0aa-4dbc-bbdf-bb451bb0517e",
-     "official_url": "https://www.trxvis.com/"
+     "name": "Trxvis"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -3201,10 +2991,7 @@
    ],
    "artists": [
     {
-     "name": "Noizu",
-     "mbid": "d0f31126-6b12-4d5a-a08b-c31af0287c71",
-     "listen_url": "https://open.spotify.com/artist/3VRyybsQu0MDG0F2LBxnv7",
-     "listen_service": "Spotify"
+     "name": "Noizu"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -3585,12 +3372,7 @@
      "name": "Brendan Lane & the Sugar Packets"
     },
     {
-     "name": "Beans",
-     "mbid": "94232a04-13fb-40a1-a21a-303fb0643623",
-     "official_url": "http://www.adoredandexploited.com/",
-     "listen_url": "https://beansiswack.bandcamp.com/track/zwaard-1",
-     "listen_service": "Bandcamp",
-     "listen_title": "ZWAARD 1"
+     "name": "Beans"
     },
     {
      "name": "Desire 4"
@@ -5940,9 +5722,7 @@
    ],
    "artists": [
     {
-     "name": "Dead Man's Party",
-     "mbid": "7ad47089-4732-4406-909d-19fff066685b",
-     "official_url": "http://deadmansparty.com/"
+     "name": "Dead Man's Party"
     },
     {
      "name": "Through Being Cool"
@@ -6581,10 +6361,7 @@
    ],
    "artists": [
     {
-     "name": "Bitchkiss",
-     "mbid": "80a35daa-0979-49f9-b792-1c7e4b050334",
-     "listen_url": "https://open.spotify.com/artist/4lBtPuxCaNLSGm2yENVOxW",
-     "listen_service": "Spotify"
+     "name": "Bitchkiss"
     },
     {
      "name": "DeathBoys"
@@ -6955,10 +6732,7 @@
    ],
    "artists": [
     {
-     "name": "The Altons",
-     "mbid": "32775e1d-30f3-415a-9062-94fb98599708",
-     "listen_url": "https://open.spotify.com/artist/5AgZ9r9ZdWm7mD9t03KZZu",
-     "listen_service": "Spotify"
+     "name": "The Altons"
     }
    ],
    "venue_url": "https://www.observatorysd.com"
@@ -7248,21 +7022,13 @@
    ],
    "artists": [
     {
-     "name": "Daily Bread",
-     "mbid": "defd5f38-2374-494a-8467-094dd994e825",
-     "listen_url": "https://dailybreadatl.bandcamp.com/track/repeat-message",
-     "listen_service": "Bandcamp",
-     "listen_title": "Repeat Message"
+     "name": "Daily Bread"
     },
     {
-     "name": "Thought Process",
-     "mbid": "1666ed7f-c66d-491a-874a-1536385d5267"
+     "name": "Thought Process"
     },
     {
-     "name": "Motifv",
-     "mbid": "578290bd-165d-4c0c-85a5-d3b402d40e2c",
-     "listen_url": "https://open.spotify.com/artist/3Q3g3xC2lDdLo3a04uK3Wp",
-     "listen_service": "Spotify"
+     "name": "Motifv"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
@@ -8045,25 +7811,13 @@
    ],
    "artists": [
     {
-     "name": "Dying Fetus",
-     "mbid": "f76167bb-c117-4022-8b6b-54c796edf5c9",
-     "official_url": "https://dyingfetusband.com/",
-     "listen_url": "https://dyingfetus.bandcamp.com/track/into-the-cesspool",
-     "listen_service": "Bandcamp",
-     "listen_title": "Into The Cesspool"
+     "name": "Dying Fetus"
     },
     {
-     "name": "Cryptopsy",
-     "mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
-     "listen_url": "https://cryptopsyofficial.bandcamp.com/track/blasphemy-made-fresh-medley",
-     "listen_service": "Bandcamp",
-     "listen_title": "Blasphemy Made Fresh (Medley)"
+     "name": "Cryptopsy"
     },
     {
-     "name": "Gorgasm",
-     "mbid": "076274aa-2510-4a7b-ad01-db7c98cc9e69",
-     "listen_url": "https://open.spotify.com/artist/2Pq0WuEVUvv1G7s7S4XNVs",
-     "listen_service": "Spotify"
+     "name": "Gorgasm"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -8135,11 +7889,7 @@
    ],
    "artists": [
     {
-     "name": "Sam Burchfield",
-     "mbid": "3e62b6e9-b187-436e-9119-3b7461d8c1af",
-     "official_url": "https://www.samburchfield.com/",
-     "listen_url": "https://open.spotify.com/artist/2S8ft2HNlQ2Ox9ltQZM1A5",
-     "listen_service": "Spotify"
+     "name": "Sam Burchfield"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -10207,10 +9957,7 @@
    ],
    "artists": [
     {
-     "name": "Xscape",
-     "mbid": "cf905ea4-8e81-40d0-9cf9-7aa2af41fa3e",
-     "listen_url": "https://open.spotify.com/artist/3kykbzl1m7Jt9Peg9P9COk",
-     "listen_service": "Spotify"
+     "name": "Xscape"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -10372,11 +10119,7 @@
    ],
    "artists": [
     {
-     "name": "The Devil Makes Three",
-     "mbid": "66e5bc0f-7cc6-4e44-937b-4a92466f3c37",
-     "official_url": "http://thedevilmakesthree.com/",
-     "listen_url": "https://open.spotify.com/artist/63knPlGzLHTNDf1J78Fvte",
-     "listen_service": "Spotify"
+     "name": "The Devil Makes Three"
     }
    ],
    "venue_url": "https://bellyup.com/"
@@ -10940,11 +10683,7 @@
    ],
    "artists": [
     {
-     "name": "Son Rompe Pera",
-     "mbid": "060cb78e-53bb-43a2-a6c6-0e9922f68a5e",
-     "listen_url": "https://sonrompepera.bandcamp.com/track/arboledas",
-     "listen_service": "Bandcamp",
-     "listen_title": "Arboledas"
+     "name": "Son Rompe Pera"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/"
@@ -11912,18 +11651,10 @@
    ],
    "artists": [
     {
-     "name": "Deva Premal",
-     "mbid": "6b5fc710-83cc-45ca-94b8-05d7dacee2ba",
-     "official_url": "https://devapremalmiten.com/",
-     "listen_url": "https://open.spotify.com/artist/2970BxpdOBQmkMit6i9kVF",
-     "listen_service": "Spotify"
+     "name": "Deva Premal"
     },
     {
-     "name": "Miten",
-     "mbid": "e9dfeb51-3728-46ed-b728-69d8fa18862d",
-     "official_url": "http://devapremalmiten.com/",
-     "listen_url": "https://open.spotify.com/artist/4jrXM6oLQfV9L458Luwc3P",
-     "listen_service": "Spotify"
+     "name": "Miten"
     },
     {
      "name": "Dr. Bruce Lipton"
@@ -12725,11 +12456,7 @@
    ],
    "artists": [
     {
-     "name": "Madra Salach",
-     "mbid": "83d40c8f-6940-4510-864e-6126644a44f3",
-     "official_url": "https://madrasalach.store/",
-     "listen_url": "https://open.spotify.com/artist/4ndHOxgaVPMt9xqdNzldgp",
-     "listen_service": "Spotify"
+     "name": "Madra Salach"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -13548,19 +13275,10 @@
    ],
    "artists": [
     {
-     "name": "Durand Jones & The Indications",
-     "mbid": "5da8d9b1-af89-43a3-a519-8e32ec21e7f5",
-     "official_url": "https://www.durandjonesandtheindications.com/",
-     "listen_url": "https://durandjonesandtheindications.bandcamp.com/track/lets-take-our-time",
-     "listen_service": "Bandcamp",
-     "listen_title": "Let's Take Our Time"
+     "name": "Durand Jones & The Indications"
     },
     {
-     "name": "The Teskey Brothers",
-     "mbid": "7d8fb539-811e-4491-a3f7-f56d3ef35e7a",
-     "official_url": "http://www.theteskeybrothers.com/",
-     "listen_url": "https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh",
-     "listen_service": "Spotify"
+     "name": "The Teskey Brothers"
     }
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark"
@@ -13576,19 +13294,10 @@
    ],
    "artists": [
     {
-     "name": "The Teskey Brothers",
-     "mbid": "7d8fb539-811e-4491-a3f7-f56d3ef35e7a",
-     "official_url": "http://www.theteskeybrothers.com/",
-     "listen_url": "https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh",
-     "listen_service": "Spotify"
+     "name": "The Teskey Brothers"
     },
     {
-     "name": "Durand Jones & The Indications",
-     "mbid": "5da8d9b1-af89-43a3-a519-8e32ec21e7f5",
-     "official_url": "https://www.durandjonesandtheindications.com/",
-     "listen_url": "https://durandjonesandtheindications.bandcamp.com/track/lets-take-our-time",
-     "listen_service": "Bandcamp",
-     "listen_title": "Let's Take Our Time"
+     "name": "Durand Jones & The Indications"
     }
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark/gallagher-square"
