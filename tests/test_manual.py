@@ -39,7 +39,11 @@ class ManualTests(unittest.TestCase):
                        {"date": "2027-01-02", "venue": " casbah ", "bands": [{"name": "Dup"}]}]}
         manual.apply(d, m, TODAY)
         manual.apply(d, m, TODAY)
-        self.assertEqual([s["performers"][0] for s in d["shows"]], ["Band A", "X"])
+        self.assertEqual([s["performers"][0] for s in d["shows"]], ["Dup", "X"])
+        self.assertEqual([s["id"] for s in d["manual_replaced"]], ["casbah:2027-01-02:a"])
+        manual.apply(d, {"shows": []}, TODAY)  # removing your entry restores theirs
+        self.assertEqual([s["performers"][0] for s in d["shows"]], ["Band A"])
+        self.assertEqual(d["manual_replaced"], [])
 
     def test_artist_overrides_replace_and_clear(self):
         d = data()

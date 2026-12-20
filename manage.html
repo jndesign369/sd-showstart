@@ -22,6 +22,7 @@
   .changed input.chg { border-color: var(--accent); }
   td input { width: 100%; }
   .tag { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; margin-left: 4px; }
+  #d-rows td:first-child, #m-rows td:first-child { white-space: nowrap; }
   @media (max-width: 640px) { .band-row { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -56,6 +57,16 @@
   </section>
 
   <section class="panel">
+    <h2>Duplicates</h2>
+    <p class="status">Your shows that ConcertsSD also lists at the same venue on the same date. Your entry is the one shown on the site. Remove yours to use the ConcertsSD listing instead.</p>
+    <div class="table-wrap"><table aria-label="Duplicate shows">
+      <thead><tr><th>Date</th><th>Venue</th><th>Your bands</th><th>ConcertsSD bands</th><th></th></tr></thead>
+      <tbody id="d-rows"></tbody>
+    </table></div>
+    <p class="empty" id="d-empty" hidden>No duplicates.</p>
+  </section>
+
+  <section class="panel">
     <h2>Bands and links</h2>
     <p class="status">Edit a website or listen link to override the automatic one. Clear a box and save to remove that link.</p>
     <div class="controls"><input id="b-q" type="search" placeholder="Search bands..." aria-label="Search bands"><span class="legend" id="b-count"></span></div>
@@ -83,7 +94,7 @@
 <script>
 (function () {
   var REPO = "jndesign369/sd-showstart", PATH = "manual.json";
-  var manual = { shows: [], artists: {} }, bands = {}, dirty = false;
+  var manual = { shows: [], artists: {} }, bands = {}, dirty = false, theirs = [];
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -121,17 +132,43 @@
     if (info.date && (!b.next || info.date < b.next.date)) b.next = info;
   }
 
+  function dupsOf(m) {
+    return theirs.filter(function (t) { return t.date === m.date && k(t.venue) === k(m.venue); });
+  }
+
+  function removeManual(i) { manual.shows.splice(i, 1); renderManual(); markDirty(); }
+
+  function renderDups() {
+    var rows = [];
+    manual.shows.forEach(function (m, i) {
+      dupsOf(m).forEach(function (t) { rows.push({ m: m, t: t, i: i }); });
+    });
+    rows.sort(function (a, b) { return a.m.date < b.m.date ? -1 : 1; });
+    $("d-rows").innerHTML = rows.map(function (r) {
+      return '<tr><td data-label="Date">' + esc(r.m.date) + '</td><td data-label="Venue">' + esc(r.m.venue) +
+        '</td><td data-label="Yours">' + r.m.bands.map(function (b) { return esc(b.name); }).join(", ") +
+        '</td><td data-label="ConcertsSD">' + (r.t.performers || []).map(esc).join(", ") +
+        '</td><td data-label=""><button type="button" data-i="' + r.i + '">Remove my entry</button></td></tr>';
+    }).join("");
+    $("d-empty").hidden = rows.length !== 0;
+    $("d-rows").querySelectorAll("button").forEach(function (btn) {
+      btn.onclick = function () { removeManual(+btn.dataset.i); };
+    });
+  }
+
   function renderManual() {
+    renderDups();
     var rows = manual.shows.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
     $("m-rows").innerHTML = rows.map(function (s) {
       var i = manual.shows.indexOf(s);
-      return '<tr><td data-label="Date">' + esc(s.date) + (s.date < today() ? ' <span class="tag">past</span>' : "") + '</td><td data-label="Bands">' +
+      return '<tr><td data-label="Date">' + esc(s.date) + (s.date < today() ? ' <span class="tag">past</span>' : "") +
+        (dupsOf(s).length ? ' <span class="tag">replaces ConcertsSD</span>' : "") + '</td><td data-label="Bands">' +
         s.bands.map(function (b) { return esc(b.name); }).join(", ") + '</td><td data-label="Venue">' + esc(s.venue) +
         '</td><td data-label=""><button type="button" data-i="' + i + '">Remove</button></td></tr>';
     }).join("");
     $("m-empty").hidden = rows.length !== 0;
     $("m-rows").querySelectorAll("button").forEach(function (btn) {
-      btn.onclick = function () { manual.shows.splice(+btn.dataset.i, 1); renderManual(); markDirty(); };
+      btn.onclick = function () { removeManual(+btn.dataset.i); };
     });
   }
 
@@ -226,6 +263,8 @@
   ]).then(function (res) {
     manual = { shows: res[1].shows || [], artists: res[1].artists || {} };
     var venues = {};
+    theirs = (res[0].shows || []).filter(function (s) { return !s.manual; })
+      .concat(res[0].manual_replaced || []);
     (res[0].shows || []).forEach(function (s) {
       venues[s.venue] = 1;
       (s.artists && s.artists.length ? s.artists : (s.performers || []).map(function (p) { return { name: p }; }))

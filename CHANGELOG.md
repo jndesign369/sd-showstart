@@ -9,8 +9,10 @@ previously unnumbered kit; no historical version numbers have been invented.
 - Add a Manage page (`manage.html`) listing every band with its website and
   LISTEN UP! link. Edit any link, or add a show with its date, venue, bands,
   and links. Saving writes `manual.json` to GitHub and republishes the site.
-- `manual.py` merges manual shows (skipped if ConcertsSD lists that venue on
-  that date) and band-link overrides into `shows.json` on every deploy.
+- `manual.py` merges manual shows and band-link overrides into `shows.json` on
+  every deploy. A manual show replaces any ConcertsSD show at the same venue
+  on the same date; the page lists these duplicates so you can remove your
+  entry and fall back to the ConcertsSD listing.
 - Seed manual.json with the Jan 7 Music Box show ConcertsSD does not list.
 
 ## v0.4.7 (2026-12-11)

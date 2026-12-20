@@ -7,8 +7,9 @@ manual.json is edited on the Manage page (manage.html) or by hand:
                            "official_url": "https://...", "listen_url": "https://..."}]}],
    "artists": {"Band Argument": {"official_url": "https://...", "listen_url": "https://..."}}}
 
-Manual shows are added unless ConcertsSD already lists the same venue on the
-same date. Band links in "artists" override the automatic MusicBrainz,
+Manual shows always win: if ConcertsSD lists the same venue on the same date,
+its entry is dropped and recorded in shows.json "manual_replaced" so the
+Manage page can list duplicates. Band links in "artists" override the automatic MusicBrainz,
 Bandcamp, and Spotify links everywhere that band appears; an empty string
 removes that link. Running this twice gives the same result.
 """
@@ -66,7 +67,8 @@ def set_links(artist, links):
 
 def apply(data, manual, today):
     shows = [s for s in data.get("shows", []) if not s.get("manual")]
-    taken = {(s["date"], key(s["venue"])) for s in shows}
+    shows += data.get("manual_replaced", [])  # restore, then re-check below
+    taken = set()
     added = []
     for entry in manual.get("shows", []):
         day, venue = entry.get("date", ""), (entry.get("venue") or "").strip()
@@ -84,6 +86,9 @@ def apply(data, manual, today):
             "performers": [a["name"] for a in artists],
             "artists": artists, "manual": True,
         })
+    replaced = [s for s in shows if (s["date"], key(s["venue"])) in taken]
+    shows = [s for s in shows if (s["date"], key(s["venue"])) not in taken]
+    data["manual_replaced"] = replaced
     collect.attach_venue_links(added, collect.load_json(ROOT / "venue_links.json", {}))
     shows.extend(added)
 
@@ -105,7 +110,8 @@ def main():
     data = json.loads(SHOWS.read_text(encoding="utf-8"))
     added = apply(data, manual, collect.today())
     SHOWS.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
-    print(f"added {added} manual shows; "
+    print(f"added {added} manual shows, replacing "
+          f"{len(data['manual_replaced'])} ConcertsSD duplicates; "
           f"{len(manual.get('artists') or {})} band link overrides")
     return 0
 

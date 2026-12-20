@@ -403,6 +403,8 @@ def main(argv=None):
     elif args.command == "merge":
         data = json.loads(SHOWS.read_text())
         merge(archive, data.get("shows", []), date.today().isoformat())
+        for dup in data.get("manual_replaced", []):  # your manual entry wins
+            archive["shows"].pop(dup.get("id"), None)
     if args.command in ("merge", "backfill"):
         apply_venue_links(archive, links)
         save_archive(archive)
