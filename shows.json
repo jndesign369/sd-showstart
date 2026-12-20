@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:36:31-08:00",
+ "generated_at": "2026-12-20T11:25:59-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -491,9 +491,7 @@
      "listen_title": "Power of the 45"
     },
     {
-     "name": "James Intveld",
-     "mbid": "14dc5e33-d1d3-44f0-b2fa-163a42a0acdd",
-     "official_url": "http://www.jamesintveld.com/"
+     "name": "James Intveld"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -1709,6 +1707,30 @@
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "music-box:2027-01-07:band-argument",
+   "date": "2027-01-07",
+   "venue": "Music Box",
+   "city": "San Diego",
+   "performers": [
+    "Band Argument",
+    "Blair Gun",
+    "The Band Cope"
+   ],
+   "artists": [
+    {
+     "name": "Band Argument"
+    },
+    {
+     "name": "Blair Gun"
+    },
+    {
+     "name": "The Band Cope"
+    }
+   ],
+   "manual": true,
+   "venue_url": "https://www.musicboxsd.com/"
   },
   {
    "id": "soda-bar:2027-01-07:dan-kelly-fortunate-youth",
@@ -3208,10 +3230,7 @@
    ],
    "artists": [
     {
-     "name": "Alan Vuong",
-     "mbid": "780bef1e-bc48-4635-9859-23e1d52ec669",
-     "listen_url": "https://open.spotify.com/artist/6y1PHaUMkFXcJNhIAmjAk8",
-     "listen_service": "Spotify"
+     "name": "Alan Vuong"
     },
     {
      "name": "Cullen Dayne"
@@ -4945,11 +4964,7 @@
    ],
    "artists": [
     {
-     "name": "Death Valley Girls",
-     "mbid": "987c6ccf-d4c5-4f23-938a-c0a21782803d",
-     "listen_url": "https://deathvalleygirls.bandcamp.com/track/welcome-to-earth",
-     "listen_service": "Bandcamp",
-     "listen_title": "Welcome to Earth"
+     "name": "Death Valley Girls"
     },
     {
      "name": "Julez and the Rollers"
@@ -8635,11 +8650,7 @@
    ],
    "artists": [
     {
-     "name": "Southall",
-     "mbid": "05b35e22-e7fc-452c-8923-169f03388cfd",
-     "official_url": "https://readsouthall.com/",
-     "listen_url": "https://open.spotify.com/artist/5fGjyURfvKXXCTcnCfU9Dl",
-     "listen_service": "Spotify"
+     "name": "Southall"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -8748,12 +8759,7 @@
    ],
    "artists": [
     {
-     "name": "Sevendust",
-     "mbid": "52b9e109-44a0-45eb-a197-226c4abab232",
-     "official_url": "https://sevendust.com/",
-     "listen_url": "https://sevendust.bandcamp.com/track/unbreakable",
-     "listen_service": "Bandcamp",
-     "listen_title": "Unbreakable"
+     "name": "Sevendust"
     },
     {
      "name": "Symposia"
@@ -9982,10 +9988,7 @@
    ],
    "artists": [
     {
-     "name": "Drakulas",
-     "mbid": "fc55716e-84e1-45be-a1c9-f47427046c08",
-     "listen_url": "https://open.spotify.com/artist/7IAgtmu2mbfjwkqNIeRviN",
-     "listen_service": "Spotify"
+     "name": "Drakulas"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
@@ -13222,22 +13225,13 @@
    ],
    "artists": [
     {
-     "name": "Ben Rector",
-     "mbid": "9f478f13-554c-49fc-b5f6-fcf110010c39",
-     "official_url": "http://www.benrectormusic.com/",
-     "listen_url": "https://open.spotify.com/artist/4AapPt7H6bGH4i7chTulpI",
-     "listen_service": "Spotify"
+     "name": "Ben Rector"
     },
     {
-     "name": "Jon McLaughlin",
-     "mbid": "3c2c34c6-11de-48b2-947d-6b8f96d59844",
-     "official_url": "http://www.jonmcl.com/",
-     "listen_url": "https://open.spotify.com/artist/6z29S0IoiBJpSMP8plyCj7",
-     "listen_service": "Spotify"
+     "name": "Jon McLaughlin"
     },
     {
-     "name": "Josh Jenkins",
-     "mbid": "ae9a1d4b-a226-4eda-8a33-becf8e9aaf71"
+     "name": "Josh Jenkins"
     }
    ],
    "venue_url": "https://www.humphreysconcerts.com/"
@@ -13603,5 +13597,6 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/"
   }
- ]
+ ],
+ "manual_replaced": []
 }

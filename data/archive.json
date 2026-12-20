@@ -11619,8 +11619,7 @@
      "listen_title": "Power of the 45"
     },
     {
-     "name": "James Intveld",
-     "official_url": "http://www.jamesintveld.com/"
+     "name": "James Intveld"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/",
@@ -13103,6 +13102,31 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
+   "last_seen": "2026-12-20"
+  },
+  "music-box:2027-01-07:band-argument": {
+   "id": "music-box:2027-01-07:band-argument",
+   "date": "2027-01-07",
+   "venue": "Music Box",
+   "city": "San Diego",
+   "performers": [
+    "Band Argument",
+    "Blair Gun",
+    "The Band Cope"
+   ],
+   "artists": [
+    {
+     "name": "Band Argument"
+    },
+    {
+     "name": "Blair Gun"
+    },
+    {
+     "name": "The Band Cope"
+    }
+   ],
+   "venue_url": "https://www.musicboxsd.com/",
+   "first_seen": "2026-12-20",
    "last_seen": "2026-12-20"
   },
   "soda-bar:2027-01-07:dan-kelly-fortunate-youth": {
@@ -14820,9 +14844,7 @@
    ],
    "artists": [
     {
-     "name": "Alan Vuong",
-     "listen_url": "https://open.spotify.com/artist/6y1PHaUMkFXcJNhIAmjAk8",
-     "listen_service": "Spotify"
+     "name": "Alan Vuong"
     },
     {
      "name": "Cullen Dayne"
@@ -16778,10 +16800,7 @@
    ],
    "artists": [
     {
-     "name": "Death Valley Girls",
-     "listen_url": "https://deathvalleygirls.bandcamp.com/track/welcome-to-earth",
-     "listen_service": "Bandcamp",
-     "listen_title": "Welcome to Earth"
+     "name": "Death Valley Girls"
     },
     {
      "name": "Julez and the Rollers"
@@ -20909,10 +20928,7 @@
    ],
    "artists": [
     {
-     "name": "Southall",
-     "official_url": "https://readsouthall.com/",
-     "listen_url": "https://open.spotify.com/artist/5fGjyURfvKXXCTcnCfU9Dl",
-     "listen_service": "Spotify"
+     "name": "Southall"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
@@ -21029,11 +21045,7 @@
    ],
    "artists": [
     {
-     "name": "Sevendust",
-     "official_url": "https://sevendust.com/",
-     "listen_url": "https://sevendust.bandcamp.com/track/unbreakable",
-     "listen_service": "Bandcamp",
-     "listen_title": "Unbreakable"
+     "name": "Sevendust"
     },
     {
      "name": "Symposia"
@@ -22411,9 +22423,7 @@
    ],
    "artists": [
     {
-     "name": "Drakulas",
-     "listen_url": "https://open.spotify.com/artist/7IAgtmu2mbfjwkqNIeRviN",
-     "listen_service": "Spotify"
+     "name": "Drakulas"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/",
@@ -25734,16 +25744,10 @@
    ],
    "artists": [
     {
-     "name": "Ben Rector",
-     "official_url": "http://www.benrectormusic.com/",
-     "listen_url": "https://open.spotify.com/artist/4AapPt7H6bGH4i7chTulpI",
-     "listen_service": "Spotify"
+     "name": "Ben Rector"
     },
     {
-     "name": "Jon McLaughlin",
-     "official_url": "http://www.jonmcl.com/",
-     "listen_url": "https://open.spotify.com/artist/6z29S0IoiBJpSMP8plyCj7",
-     "listen_service": "Spotify"
+     "name": "Jon McLaughlin"
     },
     {
      "name": "Josh Jenkins"

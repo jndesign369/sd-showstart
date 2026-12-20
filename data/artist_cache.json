@@ -441807,18 +441807,18 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Jimmy's Buffet: A Pirate Looks at 80 Birthday Bash\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-20T19:25:59.497521+00:00",
       "data": {
-        "created": "2026-11-20T11:58:06.950Z",
+        "created": "2026-12-20T19:26:05.595Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Big Sandy and His Fly-Rite Boys\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-20T19:25:59.497521+00:00",
       "data": {
-        "created": "2026-11-20T11:58:13.148Z",
+        "created": "2026-12-20T19:26:10.978Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -441870,208 +441870,208 @@
       }
     },
     "/artist/d82c3082-a1aa-4751-b10f-019859d4669e?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-20T19:25:59.497521+00:00",
       "data": {
-        "gender": null,
-        "gender-id": null,
-        "disambiguation": "",
-        "sort-name": "Big Sandy and His Fly-Rite Boys",
-        "end-area": null,
-        "isnis": [],
-        "name": "Big Sandy and His Fly-Rite Boys",
         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "isnis": [],
+        "area": {
+          "disambiguation": "",
+          "sort-name": "United States",
+          "name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null,
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "type": null
+        },
+        "gender-id": null,
+        "gender": null,
+        "ipis": [],
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "1991"
+        },
+        "begin-area": {
+          "disambiguation": "",
+          "type-id": null,
+          "type": null,
+          "name": "Anaheim",
+          "id": "7f1cf724-b398-42f8-aa82-ecd190736ebf",
+          "sort-name": "Anaheim"
+        },
         "relations": [
           {
-            "attributes": [],
-            "target-credit": "",
-            "attribute-ids": {},
+            "ended": false,
+            "target-type": "url",
             "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
             "attribute-values": {},
-            "type": "allmusic",
-            "begin": null,
-            "direction": "forward",
-            "target-type": "url",
+            "source-credit": "",
             "url": {
               "id": "4d2083e9-2155-4f7b-9b17-ae4eebcc2ab0",
               "resource": "https://www.allmusic.com/artist/mn0000051512"
             },
             "end": null,
-            "source-credit": "",
-            "ended": false
-          },
-          {
-            "end": null,
-            "ended": false,
-            "source-credit": "",
-            "url": {
-              "id": "6ab19f5b-cc94-46d5-b3c8-23e9ac9fbc7c",
-              "resource": "https://bigsandyandhisflyriteboys.bandcamp.com/"
-            },
-            "type": "bandcamp",
-            "attribute-values": {},
-            "target-type": "url",
-            "begin": null,
             "direction": "forward",
-            "attributes": [],
             "attribute-ids": {},
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "target-credit": ""
+            "type": "allmusic",
+            "target-credit": "",
+            "attributes": [],
+            "begin": null
           },
           {
-            "end": null,
-            "source-credit": "",
             "ended": false,
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-type": "url",
+            "end": null,
+            "url": {
+              "resource": "https://bigsandyandhisflyriteboys.bandcamp.com/",
+              "id": "6ab19f5b-cc94-46d5-b3c8-23e9ac9fbc7c"
+            },
+            "source-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "type": "bandcamp",
+            "target-credit": "",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "discogs",
+            "target-credit": "",
+            "source-credit": "",
+            "attribute-values": {},
+            "end": null,
             "url": {
               "resource": "https://www.discogs.com/artist/469020",
               "id": "41573d22-8ff0-4951-b23d-ca5fe2949f47"
             },
-            "attribute-values": {},
-            "type": "discogs",
-            "begin": null,
             "direction": "forward",
+            "attribute-ids": {},
+            "ended": false,
             "target-type": "url",
-            "attributes": [],
-            "target-credit": "",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-ids": {}
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4"
           },
           {
-            "ended": false,
-            "source-credit": "",
-            "end": null,
-            "url": {
-              "resource": "https://www.last.fm/music/Big+Sandy+&+His+Fly-Rite+Boys",
-              "id": "676b7f0b-f2f6-4ab5-921f-a21c53ee7df9"
-            },
-            "target-type": "url",
-            "begin": null,
-            "direction": "forward",
+            "target-credit": "",
             "type": "last.fm",
-            "attribute-values": {},
+            "begin": null,
+            "attributes": [],
             "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "attribute-ids": {},
-            "target-credit": "",
-            "attributes": []
-          },
-          {
-            "attribute-values": {},
-            "type": "myspace",
-            "begin": null,
-            "direction": "forward",
             "target-type": "url",
-            "attributes": [],
-            "target-credit": "",
-            "attribute-ids": {},
-            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
-            "end": null,
-            "source-credit": "",
             "ended": false,
-            "url": {
-              "id": "53ca2ca9-ab95-4b90-8095-5865eac8a829",
-              "resource": "https://myspace.com/bigsandyandhisflyriteboys"
-            }
-          },
-          {
-            "end": null,
-            "source-credit": "",
-            "ended": false,
-            "url": {
-              "resource": "http://www.bigsandy.net/",
-              "id": "b8632c76-00e1-4570-833c-5c93138db9b0"
-            },
-            "attribute-values": {},
-            "type": "official homepage",
-            "begin": null,
-            "direction": "forward",
-            "target-type": "url",
-            "attributes": [],
-            "target-credit": "",
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "attribute-ids": {}
-          },
-          {
-            "attributes": [],
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "attribute-ids": {},
-            "target-credit": "",
-            "type": "other databases",
-            "attribute-values": {},
-            "target-type": "url",
             "direction": "forward",
-            "begin": null,
             "url": {
-              "id": "a4334aad-8925-4b80-8070-9c2f472ff3c8",
-              "resource": "https://rateyourmusic.com/artist/big_sandy_and_his_fly_rite_boys"
+              "id": "676b7f0b-f2f6-4ab5-921f-a21c53ee7df9",
+              "resource": "https://www.last.fm/music/Big+Sandy+&+His+Fly-Rite+Boys"
             },
             "end": null,
-            "ended": false,
+            "attribute-values": {},
             "source-credit": ""
           },
           {
             "attributes": [],
-            "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
+            "begin": null,
+            "target-credit": "",
+            "type": "myspace",
             "attribute-ids": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://myspace.com/bigsandyandhisflyriteboys",
+              "id": "53ca2ca9-ab95-4b90-8095-5865eac8a829"
+            },
+            "end": null,
+            "attribute-values": {},
+            "source-credit": "",
+            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
+            "target-type": "url",
+            "ended": false
+          },
+          {
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "target-type": "url",
+            "ended": false,
+            "attribute-ids": {},
+            "direction": "forward",
+            "url": {
+              "id": "b8632c76-00e1-4570-833c-5c93138db9b0",
+              "resource": "http://www.bigsandy.net/"
+            },
+            "end": null,
+            "attribute-values": {},
+            "source-credit": "",
+            "target-credit": "",
+            "type": "official homepage",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "type": "other databases",
+            "target-credit": "",
+            "attributes": [],
+            "begin": null,
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-type": "url",
+            "end": null,
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/big_sandy_and_his_fly_rite_boys",
+              "id": "a4334aad-8925-4b80-8070-9c2f472ff3c8"
+            },
+            "source-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward"
+          },
+          {
+            "begin": null,
+            "attributes": [],
             "target-credit": "",
             "type": "purchase for mail-order",
-            "attribute-values": {},
-            "target-type": "url",
             "direction": "forward",
-            "begin": null,
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
             "url": {
-              "resource": "http://www.hightone.com/index.php?manufacturers_id=13",
-              "id": "c53ba304-fe43-453e-9e46-3677a2e42950"
+              "id": "c53ba304-fe43-453e-9e46-3677a2e42950",
+              "resource": "http://www.hightone.com/index.php?manufacturers_id=13"
             },
             "end": null,
-            "ended": false,
-            "source-credit": ""
+            "target-type": "url",
+            "type-id": "611b1862-67af-4253-a64f-34adba305d1d",
+            "ended": false
           },
           {
-            "end": null,
             "ended": false,
-            "source-credit": "",
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "target-type": "url",
+            "end": null,
             "url": {
               "id": "f7c87483-24ed-4c2a-831b-4f320ca11024",
               "resource": "https://www.wikidata.org/wiki/Q4906267"
             },
-            "type": "wikidata",
             "attribute-values": {},
-            "target-type": "url",
-            "direction": "forward",
-            "begin": null,
-            "attributes": [],
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "source-credit": "",
             "attribute-ids": {},
-            "target-credit": ""
+            "direction": "forward",
+            "type": "wikidata",
+            "target-credit": "",
+            "begin": null,
+            "attributes": []
           }
         ],
+        "type": "Group",
+        "end-area": null,
+        "disambiguation": "",
         "country": "US",
-        "life-span": {
-          "end": null,
-          "ended": false,
-          "begin": "1991"
-        },
-        "area": {
-          "type": null,
-          "name": "United States",
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "type-id": null,
-          "disambiguation": "",
-          "sort-name": "United States",
-          "id": "489ce91b-6658-3307-9877-795b68554c98"
-        },
+        "sort-name": "Big Sandy and His Fly-Rite Boys",
         "id": "d82c3082-a1aa-4751-b10f-019859d4669e",
-        "ipis": [],
-        "begin-area": {
-          "type-id": null,
-          "id": "7f1cf724-b398-42f8-aa82-ecd190736ebf",
-          "sort-name": "Anaheim",
-          "disambiguation": "",
-          "type": null,
-          "name": "Anaheim"
-        },
-        "type": "Group"
+        "name": "Big Sandy and His Fly-Rite Boys"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"James Intveld\\\"\"}": {
