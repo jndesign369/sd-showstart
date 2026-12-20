@@ -1,0 +1,15 @@
+{
+ "shows": [
+  {
+   "date": "2027-01-07",
+   "venue": "Music Box",
+   "city": "San Diego",
+   "bands": [
+    {"name": "Band Argument"},
+    {"name": "Blair Gun"},
+    {"name": "The Band Cope"}
+   ]
+  }
+ ],
+ "artists": {}
+}

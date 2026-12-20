@@ -117,3 +117,7 @@ images.
 | `data/archive.json` | Permanent catalog of all shows ever listed (never pruned) |
 | `listen.py` | Background Bandcamp track selection and Spotify fallback |
 | `data/listen_cache.json` | Generated track-selection cache, not deployed |
+
+## Manual shows and band links
+
+Open `manage.html` on the live site to add shows ConcertsSD misses or to set any band's website and listen link. Saving needs a GitHub fine-grained token with Contents read/write on this repository only; it is stored in your browser. Entries live in `manual.json` and are applied by `manual.py` on every deploy.

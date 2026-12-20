@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Manage bands and shows - San Diego Shows</title>
+<link rel="stylesheet" href="sdmusic.css">
+<script defer src="sdmusic-theme.js"></script>
+<style>
+  .panel { border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; margin: 0 0 20px; background: var(--bg); }
+  .panel h2 { font-size: 1.1rem; margin: 0 0 10px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin-bottom: 8px; }
+  .band-row { display: grid; grid-template-columns: 1.2fr 1.4fr 1.4fr auto; gap: 6px; margin-bottom: 6px; }
+  label.f { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--muted); gap: 2px; }
+  input, select, button { font: inherit; font-size: 0.95rem; padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--text); min-width: 0; }
+  button { cursor: pointer; }
+  button.primary { background: var(--accent); color: #0b1a2a; font-weight: 600; border-color: var(--accent); }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .status { font-size: 0.9rem; color: var(--muted); }
+  .status.err { color: #e05050; }
+  .changed input.chg { border-color: var(--accent); }
+  td input { width: 100%; }
+  .tag { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; margin-left: 4px; }
+  @media (max-width: 640px) { .band-row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Manage bands and shows</h1>
+  <p class="sub"><a href="index.html">Back to upcoming shows</a>. Add shows ConcertsSD missed and set any band's website or LISTEN UP! link. Changes go live a few minutes after you save.</p>
+
+  <section class="panel">
+    <h2>Add a show</h2>
+    <div class="grid">
+      <label class="f">Date <input id="s-date" type="date"></label>
+      <label class="f">Venue <input id="s-venue" list="venues" placeholder="Music Box"></label>
+      <label class="f">City <input id="s-city" value="San Diego"></label>
+    </div>
+    <div id="s-bands"></div>
+    <div class="actions">
+      <button type="button" id="s-addband">+ Another band</button>
+      <button type="button" class="primary" id="s-add">Add show</button>
+      <span class="status" id="s-msg"></span>
+    </div>
+    <datalist id="venues"></datalist>
+  </section>
+
+  <section class="panel">
+    <h2>Shows you added</h2>
+    <div class="table-wrap"><table aria-label="Manual shows">
+      <thead><tr><th>Date</th><th>Bands</th><th>Venue</th><th></th></tr></thead>
+      <tbody id="m-rows"></tbody>
+    </table></div>
+    <p class="empty" id="m-empty" hidden>No manual shows yet.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Bands and links</h2>
+    <p class="status">Edit a website or listen link to override the automatic one. Clear a box and save to remove that link.</p>
+    <div class="controls"><input id="b-q" type="search" placeholder="Search bands..." aria-label="Search bands"><span class="legend" id="b-count"></span></div>
+    <div class="table-wrap"><table aria-label="Bands">
+      <thead><tr><th>Band</th><th>Website</th><th>LISTEN UP! link</th><th>Next show</th></tr></thead>
+      <tbody id="b-rows"></tbody>
+    </table></div>
+  </section>
+
+  <section class="panel">
+    <h2>Save</h2>
+    <p class="status">Saving writes <code>manual.json</code> to the GitHub repository, which republishes the site. It needs a GitHub fine-grained token with Contents read and write access to <code>sd-showstart</code> only; it is kept in this browser and sent only to GitHub.</p>
+    <div class="grid">
+      <label class="f">GitHub token <input id="tok" type="password" autocomplete="off" placeholder="github_pat_..."></label>
+    </div>
+    <div class="actions">
+      <button type="button" class="primary" id="save">Save to site</button>
+      <button type="button" id="dl">Download manual.json</button>
+      <button type="button" id="forget">Forget token</button>
+      <span class="status" id="save-msg"></span>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var REPO = "jndesign369/sd-showstart", PATH = "manual.json";
+  var manual = { shows: [], artists: {} }, bands = {}, dirty = false;
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+  function k(s) { return String(s || "").trim().replace(/\s+/g, " ").toLowerCase(); }
+  function okURL(v) {
+    if (!v) return true;
+    try { var u = new URL(v); return /^https?:$/.test(u.protocol) && !/\s/.test(v); } catch (_) { return false; }
+  }
+  function today() { return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date()); }
+  function msg(id, text, err) { var el = $(id); el.textContent = text; el.className = "status" + (err ? " err" : ""); }
+  function markDirty() { dirty = true; msg("save-msg", "Unsaved changes."); }
+
+  function bandRow(b) {
+    b = b || {};
+    var div = document.createElement("div");
+    div.className = "band-row";
+    div.innerHTML = '<input class="bn" placeholder="Band name" aria-label="Band name" value="' + esc(b.name) + '">' +
+      '<input class="bw" placeholder="Website https://..." aria-label="Band website" value="' + esc(b.official_url) + '">' +
+      '<input class="bl" placeholder="Listen link (Bandcamp, Spotify...)" aria-label="Listen link" value="' + esc(b.listen_url) + '">' +
+      '<button type="button" aria-label="Remove band">x</button>';
+    div.querySelector("button").onclick = function () { div.remove(); };
+    $("s-bands").appendChild(div);
+  }
+
+  function addBand(name, info) {
+    var id = k(name);
+    if (!id) return;
+    var b = bands[id] || (bands[id] = { name: name, official_url: "", listen_url: "", next: null });
+    if (info.official_url && !b.official_url) b.official_url = info.official_url;
+    if (info.listen_url && !b.listen_url) b.listen_url = info.listen_url;
+    if (info.date && (!b.next || info.date < b.next.date)) b.next = info;
+  }
+
+  function renderManual() {
+    var rows = manual.shows.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    $("m-rows").innerHTML = rows.map(function (s) {
+      var i = manual.shows.indexOf(s);
+      return '<tr><td data-label="Date">' + esc(s.date) + (s.date < today() ? ' <span class="tag">past</span>' : "") + '</td><td data-label="Bands">' +
+        s.bands.map(function (b) { return esc(b.name); }).join(", ") + '</td><td data-label="Venue">' + esc(s.venue) +
+        '</td><td data-label=""><button type="button" data-i="' + i + '">Remove</button></td></tr>';
+    }).join("");
+    $("m-empty").hidden = rows.length !== 0;
+    $("m-rows").querySelectorAll("button").forEach(function (btn) {
+      btn.onclick = function () { manual.shows.splice(+btn.dataset.i, 1); renderManual(); markDirty(); };
+    });
+  }
+
+  function renderBands() {
+    var q = k($("b-q").value);
+    var list = Object.keys(bands).map(function (id) { return bands[id]; })
+      .filter(function (b) { return !q || k(b.name).indexOf(q) !== -1; })
+      .sort(function (a, b) { return k(a.name) < k(b.name) ? -1 : 1; });
+    $("b-count").textContent = list.length + " bands";
+    $("b-rows").innerHTML = list.slice(0, 300).map(function (b) {
+      var o = manual.artists[b.name] || {};
+      var w = "official_url" in o ? o.official_url : b.official_url;
+      var l = "listen_url" in o ? o.listen_url : b.listen_url;
+      return '<tr data-name="' + esc(b.name) + '"><td data-label="Band">' + esc(b.name) +
+        (manual.artists[b.name] ? ' <span class="tag">edited</span>' : "") + "</td>" +
+        '<td data-label="Website"><input class="w" value="' + esc(w) + '" aria-label="Website for ' + esc(b.name) + '"></td>' +
+        '<td data-label="Listen"><input class="l" value="' + esc(l) + '" aria-label="Listen link for ' + esc(b.name) + '"></td>' +
+        '<td data-label="Next show">' + (b.next ? esc(b.next.date) + ' <span class="muted">' + esc(b.next.venue) + "</span>" : "") + "</td></tr>";
+    }).join("") + (list.length > 300 ? '<tr><td colspan="4" class="muted">Showing 300 of ' + list.length + '; search to narrow.</td></tr>' : "");
+    $("b-rows").querySelectorAll("input").forEach(function (inp) {
+      inp.onchange = function () {
+        var tr = inp.closest("tr"), name = tr.dataset.name, b = bands[k(name)];
+        var val = inp.value.trim();
+        if (!okURL(val)) { inp.setCustomValidity("Use a full https:// link"); inp.reportValidity(); return; }
+        inp.setCustomValidity("");
+        var field = inp.classList.contains("w") ? "official_url" : "listen_url";
+        var o = manual.artists[name] || {};
+        if (val === (b[field] || "")) delete o[field]; else o[field] = val;
+        if (Object.keys(o).length) manual.artists[name] = o; else delete manual.artists[name];
+        markDirty();
+      };
+    });
+  }
+
+  $("s-addband").onclick = function () { bandRow(); };
+  $("s-add").onclick = function () {
+    var date = $("s-date").value, venue = $("s-venue").value.trim(), city = $("s-city").value.trim() || "San Diego";
+    var list = [], bad = false;
+    $("s-bands").querySelectorAll(".band-row").forEach(function (r) {
+      var b = { name: r.querySelector(".bn").value.trim() };
+      var w = r.querySelector(".bw").value.trim(), l = r.querySelector(".bl").value.trim();
+      if (!okURL(w) || !okURL(l)) bad = true;
+      if (w) b.official_url = w;
+      if (l) b.listen_url = l;
+      if (b.name) list.push(b);
+    });
+    if (!date || !venue || !list.length) return msg("s-msg", "Date, venue, and at least one band are needed.", true);
+    if (bad) return msg("s-msg", "Links must be full web addresses starting with https://", true);
+    manual.shows.push({ date: date, venue: venue, city: city, bands: list });
+    list.forEach(function (b) { addBand(b.name, { official_url: b.official_url, listen_url: b.listen_url, date: date, venue: venue }); });
+    $("s-bands").innerHTML = ""; bandRow(); $("s-venue").value = "";
+    msg("s-msg", "Added. Save to publish it.");
+    renderManual(); renderBands(); markDirty();
+  };
+
+  function text() { return JSON.stringify(manual, null, 1) + "\n"; }
+  function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
+
+  $("dl").onclick = function () {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text()], { type: "application/json" }));
+    a.download = "manual.json"; a.click();
+  };
+  $("forget").onclick = function () { localStorage.removeItem("sdshows-token"); $("tok").value = ""; msg("save-msg", "Token removed from this browser."); };
+  $("tok").value = localStorage.getItem("sdshows-token") || "";
+
+  $("save").onclick = function () {
+    var token = $("tok").value.trim();
+    if (!token) return msg("save-msg", "Enter a GitHub token first, or download the file.", true);
+    localStorage.setItem("sdshows-token", token);
+    var api = "https://api.github.com/repos/" + REPO + "/contents/" + PATH;
+    var headers = { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" };
+    msg("save-msg", "Saving...");
+    fetch(api + "?ref=main", { headers: headers, cache: "no-store" })
+      .then(function (r) { return r.status === 404 ? {} : r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (cur) {
+        return fetch(api, { method: "PUT", headers: headers, body: JSON.stringify({
+          message: "Update manual shows and band links", content: b64(text()), sha: cur.sha, branch: "main" }) });
+      })
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function () { dirty = false; msg("save-msg", "Saved. The site updates in a few minutes."); })
+      .catch(function (code) {
+        msg("save-msg", "Save failed (" + code + "). " + (code === 401 || code === 403 || code === 404
+          ? "Check that the token has Contents write access to sd-showstart." : "Try again or download the file."), true);
+      });
+  };
+  window.addEventListener("beforeunload", function (e) { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
+
+  Promise.all([
+    fetch("shows.json", { cache: "no-store" }).then(function (r) { return r.json(); }),
+    fetch("manual.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+  ]).then(function (res) {
+    manual = { shows: res[1].shows || [], artists: res[1].artists || {} };
+    var venues = {};
+    (res[0].shows || []).forEach(function (s) {
+      venues[s.venue] = 1;
+      (s.artists && s.artists.length ? s.artists : (s.performers || []).map(function (p) { return { name: p }; }))
+        .forEach(function (a) {
+          // Show the automatic link, not a manual override, as the baseline.
+          var o = manual.artists[a.name] || {};
+          addBand(a.name, { official_url: "official_url" in o ? "" : a.official_url,
+                            listen_url: "listen_url" in o ? "" : a.listen_url, date: s.date, venue: s.venue });
+        });
+    });
+    manual.shows.forEach(function (s) {
+      venues[s.venue] = 1;
+      s.bands.forEach(function (b) { addBand(b.name, { date: s.date, venue: s.venue }); });
+    });
+    $("venues").innerHTML = Object.keys(venues).sort().map(function (v) { return '<option value="' + esc(v) + '">'; }).join("");
+    bandRow(); renderManual(); renderBands();
+  }).catch(function () { msg("s-msg", "Could not load shows.json.", true); });
+  $("b-q").addEventListener("input", renderBands);
+})();
+</script>
+</body>
+</html>

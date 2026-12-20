@@ -44,6 +44,8 @@ jobs:
       - name: Choose cached Bandcamp songs or Spotify artist links
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
         run: python listen.py
+      - name: Add manual shows and band links
+        run: python manual.py
       - name: Add listings to the permanent catalog
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
         run: python archive.py merge
@@ -61,7 +63,7 @@ jobs:
         run: |
           python -c "import json; d=json.load(open('shows.json')); assert d.get('shows'), 'No listings to publish'"
           mkdir -p site
-          cp index.html sdmusic.css sdmusic-theme.js sdmusic-theme.xml shows.json VERSION site/
+          cp index.html manage.html manual.json sdmusic.css sdmusic-theme.js sdmusic-theme.xml shows.json VERSION site/
           if [ -d images ]; then cp -R images site/; fi
           python archive.py build site/archive
           touch site/.nojekyll

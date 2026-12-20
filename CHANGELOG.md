@@ -4,6 +4,15 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.8 (2026-12-20)
+
+- Add a Manage page (`manage.html`) listing every band with its website and
+  LISTEN UP! link. Edit any link, or add a show with its date, venue, bands,
+  and links. Saving writes `manual.json` to GitHub and republishes the site.
+- `manual.py` merges manual shows (skipped if ConcertsSD lists that venue on
+  that date) and band-link overrides into `shows.json` on every deploy.
+- Seed manual.json with the Jan 7 Music Box show ConcertsSD does not list.
+
 ## v0.4.7 (2026-12-11)
 
 - Add From and To date filters to the upcoming shows page. Picking one date
