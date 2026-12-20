@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-18T19:54:38.127888+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-18T19:54:38.127888+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2810,7 +2810,7 @@
       "reason": null
     },
     "https://tallyhall.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://tallyhall.bandcamp.com/track/another-minute-live-at-the-frieze-basement-december-2002",
@@ -2821,7 +2821,7 @@
       "reason": null
     },
     "https://qotsa.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://qotsa.bandcamp.com/track/insignificant-other",
@@ -2832,7 +2832,7 @@
       "reason": null
     },
     "https://pixies.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://pixies.bandcamp.com/track/brackish-boy",
@@ -2843,7 +2843,7 @@
       "reason": null
     },
     "https://wheelchairsportscamp.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://wheelchairsportscamp.bandcamp.com/track/make-it-make-sense-ft-jello-biafra-radio-pete",
@@ -2887,7 +2887,7 @@
       "reason": null
     },
     "https://cleopatrick.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://cleopatrick.bandcamp.com/track/intro",
@@ -2898,7 +2898,7 @@
       "reason": null
     },
     "https://toomanyzooz.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://toomanyzooz.bandcamp.com/track/keyboard-jam-live",
@@ -2931,7 +2931,7 @@
       "reason": null
     },
     "https://avatarmetal.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://avatarmetal.bandcamp.com/track/silence-in-the-age-of-apes-2",
@@ -2953,7 +2953,7 @@
       "reason": null
     },
     "https://chainwhip.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://chainwhip.bandcamp.com/track/call-of-the-knife",
@@ -2964,7 +2964,7 @@
       "reason": null
     },
     "https://gymshorts.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://gymshorts.bandcamp.com/track/pmdd",
@@ -2975,7 +2975,7 @@
       "reason": null
     },
     "https://powerman5000.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://powerman5000.bandcamp.com/track/black-lipstick-die-krupps-remix",
@@ -2986,7 +2986,7 @@
       "reason": null
     },
     "https://diiv.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://diiv.bandcamp.com/track/the-fountain",
@@ -2997,7 +2997,7 @@
       "reason": null
     },
     "https://shesgreen.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://shesgreen.bandcamp.com/track/locket",
@@ -3019,7 +3019,7 @@
       "reason": null
     },
     "https://midnightgeneration.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://midnightgeneration.bandcamp.com/track/impala-1985",
@@ -3030,7 +3030,7 @@
       "reason": null
     },
     "https://oceanalley.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://oceanalley.bandcamp.com/track/paradise-a-burn-live-10-year-anniversary",
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-18T19:54:38.127888+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -3058,7 +3058,7 @@
       "reason": null
     },
     "https://lizzymcalpine.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://lizzymcalpine.bandcamp.com/track/learn-something",
@@ -3069,7 +3069,7 @@
       "reason": null
     },
     "https://searows.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://searows.bandcamp.com/track/belly-of-the-whale",
@@ -3080,7 +3080,7 @@
       "reason": null
     },
     "https://postanimal.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://postanimal.bandcamp.com/track/leave-overjoyed-2",
@@ -3091,7 +3091,7 @@
       "reason": null
     },
     "https://stickfigure.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://stickfigure.bandcamp.com/track/meet-me-by-the-ocean",
@@ -3113,7 +3113,7 @@
       "reason": null
     },
     "https://thestorysofar.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://thestorysofar.bandcamp.com/track/big-blind-2",
@@ -3124,7 +3124,7 @@
       "reason": null
     },
     "https://davidwilcox.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://davidwilcox.bandcamp.com/track/my-own-mind",
@@ -3790,7 +3790,7 @@
       "reason": null
     },
     "https://peteypablomusic.bandcamp.com/": {
-      "checked_at": "2026-12-12T18:39:04.445718+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://peteypablomusic.bandcamp.com/track/brand-new-paper",
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-18T19:54:38.127888+00:00",
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -4287,6 +4287,17 @@
         "listen_service": "Bandcamp",
         "listen_title": "grow old with u (adam sandler cover)",
         "release_url": "https://doomfolkstarterkit.bandcamp.com/track/grow-old-with-u-adam-sandler-cover"
+      },
+      "reason": null
+    },
+    "https://deafclub31g.bandcamp.com/": {
+      "checked_at": "2026-12-20T09:37:25.753621+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://deafclub31g.bandcamp.com/track/nihilism-for-dummies",
+        "listen_service": "Bandcamp",
+        "listen_title": "Nihilism For Dummies",
+        "release_url": "https://deafclub31g.bandcamp.com/album/we-demand-a-permanent-state-of-happiness"
       },
       "reason": null
     }

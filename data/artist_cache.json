@@ -534910,6 +534910,344 @@
           "begin": null
         }
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Deaf Club\\\"\"}": {
+      "fetched_at": "2026-12-20T09:36:31.376041+00:00",
+      "data": {
+        "created": "2026-12-20T09:36:47.172Z",
+        "count": 2,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "5c9a4521-cee2-4f37-9987-dd413f0d02d8",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Deaf Club",
+            "sort-name": "Deaf Club",
+            "area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "San Diego hardcore punk",
+            "life-span": {
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "united states"
+              },
+              {
+                "count": 1,
+                "name": "hardcore punk"
+              }
+            ]
+          },
+          {
+            "id": "8117003d-74bb-41f9-a358-40c6c8601e52",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 97,
+            "name": "Deaf Club",
+            "sort-name": "Deaf Club",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "British indie five-piece fronted by Polly Mackey",
+            "life-span": {
+              "begin": "2010",
+              "end": "2014",
+              "ended": true
+            }
+          }
+        ]
+      }
+    },
+    "/artist/5c9a4521-cee2-4f37-9987-dd413f0d02d8?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-20T09:36:31.376041+00:00",
+      "data": {
+        "gender-id": null,
+        "area": {
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "type": null,
+          "name": "San Diego",
+          "sort-name": "San Diego",
+          "disambiguation": "",
+          "type-id": null
+        },
+        "isnis": [],
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "end-area": null,
+        "relations": [
+          {
+            "target-credit": "",
+            "type": "bandcamp",
+            "begin": null,
+            "attributes": [],
+            "target-type": "url",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "ended": false,
+            "direction": "forward",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://deafclub31g.bandcamp.com/",
+              "id": "a117973e-7017-42ba-9d51-a9f612da3b0e"
+            },
+            "end": null
+          },
+          {
+            "url": {
+              "resource": "https://www.discogs.com/artist/7404243",
+              "id": "6a1332e7-6f52-4566-9938-f99e68d5752b"
+            },
+            "end": null,
+            "attribute-values": {},
+            "source-credit": "",
+            "attribute-ids": {},
+            "direction": "forward",
+            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-type": "url",
+            "begin": null,
+            "attributes": [],
+            "type": "discogs",
+            "target-credit": ""
+          }
+        ],
+        "begin-area": null,
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "ipis": [],
+        "gender": null,
+        "id": "5c9a4521-cee2-4f37-9987-dd413f0d02d8",
+        "name": "Deaf Club",
+        "country": "US",
+        "sort-name": "Deaf Club",
+        "disambiguation": "San Diego hardcore punk"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Khymera\\\"\"}": {
+      "fetched_at": "2026-12-20T09:36:31.376041+00:00",
+      "data": {
+        "created": "2026-12-20T09:36:53.553Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "90d3eb73-7543-4f19-8b81-ecc405ef6c31",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Khymera",
+            "sort-name": "Khymera",
+            "area": {
+              "id": "f6aa8d1e-dc17-4c59-9642-8cad15377496",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Ravenna",
+              "sort-name": "Ravenna",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Italy",
+              "sort-name": "Italy",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2003",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "hard rock"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/90d3eb73-7543-4f19-8b81-ecc405ef6c31?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-20T09:36:31.376041+00:00",
+      "data": {
+        "ipis": [],
+        "gender": null,
+        "life-span": {
+          "begin": "2003",
+          "ended": false,
+          "end": null
+        },
+        "begin-area": {
+          "disambiguation": "",
+          "sort-name": "Italy",
+          "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+          "name": "Italy",
+          "type-id": null,
+          "type": null,
+          "iso-3166-1-codes": [
+            "IT"
+          ]
+        },
+        "relations": [
+          {
+            "type": "allmusic",
+            "target-credit": "",
+            "attributes": [],
+            "begin": null,
+            "ended": false,
+            "target-type": "url",
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "source-credit": "",
+            "attribute-values": {},
+            "end": null,
+            "url": {
+              "id": "5f579245-0a26-4f9e-b654-022149136fb8",
+              "resource": "https://www.allmusic.com/artist/mn0000633431"
+            },
+            "direction": "forward",
+            "attribute-ids": {}
+          },
+          {
+            "end": null,
+            "url": {
+              "id": "2c8a73e1-d0ee-4492-8440-d239cdff8a3e",
+              "resource": "https://rockfaces.ru/k/khymera.htm"
+            },
+            "source-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "ended": false,
+            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
+            "target-type": "url",
+            "attributes": [],
+            "begin": null,
+            "type": "biography",
+            "target-credit": ""
+          },
+          {
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-type": "url",
+            "ended": false,
+            "attribute-ids": {},
+            "direction": "forward",
+            "end": null,
+            "url": {
+              "id": "76f1f0f7-78f1-4d2e-b088-2fecf1f07cfd",
+              "resource": "https://www.discogs.com/artist/1402200"
+            },
+            "attribute-values": {},
+            "source-credit": "",
+            "target-credit": "",
+            "type": "discogs",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "type": "other databases",
+            "target-credit": "",
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-type": "url",
+            "end": null,
+            "url": {
+              "id": "b21e457c-9e22-4335-946e-78f07a207afd",
+              "resource": "http://www.spirit-of-metal.com/groupe-groupe-Khymera-l-en.html"
+            },
+            "source-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward"
+          },
+          {
+            "attributes": [],
+            "begin": null,
+            "target-credit": "",
+            "type": "purchase for download",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "source-credit": "",
+            "end": "2020-10-12",
+            "url": {
+              "resource": "https://play.google.com/store/music/artist?id=Ayh4i7itdnnuyrwcqp5ghkpeela",
+              "id": "cfbb7bc5-083f-42e7-bd4b-fd9df4fb8f05"
+            },
+            "target-type": "url",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "ended": true
+          },
+          {
+            "target-type": "url",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "ended": false,
+            "direction": "forward",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
+            "url": {
+              "id": "bc41418f-4893-47df-a11e-9a177ee61a5f",
+              "resource": "https://itunes.apple.com/it/artist/id79897378"
+            },
+            "end": null,
+            "target-credit": "",
+            "type": "purchase for download",
+            "attributes": [],
+            "begin": null
+          }
+        ],
+        "end-area": null,
+        "type": "Group",
+        "disambiguation": "",
+        "country": "IT",
+        "sort-name": "Khymera",
+        "id": "90d3eb73-7543-4f19-8b81-ecc405ef6c31",
+        "name": "Khymera",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "isnis": [],
+        "area": {
+          "disambiguation": "",
+          "sort-name": "Ravenna",
+          "id": "f6aa8d1e-dc17-4c59-9642-8cad15377496",
+          "name": "Ravenna",
+          "type-id": null,
+          "iso-3166-2-codes": [
+            "IT-RA"
+          ],
+          "type": null
+        },
+        "gender-id": null
+      }
     }
   }
 }
