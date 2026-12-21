@@ -1,13 +1,25 @@
 {
  "shows": [
   {
-   "date": "2027-01-07",
+   "date": "2026-01-07",
    "venue": "Music Box",
    "city": "San Diego",
    "bands": [
-    {"name": "Band Argument"},
-    {"name": "Blair Gun"},
-    {"name": "The Band Cope"}
+    {
+     "name": "The Band Cope",
+     "official_url": "https://musicboxsd.com/event/14445894/band-argument-blair-gun-the-band-cope/",
+     "listen_url": "https://www.the-band-cope.com/"
+    },
+    {
+     "name": "Blair Gun",
+     "official_url": "https://musicboxsd.com/event/14445894/band-argument-blair-gun-the-band-cope/",
+     "listen_url": "https://blairgun.bandcamp.com/"
+    },
+    {
+     "name": "Band Argument",
+     "official_url": "https://musicboxsd.com/event/14445894/band-argument-blair-gun-the-band-cope/",
+     "listen_url": "https://bandargument.bandcamp.com/album/if-the-accident-will"
+    }
    ]
   }
  ],
