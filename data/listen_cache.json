@@ -1466,7 +1466,7 @@
       "reason": null
     },
     "https://bucketheadpikes.bandcamp.com/": {
-      "checked_at": "2026-12-20T09:37:25.753621+00:00",
+      "checked_at": "2026-12-21T10:57:59.932988+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-20T09:37:25.753621+00:00",
+      "checked_at": "2026-12-21T10:57:59.932988+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-20T09:37:25.753621+00:00",
+      "checked_at": "2026-12-21T10:57:59.932988+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-20T09:37:25.753621+00:00",
+      "checked_at": "2026-12-21T10:57:59.932988+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"

@@ -1,221 +1,11 @@
 {
- "generated_at": "2026-12-20T11:25:59-08:00",
+ "generated_at": "2026-12-21T02:57:15-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 19, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-20:daring-greatly-and-friends",
-   "date": "2026-12-20",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Daring Greatly and Friends"
-   ],
-   "artists": [
-    {
-     "name": "Daring Greatly and Friends"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "music-box:2026-12-20:dyego",
-   "date": "2026-12-20",
-   "venue": "Music Box",
-   "city": "San Diego",
-   "performers": [
-    "Dyego"
-   ],
-   "artists": [
-    {
-     "name": "Dyego",
-     "mbid": "5a8e1cc5-973e-4c92-b6dc-98c8dd459cb5",
-     "listen_url": "https://dyego.bandcamp.com/track/i-always-end-up-crying",
-     "listen_service": "Bandcamp",
-     "listen_title": "i always end up crying"
-    }
-   ],
-   "venue_url": "https://www.musicboxsd.com/"
-  },
-  {
-   "id": "quartyard:2026-12-20:assembly",
-   "date": "2026-12-20",
-   "venue": "Quartyard",
-   "city": "San Diego",
-   "performers": [
-    "ASSEMBLY",
-    "FOUR COLOR ZACK",
-    "MILES MEDINA"
-   ],
-   "artists": [
-    {
-     "name": "ASSEMBLY",
-     "mbid": "b847e9d2-c931-4daf-900c-42c7b2c42e16",
-     "listen_url": "https://frontlineassemblyband.bandcamp.com/track/justify-my-love-digital-copy-only",
-     "listen_service": "Bandcamp",
-     "listen_title": "Justify My Love (Digital Copy Only)"
-    },
-    {
-     "name": "FOUR COLOR ZACK",
-     "mbid": "4a894792-cdb2-4e79-8300-e42b752c7734"
-    },
-    {
-     "name": "MILES MEDINA"
-    }
-   ],
-   "venue_url": "https://quartyardsd.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-20:milk-bone",
-   "date": "2026-12-20",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "Milk & Bone",
-    "Chloe Saavedra"
-   ],
-   "artists": [
-    {
-     "name": "Milk & Bone",
-     "mbid": "e0b5ecf3-3860-4080-8dc0-165224157c92",
-     "official_url": "http://www.milknbone.com/",
-     "listen_url": "https://milkandbone.bandcamp.com/track/all-for-love",
-     "listen_service": "Bandcamp",
-     "listen_title": "All For Love"
-    },
-    {
-     "name": "Chloe Saavedra",
-     "mbid": "0135d2f8-fb95-403d-a5cb-66a50865140d",
-     "listen_url": "https://open.spotify.com/artist/1XTUskgTkqfmBtc054iA98",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-20:echo-solstice",
-   "date": "2026-12-20",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Echo Solstice",
-    "Windsprints",
-    "Fox Michaels"
-   ],
-   "artists": [
-    {
-     "name": "Echo Solstice"
-    },
-    {
-     "name": "Windsprints"
-    },
-    {
-     "name": "Fox Michaels"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-20:authority-zero",
-   "date": "2026-12-20",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "Authority Zero",
-    "Mercy Music"
-   ],
-   "artists": [
-    {
-     "name": "Authority Zero",
-     "mbid": "d17dbc4c-7cd4-4a81-83cc-f49f786455f9",
-     "official_url": "https://authorityzero.com/",
-     "listen_url": "https://open.spotify.com/artist/5CHcX5KtuSz5uo1p5fM3sz",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Mercy Music",
-     "mbid": "858ca55a-a0c7-4111-9895-b34bbe28db43",
-     "official_url": "http://www.mercymusicforyou.com/",
-     "listen_url": "https://mercymusic.bandcamp.com/track/desperate",
-     "listen_service": "Bandcamp",
-     "listen_title": "Desperate"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-tower-bar:2026-12-20:sd-soul-soul-club-dj-shades-of-sorrow-djs",
-   "date": "2026-12-20",
-   "venue": "The Tower Bar",
-   "city": "San Diego",
-   "performers": [
-    "SD Soul Soul Club - DJ SHADES OF SORROW DJS",
-    "YAYA BYRD",
-    "OLD MAN JOHNSON",
-    "DXS",
-    "CHARMING SUEDEHEAD",
-    "STACK-ALY"
-   ],
-   "artists": [
-    {
-     "name": "SD Soul Soul Club - DJ SHADES OF SORROW DJS"
-    },
-    {
-     "name": "YAYA BYRD"
-    },
-    {
-     "name": "OLD MAN JOHNSON"
-    },
-    {
-     "name": "DXS",
-     "mbid": "276575dc-4d69-4c0a-bdaf-86ff277ca2f5"
-    },
-    {
-     "name": "CHARMING SUEDEHEAD"
-    },
-    {
-     "name": "STACK-ALY"
-    }
-   ],
-   "venue_url": "https://www.thetowerbar.com/"
-  },
-  {
-   "id": "viejas-arena:2026-12-20:pentatonix",
-   "date": "2026-12-20",
-   "venue": "Viejas Arena",
-   "city": "San Diego",
-   "performers": [
-    "Pentatonix"
-   ],
-   "artists": [
-    {
-     "name": "Pentatonix",
-     "mbid": "79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
-     "official_url": "http://ptxofficial.com/",
-     "listen_url": "https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://as.sdsu.edu/viejas_arena/"
-  },
-  {
-   "id": "whistle-stop:2026-12-20:seby-the-graff-cats-christmas-show",
-   "date": "2026-12-20",
-   "venue": "Whistle Stop",
-   "city": "San Diego",
-   "performers": [
-    "Seby & The Graff Cats Christmas Show"
-   ],
-   "artists": [
-    {
-     "name": "Seby & The Graff Cats Christmas Show"
-    }
-   ],
-   "venue_url": "https://whistlestopbar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-21:nancarrow",
    "date": "2026-12-21",
@@ -491,7 +281,9 @@
      "listen_title": "Power of the 45"
     },
     {
-     "name": "James Intveld"
+     "name": "James Intveld",
+     "mbid": "14dc5e33-d1d3-44f0-b2fa-163a42a0acdd",
+     "official_url": "http://www.jamesintveld.com/"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -1667,7 +1459,8 @@
      "mbid": "90d3eb73-7543-4f19-8b81-ecc405ef6c31"
     },
     {
-     "name": "Brainwash*"
+     "name": "Brainwash*",
+     "mbid": "d8f742ed-8c25-4808-9c7a-891475f73344"
     }
    ],
    "venue_url": "https://thebansheebar.com/"
@@ -1709,24 +1502,33 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
-   "id": "music-box:2027-01-07:band-argument",
+   "id": "music-box:2027-01-07:the-band-cope",
    "date": "2027-01-07",
    "venue": "Music Box",
    "city": "San Diego",
    "performers": [
-    "Band Argument",
+    "The Band Cope",
     "Blair Gun",
-    "The Band Cope"
+    "Band Argument"
    ],
    "artists": [
     {
-     "name": "Band Argument"
+     "name": "The Band Cope",
+     "official_url": "https://musicboxsd.com/event/14445894/band-argument-blair-gun-the-band-cope/",
+     "listen_url": "https://www.the-band-cope.com/",
+     "listen_service": "music player"
     },
     {
-     "name": "Blair Gun"
+     "name": "Blair Gun",
+     "official_url": "https://musicboxsd.com/event/14445894/band-argument-blair-gun-the-band-cope/",
+     "listen_url": "https://blairgun.bandcamp.com/",
+     "listen_service": "Bandcamp"
     },
     {
-     "name": "The Band Cope"
+     "name": "Band Argument",
+     "official_url": "https://musicboxsd.com/event/14445894/band-argument-blair-gun-the-band-cope/",
+     "listen_url": "https://bandargument.bandcamp.com/album/if-the-accident-will",
+     "listen_service": "Bandcamp"
     }
    ],
    "manual": true,
@@ -13593,6 +13395,80 @@
     },
     {
      "name": "Brighton Street Bullies"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-12-09:vinyl-wednesday",
+   "date": "2027-12-09",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vinyl Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Vinyl Wednesday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-12-10:feliz-navidead",
+   "date": "2027-12-10",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Feliz Navidead"
+   ],
+   "artists": [
+    {
+     "name": "Feliz Navidead"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-12-11:oasiz",
+   "date": "2027-12-11",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Oasiz",
+    "Pants",
+    "Stones N' Roses"
+   ],
+   "artists": [
+    {
+     "name": "Oasiz",
+     "mbid": "b8fa1d05-aa8e-4271-8132-c84a3dac10d1",
+     "official_url": "https://tributeactsmanagement.com/artists/oasiz/"
+    },
+    {
+     "name": "Pants",
+     "mbid": "4e40b975-270b-4f97-b295-8db157f06a77",
+     "official_url": "http://www.stonesthrow.com/jamespants",
+     "listen_url": "https://open.spotify.com/artist/4EtL7r3oJtiNsgpgbvlHcO",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Stones N' Roses"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-12-12:cumbia-kult",
+   "date": "2027-12-12",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Cumbia Kult"
+   ],
+   "artists": [
+    {
+     "name": "Cumbia Kult"
     }
    ],
    "venue_url": "https://www.kensingtonclub1935.com/"

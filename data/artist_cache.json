@@ -319920,9 +319920,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Brainwash*\\\"\"}": {
-      "fetched_at": "2026-11-08T10:37:22.156038+00:00",
+      "fetched_at": "2026-12-21T10:57:15.931490+00:00",
       "data": {
-        "created": "2026-11-08T10:37:40.945Z",
+        "created": "2026-12-21T10:57:27.568Z",
         "count": 24,
         "offset": 0,
         "artists": [
@@ -320130,101 +320130,101 @@
       }
     },
     "/artist/d8f742ed-8c25-4808-9c7a-891475f73344?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-08T10:37:22.156038+00:00",
+      "fetched_at": "2026-12-21T10:57:15.931490+00:00",
       "data": {
-        "country": null,
         "isnis": [],
+        "country": null,
+        "disambiguation": "Goa / Psy-trance artist",
+        "gender": null,
+        "end-area": null,
+        "ipis": [],
+        "begin-area": null,
+        "type": null,
+        "area": null,
+        "type-id": null,
         "life-span": {
-          "ended": false,
+          "end": null,
           "begin": null,
-          "end": null
+          "ended": false
         },
         "name": "Brainwash",
-        "gender": null,
-        "begin-area": null,
-        "sort-name": "Brainwash",
-        "type": null,
         "id": "d8f742ed-8c25-4808-9c7a-891475f73344",
-        "ipis": [],
+        "sort-name": "Brainwash",
         "gender-id": null,
-        "end-area": null,
-        "disambiguation": "Goa / Psy-trance artist",
         "relations": [
           {
-            "type": "discogs",
-            "attribute-ids": {},
             "begin": null,
-            "attribute-values": {},
+            "type": "discogs",
             "attributes": [],
-            "ended": false,
-            "target-type": "url",
-            "direction": "forward",
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
             "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "",
+            "end": null,
             "url": {
-              "resource": "https://www.discogs.com/artist/628415",
-              "id": "669652b2-4959-4c81-addb-20812579f8d9"
-            }
+              "id": "669652b2-4959-4c81-addb-20812579f8d9",
+              "resource": "https://www.discogs.com/artist/628415"
+            },
+            "target-credit": "",
+            "attribute-ids": {},
+            "ended": false
           },
           {
+            "type": "myspace",
+            "attributes": [],
+            "begin": null,
             "url": {
               "resource": "https://myspace.com/mybrainwashspace",
               "id": "a174ecf1-f0ed-4ffa-ab9b-710526ed7792"
             },
-            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
-            "target-credit": "",
-            "source-credit": "",
             "end": null,
-            "direction": "forward",
-            "ended": false,
-            "target-type": "url",
-            "attribute-values": {},
-            "attributes": [],
+            "source-credit": "",
             "attribute-ids": {},
-            "begin": null,
-            "type": "myspace"
+            "ended": false,
+            "target-credit": "",
+            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward"
           },
           {
+            "target-credit": "",
             "ended": false,
-            "target-type": "url",
-            "direction": "forward",
             "attribute-ids": {},
-            "begin": null,
+            "source-credit": "",
+            "end": null,
+            "url": {
+              "id": "45f8507d-a0d2-4db1-9a28-4eb93603e68b",
+              "resource": "https://www.facebook.com/brainwash.marco"
+            },
+            "direction": "forward",
+            "target-type": "url",
             "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attributes": [],
             "type": "social network",
-            "url": {
-              "resource": "https://www.facebook.com/brainwash.marco",
-              "id": "45f8507d-a0d2-4db1-9a28-4eb93603e68b"
-            },
-            "target-credit": "",
-            "source-credit": "",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "end": null
+            "begin": null
           },
           {
-            "type": "soundcloud",
-            "attribute-ids": {},
-            "begin": null,
             "attribute-values": {},
-            "attributes": [],
-            "ended": false,
             "target-type": "url",
             "direction": "forward",
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
             "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "end": null,
             "url": {
-              "id": "0647c35f-7272-4816-b929-b76246c5f639",
-              "resource": "https://soundcloud.com/marco-brainwash"
-            }
+              "resource": "https://soundcloud.com/marco-brainwash",
+              "id": "0647c35f-7272-4816-b929-b76246c5f639"
+            },
+            "source-credit": "",
+            "begin": null,
+            "attributes": [],
+            "type": "soundcloud"
           }
-        ],
-        "type-id": null,
-        "area": null
+        ]
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Bad Marriage\\\"\"}": {
@@ -442075,9 +442075,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"James Intveld\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T10:57:15.931490+00:00",
       "data": {
-        "created": "2026-11-20T11:58:14.370Z",
+        "created": "2026-12-21T10:57:16.354Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -442129,192 +442129,192 @@
       }
     },
     "/artist/14dc5e33-d1d3-44f0-b2fa-163a42a0acdd?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T10:57:15.931490+00:00",
       "data": {
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "isnis": [],
-        "sort-name": "Intveld, James",
-        "id": "14dc5e33-d1d3-44f0-b2fa-163a42a0acdd",
+        "disambiguation": "",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "area": {
+          "type-id": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type": null,
+          "name": "United States",
           "iso-3166-1-codes": [
             "US"
           ],
-          "type": null,
-          "name": "United States",
-          "sort-name": "United States",
           "disambiguation": "",
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "type-id": null
+          "sort-name": "United States"
         },
-        "gender": "Male",
-        "disambiguation": "",
+        "sort-name": "Intveld, James",
+        "id": "14dc5e33-d1d3-44f0-b2fa-163a42a0acdd",
+        "end-area": null,
+        "isnis": [],
         "country": "US",
-        "ipis": [
-          "00130443027"
-        ],
-        "name": "James Intveld",
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
-        "type": "Person",
         "life-span": {
-          "begin": "1959",
           "end": null,
-          "ended": false
+          "ended": false,
+          "begin": "1959"
         },
-        "begin-area": {
-          "name": "Venlo",
-          "type": null,
-          "sort-name": "Venlo",
-          "id": "6e48ed63-326d-4546-ab95-d16332390a9a",
-          "disambiguation": "",
-          "type-id": null
-        },
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
         "relations": [
           {
-            "ended": false,
-            "source-credit": "",
-            "begin": null,
             "target-type": "url",
-            "type": "allmusic",
-            "target-credit": "",
+            "begin": null,
             "url": {
               "resource": "https://www.allmusic.com/artist/mn0000122939",
               "id": "52553be1-f252-4ccd-afff-935321cd0812"
             },
-            "attribute-ids": {},
-            "direction": "forward",
-            "attributes": [],
-            "end": null,
             "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "attribute-values": {}
+            "type": "allmusic",
+            "attributes": [],
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward"
           },
           {
+            "direction": "forward",
             "source-credit": "",
-            "begin": null,
-            "ended": false,
+            "target-credit": "",
             "type": "biography",
-            "target-type": "url",
+            "attributes": [],
+            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
             "url": {
-              "id": "81b1b10d-397e-428b-aead-f145d3adf4a8",
-              "resource": "http://www.rockabilly.nl/references/messages/james_intveld.htm"
+              "resource": "http://www.rockabilly.nl/references/messages/james_intveld.htm",
+              "id": "81b1b10d-397e-428b-aead-f145d3adf4a8"
             },
+            "begin": null,
+            "target-type": "url",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "direction": "forward",
+            "source-credit": "",
             "target-credit": "",
             "attribute-ids": {},
-            "direction": "forward",
-            "attributes": [],
+            "attribute-values": {},
             "end": null,
-            "type-id": "78f75830-94e1-4138-8f8a-643e3bb21ce5",
-            "attribute-values": {}
-          },
-          {
-            "target-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
             "url": {
               "id": "f4a67a99-3a0a-4b70-b043-b270620a5db9",
               "resource": "https://www.discogs.com/artist/415014"
             },
-            "type": "discogs",
-            "target-type": "url",
-            "source-credit": "",
-            "begin": null,
-            "ended": false,
             "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
-            "end": null,
             "attributes": [],
-            "attribute-ids": {},
-            "direction": "forward"
+            "type": "discogs"
           },
           {
-            "type": "IMDb",
-            "target-type": "url",
+            "direction": "forward",
             "source-credit": "",
-            "begin": null,
+            "target-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
             "ended": false,
+            "end": null,
+            "begin": null,
+            "target-type": "url",
+            "type": "IMDb",
+            "attributes": [],
             "url": {
               "resource": "https://www.imdb.com/name/nm0409454/",
               "id": "0d77b13b-4e3e-46df-8012-4d139d7a89c0"
             },
-            "target-credit": "",
-            "attributes": [],
-            "attribute-ids": {},
-            "direction": "forward",
-            "attribute-values": {},
-            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
-            "end": null
+            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c"
           },
           {
+            "direction": "forward",
             "target-credit": "",
+            "source-credit": "",
+            "type": "last.fm",
+            "attributes": [],
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
             "url": {
               "id": "8e19ada5-5768-4aeb-b662-dceef3d2349c",
               "resource": "https://www.last.fm/music/James%20Intveld"
             },
             "begin": null,
-            "source-credit": "",
-            "ended": false,
-            "type": "last.fm",
             "target-type": "url",
+            "ended": false,
             "end": null,
             "attribute-values": {},
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "direction": "forward",
-            "attribute-ids": {},
-            "attributes": []
-          },
-          {
-            "attributes": [],
-            "attribute-ids": {},
-            "direction": "forward",
-            "attribute-values": {},
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "end": null,
-            "type": "official homepage",
-            "target-type": "url",
-            "source-credit": "",
-            "begin": null,
-            "ended": false,
-            "url": {
-              "id": "85b472a0-cb44-4e30-897c-18adbcf412e7",
-              "resource": "http://www.jamesintveld.com/"
-            },
-            "target-credit": ""
-          },
-          {
-            "target-credit": "",
-            "url": {
-              "resource": "https://rateyourmusic.com/artist/james_intveld",
-              "id": "7bce90d7-57da-4903-9913-319fdea22ff0"
-            },
-            "type": "other databases",
-            "target-type": "url",
-            "begin": null,
-            "source-credit": "",
-            "ended": false,
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "end": null,
-            "attributes": [],
-            "direction": "forward",
             "attribute-ids": {}
           },
           {
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "type": "official homepage",
+            "attributes": [],
+            "url": {
+              "resource": "http://www.jamesintveld.com/",
+              "id": "85b472a0-cb44-4e30-897c-18adbcf412e7"
+            },
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "begin": null,
+            "target-type": "url"
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "url": {
+              "id": "7bce90d7-57da-4903-9913-319fdea22ff0",
+              "resource": "https://rateyourmusic.com/artist/james_intveld"
+            },
+            "type": "other databases",
+            "attributes": [],
+            "target-type": "url",
+            "begin": null,
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "begin": null,
             "target-type": "url",
             "type": "wikidata",
-            "ended": false,
-            "begin": null,
-            "source-credit": "",
-            "url": {
-              "resource": "https://www.wikidata.org/wiki/Q5823787",
-              "id": "d6d5e7ec-4240-49bf-8a2e-9965ba9a97a8"
-            },
-            "target-credit": "",
             "attributes": [],
-            "direction": "forward",
-            "attribute-ids": {},
+            "url": {
+              "id": "d6d5e7ec-4240-49bf-8a2e-9965ba9a97a8",
+              "resource": "https://www.wikidata.org/wiki/Q5823787"
+            },
             "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "attribute-values": {},
-            "end": null
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
           }
         ],
-        "end-area": null
+        "gender": "Male",
+        "ipis": [
+          "00130443027"
+        ],
+        "name": "James Intveld",
+        "begin-area": {
+          "type": null,
+          "type-id": null,
+          "id": "6e48ed63-326d-4546-ab95-d16332390a9a",
+          "name": "Venlo",
+          "disambiguation": "",
+          "sort-name": "Venlo"
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Fan Halen\\\"\"}": {
