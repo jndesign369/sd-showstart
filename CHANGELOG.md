@@ -4,6 +4,15 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.9 (2026-12-20)
+
+- The Manage page now shows a status for every show you added: Not saved,
+  Saving, Saved and publishing, Live on site, or Save failed. Statuses come
+  from comparing `manual.json` and `shows.json` on the live site.
+- Adding a show confirms the date, venue, and bands and says it still needs
+  saving. After saving, the page checks the live files every 15 seconds and
+  reports when the shows appear on the site.
+
 ## v0.4.8 (2026-12-20)
 
 - Add a Manage page (`manage.html`) listing every band with its website and

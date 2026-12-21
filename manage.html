@@ -21,6 +21,11 @@
   .status.err { color: #e05050; }
   .changed input.chg { border-color: var(--accent); }
   td input { width: 100%; }
+  .st { font-size: 0.72rem; font-weight: 600; border-radius: 3px; padding: 1px 6px; white-space: nowrap; }
+  .st-wait { background: #3a3a3a; color: #ddd; }
+  .st-mid { background: #6a4b00; color: #ffe6a0; }
+  .st-live { background: #14532d; color: #b9f6c8; }
+  .st-err { background: #6b1d1d; color: #ffc9c9; }
   .tag { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; margin-left: 4px; }
   #d-rows td:first-child, #m-rows td:first-child { white-space: nowrap; }
   @media (max-width: 640px) { .band-row { grid-template-columns: 1fr; } }
@@ -50,10 +55,11 @@
   <section class="panel">
     <h2>Shows you added</h2>
     <div class="table-wrap"><table aria-label="Manual shows">
-      <thead><tr><th>Date</th><th>Bands</th><th>Venue</th><th></th></tr></thead>
+      <thead><tr><th>Date</th><th>Bands</th><th>Venue</th><th>Status</th><th></th></tr></thead>
       <tbody id="m-rows"></tbody>
     </table></div>
     <p class="empty" id="m-empty" hidden>No manual shows yet.</p>
+    <p class="status" id="m-sum"></p>
   </section>
 
   <section class="panel">
@@ -132,6 +138,45 @@
     if (info.date && (!b.next || info.date < b.next.date)) b.next = info;
   }
 
+  var BADGE = {
+    unsaved: '<span class="st st-wait">Not saved</span>',
+    saving: '<span class="st st-wait">Saving...</span>',
+    saved: '<span class="st st-mid">Saved, publishing</span>',
+    live: '<span class="st st-live">Live on site</span>',
+    error: '<span class="st st-err">Save failed</span>'
+  };
+
+  function sk(s) {
+    var names = s.bands ? s.bands.map(function (b) { return b.name; }) : (s.performers || []);
+    return s.date + "|" + k(s.venue) + "|" + names.map(k).join(",");
+  }
+
+  function pretty(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+  }
+
+  // Compare the live files with what this page has, so every show can show
+  // whether it is only in the browser, saved to GitHub, or published.
+  function refreshStatuses() {
+    function get(f) {
+      return fetch(f + "?_=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+    }
+    return Promise.all([get("manual.json"), get("shows.json")]).then(function (res) {
+      var saved = {}, live = {};
+      ((res[0] || {}).shows || []).forEach(function (s) { saved[sk(s)] = 1; });
+      ((res[1] || {}).shows || []).forEach(function (s) { if (s.manual) live[sk(s)] = 1; });
+      manual.shows.forEach(function (s) {
+        if (live[sk(s)]) s._status = "live";
+        else if (saved[sk(s)]) s._status = "saved";
+        else if (s._status !== "saving") s._status = "unsaved";
+      });
+      renderManual();
+      return { saved: saved, live: live };
+    });
+  }
+
   function dupsOf(m) {
     return theirs.filter(function (t) { return t.date === m.date && k(t.venue) === k(m.venue); });
   }
@@ -159,11 +204,16 @@
   function renderManual() {
     renderDups();
     var rows = manual.shows.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    var live = manual.shows.filter(function (s) { return s._status === "live"; }).length;
+    $("m-sum").textContent = !manual.shows.length ? "" :
+      live === manual.shows.length ? "All " + live + " of your shows are live on the site." :
+      live + " of " + manual.shows.length + " live on the site; the rest still need saving or publishing.";
     $("m-rows").innerHTML = rows.map(function (s) {
       var i = manual.shows.indexOf(s);
       return '<tr><td data-label="Date">' + esc(s.date) + (s.date < today() ? ' <span class="tag">past</span>' : "") +
         (dupsOf(s).length ? ' <span class="tag">replaces ConcertsSD</span>' : "") + '</td><td data-label="Bands">' +
         s.bands.map(function (b) { return esc(b.name); }).join(", ") + '</td><td data-label="Venue">' + esc(s.venue) +
+        '</td><td data-label="Status">' + (BADGE[s._status] || BADGE.unsaved) +
         '</td><td data-label=""><button type="button" data-i="' + i + '">Remove</button></td></tr>';
     }).join("");
     $("m-empty").hidden = rows.length !== 0;
@@ -217,14 +267,42 @@
     });
     if (!date || !venue || !list.length) return msg("s-msg", "Date, venue, and at least one band are needed.", true);
     if (bad) return msg("s-msg", "Links must be full web addresses starting with https://", true);
-    manual.shows.push({ date: date, venue: venue, city: city, bands: list });
+    manual.shows.push({ date: date, venue: venue, city: city, bands: list, _status: "saved" });
+    // "saving" keeps the row honest until the live files are checked again.
     list.forEach(function (b) { addBand(b.name, { official_url: b.official_url, listen_url: b.listen_url, date: date, venue: venue }); });
     $("s-bands").innerHTML = ""; bandRow(); $("s-venue").value = "";
-    msg("s-msg", "Added. Save to publish it.");
+    manual.shows[manual.shows.length - 1]._status = "unsaved";
+    msg("s-msg", "Added " + list.map(function (b) { return b.name; }).join(", ") + " on " +
+      pretty(date) + " at " + venue + ". Not saved yet: click Save to site to publish.");
     renderManual(); renderBands(); markDirty();
   };
 
-  function text() { return JSON.stringify(manual, null, 1) + "\n"; }
+  function text() {
+    // Underscore fields are page-only status, never written to manual.json.
+    return JSON.stringify(manual, function (key, v) {
+      return key.charAt(0) === "_" ? undefined : v;
+    }, 1) + "\n";
+  }
+
+  var pollTimer = null;
+  function watchPublish() {
+    var tries = 0;
+    clearTimeout(pollTimer);
+    function tick() {
+      refreshStatuses().then(function () {
+        var left = manual.shows.filter(function (s) { return s._status !== "live"; }).length;
+        if (!left) { msg("save-msg", "Saved and live on the site now."); return; }
+        if (++tries > 20) {
+          msg("save-msg", "Saved to GitHub. Publishing is still running, so check the site in a few minutes.");
+          return;
+        }
+        msg("save-msg", "Saved. Publishing " + left + " show" + (left === 1 ? "" : "s") +
+          " to the site; this page updates itself when it's done.");
+        pollTimer = setTimeout(tick, 15000);
+      });
+    }
+    tick();
+  }
   function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
 
   $("dl").onclick = function () {
@@ -249,8 +327,16 @@
           message: "Update manual shows and band links", content: b64(text()), sha: cur.sha, branch: "main" }) });
       })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-      .then(function () { dirty = false; msg("save-msg", "Saved. The site updates in a few minutes."); })
+      .then(function () {
+        dirty = false;
+        manual.shows.forEach(function (s) { if (s._status !== "live") s._status = "saving"; });
+        renderManual();
+        msg("save-msg", "Saved to GitHub. Wait for the site to publish...");
+        watchPublish();
+      })
       .catch(function (code) {
+        manual.shows.forEach(function (s) { if (s._status === "saving") s._status = "error"; });
+        renderManual();
         msg("save-msg", "Save failed (" + code + "). " + (code === 401 || code === 403 || code === 404
           ? "Check that the token has Contents write access to sd-showstart." : "Try again or download the file."), true);
       });
@@ -281,6 +367,7 @@
     });
     $("venues").innerHTML = Object.keys(venues).sort().map(function (v) { return '<option value="' + esc(v) + '">'; }).join("");
     bandRow(); renderManual(); renderBands();
+    refreshStatuses();  // show which entries are already live
   }).catch(function () { msg("s-msg", "Could not load shows.json.", true); });
   $("b-q").addEventListener("input", renderBands);
 })();
