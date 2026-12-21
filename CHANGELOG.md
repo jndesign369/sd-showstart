@@ -12,6 +12,8 @@ previously unnumbered kit; no historical version numbers have been invented.
 - Adding a show confirms the date, venue, and bands and says it still needs
   saving. After saving, the page checks the live files every 15 seconds and
   reports when the shows appear on the site.
+- Flag shows with a date in the past: they are never published, so the page
+  says so instead of showing them as saved, and adding one is refused.
 
 ## v0.4.8 (2026-12-20)
 

@@ -143,6 +143,7 @@
     saving: '<span class="st st-wait">Saving...</span>',
     saved: '<span class="st st-mid">Saved, publishing</span>',
     live: '<span class="st st-live">Live on site</span>',
+    past: '<span class="st st-err">Past date, not published</span>',
     error: '<span class="st st-err">Save failed</span>'
   };
 
@@ -169,6 +170,7 @@
       ((res[1] || {}).shows || []).forEach(function (s) { if (s.manual) live[sk(s)] = 1; });
       manual.shows.forEach(function (s) {
         if (live[sk(s)]) s._status = "live";
+        else if (s.date < today()) s._status = "past";  // the build skips past dates
         else if (saved[sk(s)]) s._status = "saved";
         else if (s._status !== "saving") s._status = "unsaved";
       });
@@ -205,9 +207,11 @@
     renderDups();
     var rows = manual.shows.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
     var live = manual.shows.filter(function (s) { return s._status === "live"; }).length;
+    var past = manual.shows.filter(function (s) { return s._status === "past"; }).length;
     $("m-sum").textContent = !manual.shows.length ? "" :
       live === manual.shows.length ? "All " + live + " of your shows are live on the site." :
-      live + " of " + manual.shows.length + " live on the site; the rest still need saving or publishing.";
+      live + " of " + manual.shows.length + " live on the site; the rest still need saving or publishing." +
+      (past ? " " + past + " has a date in the past, so it won't be published." : "");
     $("m-rows").innerHTML = rows.map(function (s) {
       var i = manual.shows.indexOf(s);
       return '<tr><td data-label="Date">' + esc(s.date) + (s.date < today() ? ' <span class="tag">past</span>' : "") +
@@ -266,6 +270,7 @@
       if (b.name) list.push(b);
     });
     if (!date || !venue || !list.length) return msg("s-msg", "Date, venue, and at least one band are needed.", true);
+    if (date < today()) return msg("s-msg", "That date has already passed (" + pretty(date) + "), so it can't be published. Check the year.", true);
     if (bad) return msg("s-msg", "Links must be full web addresses starting with https://", true);
     manual.shows.push({ date: date, venue: venue, city: city, bands: list, _status: "saved" });
     // "saving" keeps the row honest until the live files are checked again.
@@ -290,8 +295,13 @@
     clearTimeout(pollTimer);
     function tick() {
       refreshStatuses().then(function () {
-        var left = manual.shows.filter(function (s) { return s._status !== "live"; }).length;
-        if (!left) { msg("save-msg", "Saved and live on the site now."); return; }
+        var left = manual.shows.filter(function (s) { return s._status !== "live" && s._status !== "past"; }).length;
+        if (!left) {
+          var skipped = manual.shows.filter(function (s) { return s._status === "past"; }).length;
+          msg("save-msg", "Saved and live on the site now." + (skipped
+            ? " " + skipped + " show has a past date and was not published." : ""));
+          return;
+        }
         if (++tries > 20) {
           msg("save-msg", "Saved to GitHub. Publishing is still running, so check the site in a few minutes.");
           return;
