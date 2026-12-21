@@ -144237,9 +144237,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Signal For Pilot\\\"\"}": {
-      "fetched_at": "2026-11-05T03:15:39.978940+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-05T03:24:37.881Z",
+        "created": "2026-12-21T22:44:39.091Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -356146,9 +356146,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Swirlies\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-09T11:55:13.855Z",
+        "created": "2026-12-21T22:41:23.251Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -356230,250 +356230,250 @@
       }
     },
     "/artist/4ec4a033-ba44-41ca-8e09-3bf94fc08523?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "begin-area": {
-          "type": null,
-          "sort-name": "Boston",
-          "id": "e331bfdf-b908-429c-a79b-710cf9c06abb",
-          "name": "Boston",
-          "type-id": null,
-          "disambiguation": ""
-        },
-        "id": "4ec4a033-ba44-41ca-8e09-3bf94fc08523",
-        "life-span": {
-          "end": null,
-          "begin": "1990",
-          "ended": false
-        },
+        "isnis": [],
         "country": "US",
+        "disambiguation": "",
+        "end-area": null,
+        "gender": null,
+        "ipis": [],
+        "type": "Group",
+        "begin-area": {
+          "type-id": null,
+          "disambiguation": "",
+          "name": "Boston",
+          "id": "e331bfdf-b908-429c-a79b-710cf9c06abb",
+          "sort-name": "Boston",
+          "type": null
+        },
+        "area": {
+          "type-id": null,
+          "name": "United States",
+          "disambiguation": "",
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "type": null,
+          "sort-name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98"
+        },
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "life-span": {
+          "begin": "1990",
+          "ended": false,
+          "end": null
+        },
         "name": "Swirlies",
+        "sort-name": "Swirlies",
+        "id": "4ec4a033-ba44-41ca-8e09-3bf94fc08523",
+        "gender-id": null,
         "relations": [
           {
-            "attribute-values": {},
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "target-type": "url",
-            "attribute-ids": {},
+            "type": "allmusic",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "end": null,
             "url": {
               "resource": "https://www.allmusic.com/artist/mn0000049017",
               "id": "20ca829f-037a-4873-85af-8bf2f7831583"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
             "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "allmusic"
+            "attribute-ids": {},
+            "ended": false,
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url"
           },
           {
-            "type": "bandcamp",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
             "direction": "forward",
-            "begin": null,
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": "",
             "ended": false,
+            "attribute-ids": {},
+            "source-credit": "",
+            "end": null,
             "url": {
               "id": "a7b5815a-fb22-45e6-9092-37cfbb86fbdd",
               "resource": "https://swirlies.bandcamp.com/"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "attribute-values": {}
+            "begin": null,
+            "attributes": [],
+            "type": "bandcamp"
           },
           {
             "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "type": "discogs",
+            "attribute-ids": {},
             "ended": false,
-            "begin": null,
-            "direction": "forward",
             "source-credit": "",
             "url": {
               "resource": "https://www.discogs.com/artist/136975",
               "id": "9dd9802f-a234-4fb3-afe6-6347fb002935"
             },
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "end": null,
+            "direction": "forward",
             "attribute-values": {},
             "target-type": "url",
-            "attribute-ids": {}
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "attributes": [],
+            "type": "discogs",
+            "begin": null
           },
           {
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "free streaming",
-            "begin": null,
             "ended": false,
-            "source-credit": "",
-            "direction": "forward",
+            "attribute-ids": {},
+            "target-credit": "",
+            "end": null,
             "url": {
               "resource": "https://open.spotify.com/artist/0Zk7We5BZoDR40himAI86D",
               "id": "93aadcf9-8e6b-4174-a0a2-c887e14fdf38"
             },
+            "source-credit": "",
+            "target-type": "url",
             "attribute-values": {},
+            "direction": "forward",
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attributes": [],
+            "type": "free streaming",
+            "begin": null
+          },
+          {
+            "attributes": [],
+            "type": "free streaming",
+            "begin": null,
+            "target-credit": "",
             "attribute-ids": {},
-            "target-type": "url"
+            "ended": false,
+            "source-credit": "",
+            "url": {
+              "resource": "https://www.deezer.com/artist/299791",
+              "id": "15d5eb64-571e-47f1-b419-b8c786f9d685"
+            },
+            "end": null,
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
           },
           {
             "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "end": null,
+            "type": "last.fm",
             "attributes": [],
-            "target-credit": "",
-            "type": "free streaming",
-            "attribute-values": {},
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-ids": {},
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "direction": "forward",
             "target-type": "url",
-            "url": {
-              "id": "15d5eb64-571e-47f1-b419-b8c786f9d685",
-              "resource": "https://www.deezer.com/artist/299791"
-            }
-          },
-          {
+            "attribute-values": {},
+            "source-credit": "",
+            "end": null,
             "url": {
               "resource": "https://www.last.fm/music/Swirlies",
               "id": "f8207c21-a01e-4afc-980a-4e753224fb6a"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "attribute-values": {},
-            "type": "last.fm",
-            "end": null,
-            "attributes": [],
             "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
+            "ended": false,
+            "attribute-ids": {}
           },
           {
-            "type": "official homepage",
             "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
+            "type": "official homepage",
             "begin": null,
+            "target-credit": "",
+            "attribute-ids": {},
             "ended": false,
+            "source-credit": "",
             "url": {
               "id": "0e807430-4dbf-4c31-a9b6-b40bfe829b33",
               "resource": "http://rcarchives.com/swirlies/"
             },
-            "attribute-ids": {},
-            "target-type": "url",
+            "end": null,
+            "direction": "forward",
             "attribute-values": {},
+            "target-type": "url",
             "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15"
           },
           {
-            "attribute-values": {},
+            "begin": null,
+            "type": "other databases",
+            "attributes": [],
             "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-ids": {},
+            "direction": "forward",
+            "attribute-values": {},
             "target-type": "url",
+            "source-credit": "",
+            "end": null,
             "url": {
               "id": "27cb6fc4-8b38-4848-bc56-84a6064766ec",
               "resource": "https://rateyourmusic.com/artist/swirlies"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "attributes": [],
-            "end": null,
             "target-credit": "",
-            "type": "other databases"
+            "attribute-ids": {},
+            "ended": false
           },
           {
-            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
-            "attribute-values": {},
-            "target-type": "url",
+            "target-credit": "",
+            "ended": false,
             "attribute-ids": {},
+            "source-credit": "",
             "url": {
               "id": "202b239b-fb63-439d-87c9-459cea611c63",
               "resource": "https://www.songkick.com/artists/63472"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
             "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
             "attributes": [],
-            "type": "songkick"
+            "type": "songkick",
+            "begin": null
           },
           {
-            "direction": "forward",
-            "source-credit": "",
-            "ended": false,
             "begin": null,
-            "type": "streaming",
-            "target-credit": "",
             "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
             "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "end": null,
             "url": {
               "id": "690788e8-fd89-4807-b32b-a01459d1c3a6",
               "resource": "https://music.apple.com/us/artist/205714775"
-            }
+            },
+            "source-credit": ""
           },
           {
-            "type": "wikidata",
-            "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
             "ended": false,
-            "url": {
-              "resource": "https://www.wikidata.org/wiki/Q7658814",
-              "id": "212ae4e0-c631-42e3-a8a4-8ebb844d2900"
-            },
             "attribute-ids": {},
+            "target-credit": "",
+            "url": {
+              "id": "212ae4e0-c631-42e3-a8a4-8ebb844d2900",
+              "resource": "https://www.wikidata.org/wiki/Q7658814"
+            },
+            "end": null,
+            "source-credit": "",
             "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
             "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "attribute-values": {}
+            "attributes": [],
+            "type": "wikidata",
+            "begin": null
           }
-        ],
-        "disambiguation": "",
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "gender-id": null,
-        "area": {
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "sort-name": "United States",
-          "type": null,
-          "disambiguation": "",
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "type-id": null,
-          "name": "United States"
-        },
-        "type": "Group",
-        "sort-name": "Swirlies",
-        "isnis": [],
-        "gender": null,
-        "ipis": [],
-        "end-area": null
+        ]
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Seko\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-09T11:55:16.193Z",
+        "created": "2026-12-21T22:41:40.276Z",
         "count": 11,
         "offset": 0,
         "artists": [
@@ -356550,7 +356550,7 @@
             "id": "212493de-b7a5-41b2-ab00-86757fe46b3c",
             "type": "Group",
             "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-            "score": 99,
+            "score": 98,
             "name": "A Palo Seko",
             "sort-name": "A Palo Seko",
             "country": "ES",
@@ -356649,80 +356649,80 @@
       }
     },
     "/artist/f3aa1099-0cab-4f73-8504-270a34e554a8?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "type-id": null,
+        "begin-area": null,
         "relations": [
           {
-            "url": {
-              "resource": "https://sekotastic.bandcamp.com/",
-              "id": "36147bc8-526d-475b-969f-c323d49386f8"
-            },
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
             "attributes": [],
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-type": "url",
+            "ended": false,
             "end": null,
             "direction": "forward",
-            "ended": false,
-            "attribute-values": {},
-            "source-credit": "",
-            "type": "bandcamp",
-            "target-credit": "",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
             "attribute-ids": {},
-            "begin": null,
-            "target-type": "url"
+            "type": "bandcamp",
+            "source-credit": "",
+            "url": {
+              "id": "36147bc8-526d-475b-969f-c323d49386f8",
+              "resource": "https://sekotastic.bandcamp.com/"
+            }
           },
           {
-            "url": {
-              "resource": "https://open.spotify.com/artist/5ExPDJ7ouyX5oURLZ7VcAh",
-              "id": "a892c612-08b9-44c1-9a11-d6a5028d8cec"
-            },
-            "attributes": [],
-            "type": "free streaming",
-            "source-credit": "",
-            "target-credit": "",
             "attribute-ids": {},
-            "target-type": "url",
-            "begin": null,
-            "end": null,
-            "direction": "forward",
             "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "ended": false,
-            "attribute-values": {}
+            "url": {
+              "id": "a892c612-08b9-44c1-9a11-d6a5028d8cec",
+              "resource": "https://open.spotify.com/artist/5ExPDJ7ouyX5oURLZ7VcAh"
+            },
+            "source-credit": "",
+            "type": "free streaming",
+            "target-type": "url",
+            "attributes": [],
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "direction": "forward",
+            "end": null,
+            "ended": false
           }
         ],
-        "id": "f3aa1099-0cab-4f73-8504-270a34e554a8",
-        "end-area": null,
-        "isnis": [],
-        "gender": null,
-        "disambiguation": "",
-        "country": null,
-        "type": null,
-        "sort-name": "Seko",
-        "ipis": [],
-        "begin-area": null,
+        "area": null,
         "life-span": {
           "begin": null,
-          "ended": false,
-          "end": null
+          "end": null,
+          "ended": false
         },
-        "name": "Seko",
+        "id": "f3aa1099-0cab-4f73-8504-270a34e554a8",
+        "isnis": [],
+        "end-area": null,
+        "country": null,
         "gender-id": null,
-        "area": null
+        "sort-name": "Seko",
+        "gender": null,
+        "name": "Seko",
+        "type": null,
+        "disambiguation": "",
+        "ipis": [],
+        "type-id": null
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Dan Kelly (Fortunate Youth)\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-09T11:55:18.256Z",
+        "created": "2026-12-21T22:41:46.307Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Planet Smashers\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-09T11:55:19.570Z",
+        "created": "2026-12-21T22:41:54.467Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -356806,445 +356806,445 @@
       }
     },
     "/artist/7ade0ac8-bb60-4429-9623-30e2fe515b4d?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "end-area": null,
+        "type": "Group",
         "area": {
           "sort-name": "Montréal",
-          "type": null,
           "id": "c3cc624e-b963-49cf-ad0b-e318cb341963",
-          "name": "Montréal",
+          "type": null,
           "disambiguation": "city",
+          "name": "Montréal",
           "type-id": null
         },
-        "type": "Group",
-        "sort-name": "Planet Smashers, The",
-        "isnis": [],
-        "ipis": [],
+        "begin-area": {
+          "id": "c3cc624e-b963-49cf-ad0b-e318cb341963",
+          "sort-name": "Montréal",
+          "type": null,
+          "disambiguation": "city",
+          "name": "Montréal",
+          "type-id": null
+        },
         "gender": null,
+        "end-area": null,
+        "ipis": [],
+        "disambiguation": "",
         "country": "CA",
+        "isnis": [],
         "relations": [
           {
-            "type": "allmusic",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
             "direction": "forward",
-            "begin": null,
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "target-credit": "",
             "ended": false,
+            "attribute-ids": {},
+            "source-credit": "",
             "url": {
               "id": "da1b713a-5a2e-4e66-ac9a-21e9cf916508",
               "resource": "https://www.allmusic.com/artist/mn0000412517"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "attribute-values": {}
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "allmusic"
           },
           {
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-credit": "",
+            "attribute-ids": {},
+            "ended": false,
+            "source-credit": "",
             "url": {
               "resource": "https://planetsmashers.bandcamp.com/",
               "id": "99192f77-ed7e-4bba-9aab-d668d5cbd1bb"
             },
-            "attribute-ids": {},
-            "target-type": "url",
-            "attribute-values": {},
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "type": "bandcamp",
-            "attributes": [],
             "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
             "begin": null,
-            "ended": false
+            "attributes": [],
+            "type": "bandcamp"
           },
           {
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
             "type": "discography page",
             "attributes": [],
+            "begin": null,
+            "source-credit": "",
             "end": null,
-            "target-credit": "",
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
-            "attribute-values": {},
             "url": {
               "resource": "https://www.pirate-punk.net/groupe-musique-punk/?band=The%20Planet%20Smashers",
               "id": "e3cf518e-396b-4ebb-acce-8cea095e7636"
-            }
-          },
-          {
-            "attribute-values": {},
-            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
-            "attribute-ids": {},
-            "target-type": "url",
-            "url": {
-              "resource": "https://www.punk-lyrics.net/band/the-planet-smashers",
-              "id": "c2636423-829c-4b56-b74f-7a9b11c2f4f7"
             },
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
-            "end": null,
-            "attributes": [],
             "target-credit": "",
-            "type": "discography page"
+            "attribute-ids": {},
+            "ended": false,
+            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url"
           },
           {
             "begin": null,
-            "ended": false,
-            "source-credit": "",
-            "direction": "forward",
+            "type": "discography page",
             "attributes": [],
+            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "source-credit": "",
+            "url": {
+              "id": "c2636423-829c-4b56-b74f-7a9b11c2f4f7",
+              "resource": "https://www.punk-lyrics.net/band/the-planet-smashers"
+            },
             "end": null,
             "target-credit": "",
-            "type": "discogs",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
+            "ended": false,
+            "attribute-ids": {}
+          },
+          {
+            "ended": false,
             "attribute-ids": {},
-            "target-type": "url",
+            "target-credit": "",
             "url": {
               "resource": "https://www.discogs.com/artist/542844",
               "id": "3cd9b428-688c-4d79-9d51-4b00e7368ebb"
-            }
-          },
-          {
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
-            "url": {
-              "id": "46fdb423-24b6-466d-a837-324c56b41539",
-              "resource": "https://open.spotify.com/artist/2wYNzTzigUWAeVLaxeRrg3"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "attributes": [],
             "end": null,
-            "type": "free streaming"
-          },
-          {
-            "url": {
-              "id": "0ab4db34-b982-4356-a772-7f929e9401be",
-              "resource": "https://www.deezer.com/artist/105407"
-            },
+            "source-credit": "",
             "target-type": "url",
-            "attribute-ids": {},
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "attribute-values": {},
-            "type": "free streaming",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
             "direction": "forward",
-            "source-credit": "",
-            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "attributes": [],
+            "type": "discogs",
             "begin": null
           },
           {
-            "url": {
-              "resource": "https://www.last.fm/music/The%20Planet%20Smashers",
-              "id": "6f7597b7-3683-420b-b35b-8361c3cc2a26"
-            },
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "attribute-values": {},
+            "direction": "forward",
             "target-type": "url",
+            "attribute-values": {},
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "source-credit": "",
+            "url": {
+              "resource": "https://open.spotify.com/artist/2wYNzTzigUWAeVLaxeRrg3",
+              "id": "46fdb423-24b6-466d-a837-324c56b41539"
+            },
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "free streaming"
+          },
+          {
+            "attributes": [],
+            "type": "free streaming",
+            "begin": null,
+            "ended": false,
             "attribute-ids": {},
             "target-credit": "",
-            "attributes": [],
             "end": null,
+            "url": {
+              "resource": "https://www.deezer.com/artist/105407",
+              "id": "0ab4db34-b982-4356-a772-7f929e9401be"
+            },
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
+          },
+          {
             "type": "last.fm",
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": ""
-          },
-          {
-            "url": {
-              "id": "a13b232f-5c73-45c3-9ca8-0b03a63a8189",
-              "resource": "http://www.planetsmashers.net/"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "attribute-values": {},
-            "type": "official homepage",
-            "end": null,
             "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
             "begin": null,
-            "ended": false
-          },
-          {
-            "url": {
-              "id": "572efbcf-9bd3-4354-a967-f7500d3258d1",
-              "resource": "https://rateyourmusic.com/artist/the_planet_smashers"
-            },
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "type": "other databases",
             "end": null,
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
-          },
-          {
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
-              "id": "1bb7f4f6-435c-4495-99b1-11618548c2dc",
-              "resource": "https://open.qobuz.com/artist/746538"
+              "id": "6f7597b7-3683-420b-b35b-8361c3cc2a26",
+              "resource": "https://www.last.fm/music/The%20Planet%20Smashers"
             },
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
-            "end": null,
-            "attributes": [],
-            "type": "purchase for download"
-          },
-          {
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "purchase for download",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-values": {},
-            "url": {
-              "id": "1d885a81-2350-499a-9ff4-9f2f7b006798",
-              "resource": "https://www.amazon.com/gp/product/B00J2ILOBU"
-            }
-          },
-          {
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "url": {
-              "resource": "https://www.qobuz.com/gb-en/interpreter/the-planet-smashers/746538",
-              "id": "f91ad5f6-0853-4816-80e6-8bcf4d7aad19"
-            },
-            "direction": "forward",
             "source-credit": "",
             "ended": false,
-            "begin": null,
-            "type": "purchase for download",
-            "target-credit": "",
-            "attributes": [],
-            "end": null
-          },
-          {
-            "url": {
-              "id": "ca9577d0-9fdf-403f-ae96-bd4b0ef4ea0e",
-              "resource": "https://www.setlist.fm/setlists/the-planet-smashers-63d68a2f.html"
-            },
             "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
-            "attribute-values": {},
-            "type": "setlistfm",
-            "end": null,
-            "attributes": [],
             "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
-          },
-          {
-            "url": {
-              "resource": "https://www.facebook.com/ThePlanetSmashers",
-              "id": "6bdf494f-476a-4f17-aab5-0489e386f790"
-            },
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attribute-values": {},
-            "attribute-ids": {},
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
             "target-type": "url",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "type": "social network",
-            "begin": null,
-            "ended": false,
-            "source-credit": "",
+            "attribute-values": {},
             "direction": "forward"
           },
           {
-            "ended": false,
-            "begin": null,
-            "direction": "forward",
-            "source-credit": "",
-            "target-credit": "",
             "end": null,
-            "attributes": [],
-            "type": "streaming",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
-            "target-type": "url",
-            "attribute-ids": {},
             "url": {
-              "id": "05f6f5e4-d415-4a1e-8ad9-3521ffa4ee8d",
-              "resource": "https://music.apple.com/gb/artist/21888380"
-            }
-          },
-          {
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
-            "url": {
-              "id": "2a215ed4-dff3-4b85-ac36-6ddad3acf998",
-              "resource": "https://music.apple.com/us/artist/21888380"
+              "resource": "http://www.planetsmashers.net/",
+              "id": "a13b232f-5c73-45c3-9ca8-0b03a63a8189"
             },
             "source-credit": "",
-            "direction": "forward",
-            "begin": null,
             "ended": false,
-            "type": "streaming",
-            "end": null,
+            "attribute-ids": {},
+            "target-credit": "",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "type": "official homepage",
             "attributes": [],
-            "target-credit": ""
+            "begin": null
           },
           {
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/the_planet_smashers",
+              "id": "572efbcf-9bd3-4354-a967-f7500d3258d1"
+            },
+            "source-credit": "",
+            "begin": null,
+            "attributes": [],
+            "type": "other databases"
+          },
+          {
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "end": null,
             "url": {
               "resource": "https://open.qobuz.com/artist/746538",
               "id": "1bb7f4f6-435c-4495-99b1-11618548c2dc"
             },
-            "target-type": "url",
-            "attribute-ids": {},
-            "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "type": "streaming",
-            "target-credit": "",
-            "attributes": [],
-            "end": null,
-            "direction": "forward",
             "source-credit": "",
-            "ended": false,
-            "begin": null
+            "begin": null,
+            "attributes": [],
+            "type": "purchase for download"
           },
           {
-            "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-values": {},
+            "type": "purchase for download",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "end": null,
             "url": {
-              "id": "1d885a81-2350-499a-9ff4-9f2f7b006798",
-              "resource": "https://www.amazon.com/gp/product/B00J2ILOBU"
+              "resource": "https://www.amazon.com/gp/product/B00J2ILOBU",
+              "id": "1d885a81-2350-499a-9ff4-9f2f7b006798"
             },
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "streaming",
-            "end": null,
-            "attributes": [],
-            "target-credit": ""
-          },
-          {
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false,
-            "type": "streaming",
-            "attributes": [],
-            "end": null,
             "target-credit": "",
             "attribute-ids": {},
-            "target-type": "url",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "direction": "forward",
             "attribute-values": {},
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-type": "url"
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "source-credit": "",
+            "end": null,
             "url": {
               "resource": "https://www.qobuz.com/gb-en/interpreter/the-planet-smashers/746538",
               "id": "f91ad5f6-0853-4816-80e6-8bcf4d7aad19"
-            }
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attributes": [],
+            "type": "purchase for download",
+            "begin": null
           },
           {
-            "source-credit": "",
-            "direction": "forward",
+            "attributes": [],
+            "type": "setlistfm",
             "begin": null,
             "ended": false,
-            "type": "wikidata",
-            "attributes": [],
-            "end": null,
-            "target-credit": "",
             "attribute-ids": {},
-            "target-type": "url",
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "attribute-values": {},
+            "target-credit": "",
+            "end": null,
             "url": {
-              "id": "4cf18d90-5463-4586-a23d-d541bfafd832",
-              "resource": "https://www.wikidata.org/wiki/Q1478705"
-            }
+              "id": "ca9577d0-9fdf-403f-ae96-bd4b0ef4ea0e",
+              "resource": "https://www.setlist.fm/setlists/the-planet-smashers-63d68a2f.html"
+            },
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207"
           },
           {
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "source-credit": "",
+            "end": null,
+            "url": {
+              "id": "6bdf494f-476a-4f17-aab5-0489e386f790",
+              "resource": "https://www.facebook.com/ThePlanetSmashers"
+            },
+            "target-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "begin": null,
+            "type": "social network",
+            "attributes": []
+          },
+          {
+            "type": "streaming",
+            "attributes": [],
+            "begin": null,
+            "url": {
+              "resource": "https://music.apple.com/gb/artist/21888380",
+              "id": "05f6f5e4-d415-4a1e-8ad9-3521ffa4ee8d"
+            },
+            "end": null,
+            "source-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward"
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "streaming",
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "url": {
+              "resource": "https://music.apple.com/us/artist/21888380",
+              "id": "2a215ed4-dff3-4b85-ac36-6ddad3acf998"
+            },
+            "source-credit": ""
+          },
+          {
+            "attributes": [],
+            "type": "streaming",
+            "begin": null,
+            "ended": false,
+            "attribute-ids": {},
+            "target-credit": "",
+            "end": null,
+            "url": {
+              "resource": "https://open.qobuz.com/artist/746538",
+              "id": "1bb7f4f6-435c-4495-99b1-11618548c2dc"
+            },
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161"
+          },
+          {
+            "url": {
+              "resource": "https://www.amazon.com/gp/product/B00J2ILOBU",
+              "id": "1d885a81-2350-499a-9ff4-9f2f7b006798"
+            },
+            "end": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "type": "streaming",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "f91ad5f6-0853-4816-80e6-8bcf4d7aad19",
+              "resource": "https://www.qobuz.com/gb-en/interpreter/the-planet-smashers/746538"
+            },
+            "end": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "ended": false,
+            "target-credit": "",
+            "begin": null,
+            "type": "streaming",
+            "attributes": []
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "source-credit": "",
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q1478705",
+              "id": "4cf18d90-5463-4586-a23d-d541bfafd832"
+            },
+            "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "attributes": [],
+            "type": "wikidata",
+            "begin": null
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "source-credit": "",
             "url": {
               "resource": "https://music.youtube.com/channel/UC-fVKlMX1LF2Csm3qp1hyPQ",
               "id": "0325269c-f1c6-4857-aa5a-f0cc8fe77546"
             },
-            "attribute-ids": {},
+            "end": null,
+            "direction": "forward",
             "target-type": "url",
             "attribute-values": {},
             "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
-            "type": "youtube music",
             "attributes": [],
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "direction": "forward",
-            "begin": null,
-            "ended": false
+            "type": "youtube music",
+            "begin": null
           }
         ],
-        "name": "The Planet Smashers",
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
         "gender-id": null,
-        "disambiguation": "",
-        "begin-area": {
-          "name": "Montréal",
-          "type-id": null,
-          "disambiguation": "city",
-          "sort-name": "Montréal",
-          "type": null,
-          "id": "c3cc624e-b963-49cf-ad0b-e318cb341963"
-        },
         "id": "7ade0ac8-bb60-4429-9623-30e2fe515b4d",
+        "sort-name": "Planet Smashers, The",
+        "name": "The Planet Smashers",
         "life-span": {
           "ended": false,
           "begin": "1994",
           "end": null
-        }
+        },
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Venomous Pinks\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-09T11:55:21.667Z",
+        "created": "2026-12-21T22:41:56.248Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -357261,118 +357261,118 @@
       }
     },
     "/artist/f6375b3f-c4f7-46a1-a474-23071e696a3d?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "ipis": [],
-        "gender-id": null,
+        "id": "f6375b3f-c4f7-46a1-a474-23071e696a3d",
+        "country": null,
         "relations": [
           {
-            "type": "discogs",
-            "direction": "forward",
-            "target-type": "url",
-            "ended": false,
-            "attributes": [],
-            "attribute-values": {},
-            "begin": null,
-            "attribute-ids": {},
             "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "source-credit": "",
             "target-credit": "",
-            "end": null,
-            "url": {
-              "id": "ecefc765-4391-4168-952b-ba2ea662ae82",
-              "resource": "https://www.discogs.com/artist/3633096"
-            }
-          },
-          {
-            "type": "free streaming",
-            "ended": false,
-            "target-type": "url",
             "direction": "forward",
-            "attribute-ids": {},
-            "begin": null,
-            "attribute-values": {},
-            "attributes": [],
-            "target-credit": "",
-            "source-credit": "",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "end": null,
-            "url": {
-              "id": "b856f745-43d2-417a-9ef8-60ce63ce11e6",
-              "resource": "https://open.spotify.com/artist/32b9fv7pPBjVrcdGYKQXH8"
-            }
-          },
-          {
             "ended": false,
-            "target-type": "url",
-            "direction": "forward",
-            "attribute-ids": {},
-            "begin": null,
             "attribute-values": {},
-            "attributes": [],
-            "type": "free streaming",
             "url": {
-              "id": "9b98f007-e26c-4db8-96a6-b7374f875cb4",
-              "resource": "https://www.deezer.com/artist/6460879"
+              "resource": "https://www.discogs.com/artist/3633096",
+              "id": "ecefc765-4391-4168-952b-ba2ea662ae82"
             },
-            "target-credit": "",
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": [],
             "source-credit": "",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "end": null
+            "type": "discogs",
+            "begin": null
           },
           {
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "resource": "https://open.spotify.com/artist/32b9fv7pPBjVrcdGYKQXH8",
+              "id": "b856f745-43d2-417a-9ef8-60ce63ce11e6"
+            },
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "source-credit": "",
+            "type": "free streaming",
+            "begin": null,
+            "target-type": "url",
+            "end": null,
+            "attribute-ids": {},
+            "attributes": []
+          },
+          {
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "free streaming",
+            "target-credit": "",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.deezer.com/artist/6460879",
+              "id": "9b98f007-e26c-4db8-96a6-b7374f875cb4"
+            },
+            "direction": "forward",
+            "ended": false
+          },
+          {
+            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "url": {
               "resource": "https://music.apple.com/gb/artist/911930377",
               "id": "900a32dd-098d-46f1-b6cd-c908af3170f5"
             },
-            "end": null,
-            "target-credit": "",
-            "source-credit": "",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "attribute-ids": {},
-            "begin": null,
             "attribute-values": {},
-            "attributes": [],
             "ended": false,
-            "target-type": "url",
             "direction": "forward",
-            "type": "streaming"
+            "attributes": [],
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "type": "streaming",
+            "source-credit": ""
           },
           {
-            "source-credit": "",
-            "target-credit": "",
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
             "end": null,
-            "url": {
-              "id": "9f886be5-4257-4b5f-be4a-f96be619bb5a",
-              "resource": "https://tidal.com/artist/5919188"
-            },
-            "type": "streaming",
             "target-type": "url",
-            "ended": false,
-            "direction": "forward",
-            "begin": null,
             "attribute-ids": {},
             "attributes": [],
-            "attribute-values": {}
+            "source-credit": "",
+            "type": "streaming",
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
+            "url": {
+              "resource": "https://tidal.com/artist/5919188",
+              "id": "9f886be5-4257-4b5f-be4a-f96be619bb5a"
+            }
           }
         ],
-        "end-area": null,
-        "disambiguation": "",
-        "area": null,
+        "gender-id": null,
         "type-id": null,
-        "isnis": [],
-        "country": null,
-        "gender": null,
+        "name": "The Venomous Pinks",
+        "sort-name": "Venomous Pinks, The",
+        "begin-area": null,
+        "ipis": [],
         "life-span": {
           "begin": null,
           "end": null,
           "ended": false
         },
-        "name": "The Venomous Pinks",
-        "id": "f6375b3f-c4f7-46a1-a474-23071e696a3d",
-        "begin-area": null,
-        "sort-name": "Venomous Pinks, The",
+        "gender": null,
+        "end-area": null,
+        "isnis": [],
+        "area": null,
+        "disambiguation": "",
         "type": null
       }
     },
@@ -377723,9 +377723,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"In The End\\\"\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-11T11:16:02.008Z",
+        "created": "2026-12-21T22:42:11.872Z",
         "count": 4,
         "offset": 0,
         "artists": [
@@ -377845,121 +377845,121 @@
       }
     },
     "/artist/06fdc2b2-a621-47d2-9fdf-a247e04c72df?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "type": "Group",
-        "life-span": {
-          "begin": "2018-09",
-          "end": null,
-          "ended": false
-        },
-        "country": "US",
-        "disambiguation": "Linkin Park tribute band",
-        "begin-area": {
-          "type-id": null,
-          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
-          "type": null,
-          "disambiguation": "",
-          "name": "Los Angeles",
-          "sort-name": "Los Angeles"
-        },
-        "gender-id": null,
-        "id": "06fdc2b2-a621-47d2-9fdf-a247e04c72df",
+        "isnis": [],
+        "gender": null,
         "end-area": null,
         "area": {
           "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
-          "type-id": null,
+          "sort-name": "Los Angeles",
           "type": null,
           "disambiguation": "",
-          "name": "Los Angeles",
-          "sort-name": "Los Angeles"
+          "type-id": null,
+          "name": "Los Angeles"
         },
-        "ipis": [],
-        "gender": null,
+        "disambiguation": "Linkin Park tribute band",
+        "type": "Group",
         "name": "In the End",
-        "sort-name": "In the End",
+        "country": "US",
+        "id": "06fdc2b2-a621-47d2-9fdf-a247e04c72df",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "gender-id": null,
         "relations": [
           {
-            "target-credit": "",
+            "type": "official homepage",
+            "source-credit": "",
+            "begin": null,
+            "attribute-ids": {},
+            "target-type": "url",
+            "end": null,
+            "attributes": [],
+            "ended": true,
+            "direction": "forward",
             "url": {
               "resource": "https://www.intheendtribute.com/",
               "id": "a7ecf3f9-9d70-4336-81aa-8d4adad054e3"
             },
-            "direction": "forward",
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "type": "official homepage",
             "attribute-values": {},
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "ended": true,
-            "target-type": "url",
-            "end": null,
-            "source-credit": ""
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "target-credit": ""
           },
           {
-            "url": {
-              "id": "4b90c3c4-c9f5-41fd-aeb8-a8933feffdd9",
-              "resource": "https://www.setlist.fm/setlists/in-the-end-2bf7c8f6.html"
-            },
             "direction": "forward",
-            "type": "setlistfm",
+            "ended": false,
             "attribute-values": {},
+            "url": {
+              "resource": "https://www.setlist.fm/setlists/in-the-end-2bf7c8f6.html",
+              "id": "4b90c3c4-c9f5-41fd-aeb8-a8933feffdd9"
+            },
             "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
             "target-credit": "",
-            "end": null,
             "source-credit": "",
+            "type": "setlistfm",
             "begin": null,
-            "attributes": [],
             "target-type": "url",
-            "ended": false,
-            "attribute-ids": {}
+            "end": null,
+            "attribute-ids": {},
+            "attributes": []
           },
           {
-            "end": null,
-            "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
             "direction": "forward",
+            "ended": false,
+            "attribute-values": {},
             "url": {
               "id": "1f8ff453-db8d-4a38-ac87-1e20d69a0d51",
               "resource": "https://www.instagram.com/intheendband/"
             },
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "source-credit": "",
             "type": "social network",
-            "attribute-values": {},
-            "target-credit": ""
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "attributes": []
           },
           {
+            "attributes": [],
+            "end": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "begin": null,
+            "source-credit": "",
+            "type": "youtube",
+            "target-credit": "",
             "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
             "attribute-values": {},
-            "type": "youtube",
             "url": {
               "id": "072f4c23-6824-4d44-836e-073f594d9d70",
               "resource": "https://www.youtube.com/channel/UClVvO1QPrTrlJWaeqp6MApw/featured"
             },
             "direction": "forward",
-            "target-credit": "",
-            "source-credit": "",
-            "end": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "attributes": [],
-            "begin": null
+            "ended": false
           }
         ],
-        "isnis": []
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "2018-09"
+        },
+        "ipis": [],
+        "sort-name": "In the End",
+        "begin-area": {
+          "name": "Los Angeles",
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+          "type-id": null,
+          "disambiguation": "",
+          "type": null,
+          "sort-name": "Los Angeles"
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Who's Bad\\\"\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-11T11:16:04.422Z",
+        "created": "2026-12-21T22:43:24.164Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -377979,125 +377979,125 @@
       }
     },
     "/artist/35b0e8d6-d8f3-49a0-8597-ad3680364b18?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "id": "35b0e8d6-d8f3-49a0-8597-ad3680364b18",
-        "end-area": null,
-        "area": null,
+        "disambiguation": "",
         "ipis": [],
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
         "gender": null,
         "name": "Who's Bad: The Ultimate Michael Jackson Experience",
+        "gender-id": null,
+        "country": null,
+        "sort-name": "Who's Bad: The Ultimate Michael Jackson Experience",
+        "type": "Group",
+        "id": "35b0e8d6-d8f3-49a0-8597-ad3680364b18",
+        "isnis": [],
+        "end-area": null,
+        "begin-area": null,
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": "2003"
+        },
         "relations": [
           {
-            "attribute-values": {},
-            "type": "bandsintown",
+            "attribute-ids": {},
             "type-id": "ea45ed3d-2d5e-456e-8c32-94b6f51426e2",
             "url": {
               "resource": "https://www.bandsintown.com/a/48742",
               "id": "501bf306-6b1c-4ff5-b434-96abb86b9637"
             },
-            "direction": "forward",
-            "target-credit": "",
             "source-credit": "",
-            "end": null,
-            "ended": false,
+            "type": "bandsintown",
             "target-type": "url",
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": []
-          },
-          {
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
             "attributes": [],
-            "begin": null,
-            "source-credit": "",
-            "end": null,
             "target-credit": "",
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "type": "official homepage",
             "attribute-values": {},
-            "url": {
-              "id": "1b5dbdf4-b158-4c13-90e4-630b34d01552",
-              "resource": "http://www.whosbadmusic.com/"
-            },
-            "direction": "forward"
+            "begin": null,
+            "direction": "forward",
+            "end": null,
+            "ended": false
           },
           {
+            "attribute-ids": {},
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "url": {
+              "resource": "http://www.whosbadmusic.com/",
+              "id": "1b5dbdf4-b158-4c13-90e4-630b34d01552"
+            },
+            "source-credit": "",
+            "type": "official homepage",
+            "target-type": "url",
+            "attributes": [],
             "target-credit": "",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attribute-values": {},
-            "type": "social network",
+            "begin": null,
+            "direction": "forward",
+            "ended": false,
+            "end": null
+          },
+          {
             "url": {
               "resource": "https://twitter.com/whosbadmusic",
               "id": "1dca505a-3e5d-4195-ae3c-9c34c8d88d4e"
             },
-            "direction": "forward",
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
-            "attributes": [],
-            "begin": null,
-            "source-credit": "",
-            "end": null
-          },
-          {
-            "source-credit": "",
-            "end": null,
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
             "type": "social network",
-            "attribute-values": {},
+            "source-credit": "",
+            "attribute-ids": {},
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "direction": "forward",
-            "url": {
-              "resource": "https://www.facebook.com/whosbadmusic?hc_ref=SEARCH",
-              "id": "b37c3b34-0ea4-4407-b532-0f2180431ef0"
-            },
+            "ended": false,
+            "end": null,
+            "attributes": [],
+            "target-type": "url",
+            "begin": null,
+            "attribute-values": {},
             "target-credit": ""
           },
           {
-            "source-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "target-credit": "",
+            "attributes": [],
+            "target-type": "url",
             "end": null,
+            "ended": false,
+            "direction": "forward",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "attribute-ids": {},
+            "type": "social network",
+            "source-credit": "",
+            "url": {
+              "id": "b37c3b34-0ea4-4407-b532-0f2180431ef0",
+              "resource": "https://www.facebook.com/whosbadmusic?hc_ref=SEARCH"
+            }
+          },
+          {
+            "target-credit": "",
+            "attribute-values": {},
+            "begin": null,
+            "attributes": [],
             "target-type": "url",
             "ended": false,
-            "attributes": [],
-            "begin": null,
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
-            "attribute-values": {},
-            "type": "youtube",
+            "end": null,
             "direction": "forward",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "attribute-ids": {},
+            "source-credit": "",
+            "type": "youtube",
             "url": {
               "id": "ad9562dd-ec91-4341-b832-3be67a7f22f4",
               "resource": "https://www.youtube.com/channel/UCelvHnNfNUNxwEzWSAd-sNQ"
-            },
-            "target-credit": ""
+            }
           }
         ],
-        "sort-name": "Who's Bad: The Ultimate Michael Jackson Experience",
-        "isnis": [],
-        "type": "Group",
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "life-span": {
-          "begin": "2003",
-          "end": null,
-          "ended": false
-        },
-        "disambiguation": "",
-        "country": null,
-        "begin-area": null,
-        "gender-id": null
+        "area": null
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Dirt Road - The Jason Aldean Experience\\\"\"}": {
-      "fetched_at": "2026-11-11T11:15:58.614691+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-11T11:16:06.405Z",
+        "created": "2026-12-21T22:43:41.371Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -432409,9 +432409,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Egyptian Lover\\\"\"}": {
-      "fetched_at": "2026-11-18T22:39:22.985522+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-18T22:40:06.023Z",
+        "created": "2026-12-21T22:42:04.063Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -432478,498 +432478,498 @@
       }
     },
     "/artist/31200780-d9e5-4c34-a022-064410996ee0?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-18T22:39:22.985522+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "disambiguation": "",
+        "sort-name": "Egyptian Lover, The",
         "country": "US",
-        "begin-area": {
-          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
-          "type-id": null,
-          "type": null,
-          "disambiguation": "",
-          "name": "Los Angeles",
-          "sort-name": "Los Angeles"
-        },
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
-        "type": "Person",
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "life-span": {
-          "begin": "1963-08-31",
-          "end": null,
-          "ended": false
-        },
-        "gender": "Male",
+        "id": "31200780-d9e5-4c34-a022-064410996ee0",
         "name": "The Egyptian Lover",
+        "disambiguation": "",
         "relations": [
           {
-            "source-credit": "",
-            "end": null,
-            "ended": false,
-            "target-type": "url",
             "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "type": "allmusic",
-            "attribute-values": {},
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
             "direction": "forward",
             "url": {
               "id": "58a3213b-e6d5-4261-a2e8-6f9252eb365e",
               "resource": "https://www.allmusic.com/artist/mn0000179465"
             },
-            "target-credit": ""
-          },
-          {
-            "target-credit": "",
-            "attribute-values": {},
-            "type": "bandcamp",
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "direction": "forward",
-            "url": {
-              "id": "a100a9cc-ecf0-4c47-b268-33986ac7a196",
-              "resource": "https://thegyptianlover.bandcamp.com/"
-            },
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "source-credit": "",
-            "end": null
-          },
-          {
-            "begin": null,
-            "attributes": [],
-            "target-type": "url",
-            "ended": true,
-            "attribute-ids": {},
-            "end": "2020-11-19",
-            "source-credit": "",
-            "target-credit": "",
-            "url": {
-              "resource": "https://www.bbc.co.uk/music/artists/31200780-d9e5-4c34-a022-064410996ee0",
-              "id": "134d3dd8-f892-4d44-972b-c863411c9fa1"
-            },
-            "direction": "forward",
-            "type": "BBC Music page",
-            "attribute-values": {},
-            "type-id": "d028a975-000c-4525-9333-d3c8425e4b54"
-          },
-          {
             "end": null,
             "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
             "target-type": "url",
             "ended": false,
+            "begin": null,
+            "attributes": [],
+            "target-credit": "",
+            "type": "allmusic"
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "bandcamp",
+            "target-credit": "",
+            "end": null,
+            "url": {
+              "resource": "https://thegyptianlover.bandcamp.com/",
+              "id": "a100a9cc-ecf0-4c47-b268-33986ac7a196"
+            },
+            "attribute-values": {},
+            "source-credit": "",
+            "attribute-ids": {},
+            "direction": "forward",
+            "ended": false,
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-type": "url"
+          },
+          {
+            "type": "BBC Music page",
+            "target-credit": "",
+            "begin": null,
+            "attributes": [],
+            "ended": true,
+            "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
+            "target-type": "url",
+            "url": {
+              "id": "134d3dd8-f892-4d44-972b-c863411c9fa1",
+              "resource": "https://www.bbc.co.uk/music/artists/31200780-d9e5-4c34-a022-064410996ee0"
+            },
+            "end": "2020-11-19",
+            "attribute-values": {},
+            "source-credit": "",
+            "attribute-ids": {},
+            "direction": "forward"
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "target-credit": "",
+            "type": "discogs",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "source-credit": "",
             "url": {
               "resource": "https://www.discogs.com/artist/4098",
               "id": "bdae95dc-fdb4-4d29-b8ed-2e6e07213c55"
             },
-            "direction": "forward",
+            "end": null,
+            "target-type": "url",
             "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-values": {},
-            "type": "discogs",
-            "target-credit": ""
+            "ended": false
           },
           {
             "source-credit": "",
-            "end": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
-            "attributes": [],
-            "begin": null,
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "attribute-values": {},
-            "type": "free streaming",
-            "direction": "forward",
             "url": {
               "id": "a0ef2a85-3bb1-42c1-a5a3-f72733814a6a",
               "resource": "https://open.spotify.com/artist/6GGVr7WgIWhsnJNdGyPklP"
             },
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {},
+            "ended": false,
+            "target-type": "url",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "begin": null,
+            "attributes": [],
+            "type": "free streaming",
             "target-credit": ""
           },
           {
+            "target-type": "url",
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "ended": false,
             "direction": "forward",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
+            "end": null,
             "url": {
               "id": "e9a1fb11-3458-4848-b7e1-bb714598a12b",
               "resource": "https://www.deezer.com/artist/9803"
             },
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "attribute-values": {},
+            "target-credit": "",
             "type": "free streaming",
-            "target-credit": "",
-            "end": null,
-            "source-credit": "",
             "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false
+            "begin": null
           },
           {
-            "url": {
-              "id": "861ca6c6-736c-44d6-850b-95ae8c699eca",
-              "resource": "https://www.last.fm/music/The+Egyptian+Lover"
-            },
-            "direction": "forward",
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "attribute-values": {},
+            "target-credit": "",
             "type": "last.fm",
-            "target-credit": "",
-            "end": null,
-            "source-credit": "",
             "attributes": [],
             "begin": null,
-            "attribute-ids": {},
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
             "target-type": "url",
-            "ended": false
+            "ended": false,
+            "attribute-ids": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.last.fm/music/The+Egyptian+Lover",
+              "id": "861ca6c6-736c-44d6-850b-95ae8c699eca"
+            },
+            "end": null,
+            "source-credit": "",
+            "attribute-values": {}
           },
           {
+            "target-credit": "",
+            "type": "lyrics",
+            "attributes": [],
+            "begin": null,
+            "target-type": "url",
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "ended": false,
             "direction": "forward",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
             "url": {
               "resource": "https://genius.com/artists/Egyptian-lover",
               "id": "9a18b4cd-1f08-41e9-a671-5d6fd0d463b2"
             },
-            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
-            "type": "lyrics",
-            "attribute-values": {},
-            "target-credit": "",
-            "end": null,
-            "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url"
+            "end": null
           },
           {
-            "attribute-values": {},
             "type": "myspace",
+            "target-credit": "",
+            "begin": null,
+            "attributes": [],
+            "ended": false,
             "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
-            "direction": "forward",
+            "target-type": "url",
+            "end": null,
             "url": {
               "resource": "https://myspace.com/therealegyptianlover",
               "id": "fe41013d-74d8-441b-a9b5-b47057e0deb3"
             },
-            "target-credit": "",
-            "source-credit": "",
-            "end": null,
-            "ended": false,
-            "target-type": "url",
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": []
-          },
-          {
-            "end": null,
-            "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
-            "url": {
-              "resource": "https://d-nb.info/gnd/134365542",
-              "id": "c32684cd-5774-44b9-bbf7-b0de0897e8a4"
-            },
-            "direction": "forward",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "attribute-values": {},
-            "type": "other databases",
-            "target-credit": ""
+            "source-credit": "",
+            "attribute-ids": {},
+            "direction": "forward"
           },
           {
-            "attributes": [],
+            "target-credit": "",
+            "type": "other databases",
             "begin": null,
-            "attribute-ids": {},
+            "attributes": [],
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "target-type": "url",
             "ended": false,
+            "attribute-ids": {},
+            "direction": "forward",
+            "url": {
+              "id": "c32684cd-5774-44b9-bbf7-b0de0897e8a4",
+              "resource": "https://d-nb.info/gnd/134365542"
+            },
             "end": null,
             "source-credit": "",
-            "target-credit": "",
+            "attribute-values": {}
+          },
+          {
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-type": "url",
+            "end": null,
             "url": {
               "id": "bed9d194-27f1-4e01-b1b5-801fd1a517dc",
               "resource": "https://rateyourmusic.com/artist/the_egyptian_lover"
             },
+            "source-credit": "",
+            "attribute-values": {},
+            "attribute-ids": {},
             "direction": "forward",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "type": "other databases",
-            "attribute-values": {}
+            "target-credit": "",
+            "attributes": [],
+            "begin": null
           },
           {
             "target-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.whosampled.com/Egyptian-Lover/",
-              "id": "e0b7af8f-4541-42fa-a126-689e93f1bee1"
-            },
-            "attribute-values": {},
             "type": "other databases",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "begin": null,
             "attributes": [],
-            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
             "target-type": "url",
+            "ended": false,
             "attribute-ids": {},
+            "direction": "forward",
             "end": null,
+            "url": {
+              "id": "e0b7af8f-4541-42fa-a126-689e93f1bee1",
+              "resource": "https://www.whosampled.com/Egyptian-Lover/"
+            },
+            "attribute-values": {},
             "source-credit": ""
           },
           {
             "type": "other databases",
-            "attribute-values": {},
+            "target-credit": "",
+            "attributes": [],
+            "begin": null,
+            "ended": false,
+            "target-type": "url",
             "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "direction": "forward",
+            "attribute-values": {},
+            "source-credit": "",
             "url": {
               "id": "618de982-2939-473a-add5-b520c169a5c1",
               "resource": "https://www.worldcat.org/identities/nc-egyptian%20lover/"
             },
-            "target-credit": "",
-            "source-credit": "",
             "end": null,
-            "ended": false,
-            "target-type": "url",
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": []
-          },
-          {
-            "end": null,
-            "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
             "direction": "forward",
-            "url": {
-              "id": "a8d4c67b-f3ce-4254-8cfd-57f68c759bc7",
-              "resource": "https://www.worldcat.org/identities/nc-egyptian%20lover%20musical%20group/"
-            },
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-values": {},
-            "type": "other databases",
-            "target-credit": ""
+            "attribute-ids": {}
           },
           {
-            "attributes": [],
             "begin": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "source-credit": "",
+            "attributes": [],
             "target-credit": "",
+            "type": "other databases",
+            "attribute-ids": {},
+            "direction": "forward",
+            "end": null,
+            "url": {
+              "resource": "https://www.worldcat.org/identities/nc-egyptian%20lover%20musical%20group/",
+              "id": "a8d4c67b-f3ce-4254-8cfd-57f68c759bc7"
+            },
+            "source-credit": "",
+            "attribute-values": {},
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-type": "url",
+            "ended": false
+          },
+          {
+            "target-type": "url",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "source-credit": "",
+            "end": null,
             "url": {
               "id": "0efaf34a-6f15-4a2b-9841-a9371db16858",
               "resource": "https://www.worldcat.org/identities/nc-egyptian%20lover%20the/"
             },
-            "direction": "forward",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-credit": "",
+            "type": "other databases",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "purchase for download",
+            "target-credit": "",
             "attribute-values": {},
-            "type": "other databases"
+            "source-credit": "",
+            "url": {
+              "resource": "https://itunes.apple.com/artist/id260784964",
+              "id": "090d461e-eed5-4a05-9e9c-1bffd2dd9302"
+            },
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {},
+            "ended": false,
+            "target-type": "url",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203"
+          },
+          {
+            "attributes": [],
+            "begin": null,
+            "type": "purchase for download",
+            "target-credit": "",
+            "source-credit": "",
+            "attribute-values": {},
+            "end": null,
+            "url": {
+              "id": "6460a06a-bb39-4527-8836-2f8b9858f3e9",
+              "resource": "https://www.qobuz.com/us-en/interpreter/the-egyptian-lover/1297145"
+            },
+            "direction": "forward",
+            "attribute-ids": {},
+            "ended": false,
+            "target-type": "url",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203"
           },
           {
             "target-credit": "",
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "type": "purchase for download",
-            "attribute-values": {},
-            "url": {
-              "id": "090d461e-eed5-4a05-9e9c-1bffd2dd9302",
-              "resource": "https://itunes.apple.com/artist/id260784964"
-            },
-            "direction": "forward",
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "attributes": [],
-            "begin": null,
-            "source-credit": "",
-            "end": null
-          },
-          {
-            "source-credit": "",
-            "end": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
-            "attributes": [],
-            "begin": null,
-            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attribute-values": {},
-            "type": "purchase for download",
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.qobuz.com/us-en/interpreter/the-egyptian-lover/1297145",
-              "id": "6460a06a-bb39-4527-8836-2f8b9858f3e9"
-            },
-            "target-credit": ""
-          },
-          {
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "source-credit": "",
-            "target-credit": "",
-            "url": {
-              "resource": "https://twitter.com/thegyptianlover",
-              "id": "4d6075bb-d96a-4ac3-b964-e103dfdc2d58"
-            },
-            "direction": "forward",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "type": "social network",
+            "begin": null,
+            "attributes": [],
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-type": "url",
+            "ended": false,
+            "attribute-ids": {},
+            "direction": "forward",
+            "url": {
+              "id": "4d6075bb-d96a-4ac3-b964-e103dfdc2d58",
+              "resource": "https://twitter.com/thegyptianlover"
+            },
+            "end": null,
+            "source-credit": "",
             "attribute-values": {}
           },
           {
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
+            "target-credit": "",
+            "type": "social network",
             "attributes": [],
             "begin": null,
-            "source-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-type": "url",
+            "ended": false,
+            "attribute-ids": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.facebook.com/ThEgyptianLover",
+              "id": "f632712b-7b85-4a3d-a5a7-91addf5f1d0e"
+            },
             "end": null,
-            "target-credit": "",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "type": "social network",
             "attribute-values": {},
-            "direction": "forward",
-            "url": {
-              "id": "f632712b-7b85-4a3d-a5a7-91addf5f1d0e",
-              "resource": "https://www.facebook.com/ThEgyptianLover"
-            }
+            "source-credit": ""
           },
           {
-            "target-credit": "",
-            "type": "social network",
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "url": {
-              "resource": "https://www.instagram.com/thegyptianlover/",
-              "id": "b5c6c9c5-70c3-4e9d-a6b5-7eb67817bc7b"
-            },
-            "direction": "forward",
-            "target-type": "url",
             "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-type": "url",
+            "url": {
+              "id": "b5c6c9c5-70c3-4e9d-a6b5-7eb67817bc7b",
+              "resource": "https://www.instagram.com/thegyptianlover/"
+            },
+            "end": null,
+            "attribute-values": {},
             "source-credit": "",
-            "end": null
+            "attribute-ids": {},
+            "direction": "forward",
+            "type": "social network",
+            "target-credit": "",
+            "begin": null,
+            "attributes": []
           },
           {
-            "direction": "forward",
-            "url": {
-              "id": "75e6d983-859f-4a51-8763-0a01a980a0a0",
-              "resource": "https://music.apple.com/gb/artist/260784964"
-            },
             "attribute-values": {},
-            "type": "streaming",
+            "source-credit": "",
+            "url": {
+              "resource": "https://music.apple.com/gb/artist/260784964",
+              "id": "75e6d983-859f-4a51-8763-0a01a980a0a0"
+            },
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {},
+            "ended": false,
+            "target-type": "url",
             "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "target-credit": "",
-            "end": null,
-            "source-credit": "",
             "begin": null,
             "attributes": [],
-            "ended": false,
-            "target-type": "url",
-            "attribute-ids": {}
+            "type": "streaming",
+            "target-credit": ""
           },
           {
             "target-credit": "",
+            "type": "streaming",
+            "attributes": [],
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-type": "url",
+            "ended": false,
+            "attribute-ids": {},
             "direction": "forward",
             "url": {
               "id": "ae471181-a696-4e82-adb9-99eebb6a1061",
               "resource": "https://tidal.com/artist/3545360"
             },
-            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
-            "type": "streaming",
-            "attribute-values": {},
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
             "end": null,
+            "attribute-values": {},
             "source-credit": ""
           },
           {
-            "target-credit": "",
-            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "attributes": [],
+            "begin": null,
             "type": "VIAF",
-            "attribute-values": {},
+            "target-credit": "",
+            "end": null,
             "url": {
-              "id": "4319ab4d-6634-4484-bf2b-c6513f384cf2",
-              "resource": "http://viaf.org/viaf/45979440"
+              "resource": "http://viaf.org/viaf/45979440",
+              "id": "4319ab4d-6634-4484-bf2b-c6513f384cf2"
             },
-            "direction": "forward",
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "attributes": [],
-            "begin": null,
+            "attribute-values": {},
             "source-credit": "",
-            "end": null
+            "attribute-ids": {},
+            "direction": "forward",
+            "ended": false,
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "target-type": "url"
           },
           {
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "source-credit": "",
+            "url": {
+              "id": "612b0dcd-f103-4c0e-8c07-14f81840e11a",
+              "resource": "https://www.wikidata.org/wiki/Q705532"
+            },
             "end": null,
-            "target-credit": "",
             "attribute-values": {},
-            "type": "wikidata",
+            "source-credit": "",
+            "attribute-ids": {},
+            "direction": "forward",
+            "ended": false,
             "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.wikidata.org/wiki/Q705532",
-              "id": "612b0dcd-f103-4c0e-8c07-14f81840e11a"
-            }
+            "target-type": "url",
+            "begin": null,
+            "attributes": [],
+            "type": "wikidata",
+            "target-credit": ""
           },
           {
-            "attribute-values": {},
-            "type": "wikipedia",
-            "type-id": "29651736-fa6d-48e4-aadc-a557c6add1cb",
-            "url": {
-              "resource": "https://www.wikidata.org/wiki/Q705532",
-              "id": "612b0dcd-f103-4c0e-8c07-14f81840e11a"
-            },
-            "direction": "forward",
-            "target-credit": "",
-            "source-credit": "",
-            "end": null,
-            "ended": false,
-            "target-type": "url",
             "attribute-ids": {},
+            "direction": "forward",
+            "end": null,
+            "url": {
+              "id": "612b0dcd-f103-4c0e-8c07-14f81840e11a",
+              "resource": "https://www.wikidata.org/wiki/Q705532"
+            },
+            "attribute-values": {},
+            "source-credit": "",
+            "type-id": "29651736-fa6d-48e4-aadc-a557c6add1cb",
+            "target-type": "url",
+            "ended": false,
+            "attributes": [],
             "begin": null,
-            "attributes": []
+            "target-credit": "",
+            "type": "wikipedia"
           }
         ],
-        "sort-name": "Egyptian Lover, The",
+        "end-area": null,
+        "type": "Person",
+        "begin-area": {
+          "type": null,
+          "name": "Los Angeles",
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+          "sort-name": "Los Angeles",
+          "disambiguation": "",
+          "type-id": null
+        },
+        "gender": "Male",
+        "ipis": [],
+        "life-span": {
+          "begin": "1963-08-31",
+          "end": null,
+          "ended": false
+        },
         "isnis": [
           "0000000035899547"
         ],
-        "id": "31200780-d9e5-4c34-a022-064410996ee0",
-        "end-area": null,
-        "ipis": [],
         "area": {
+          "sort-name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "name": "United States",
+          "disambiguation": "",
           "type": null,
           "iso-3166-1-codes": [
             "US"
           ],
-          "type-id": null,
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "sort-name": "United States",
-          "name": "United States",
-          "disambiguation": ""
-        }
+          "type-id": null
+        },
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Omnidisc Showcase - Danny Daze\\\"\"}": {
@@ -441444,9 +441444,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Fieldrush\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-20T11:57:46.778Z",
+        "created": "2026-12-21T22:41:47.899Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -442476,36 +442476,36 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Salsa Under the Stars\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-20T11:58:18.768Z",
+        "created": "2026-12-21T22:42:52.059Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Manny Cepeda Orchestra Quartet\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-20T11:58:24.970Z",
+        "created": "2026-12-21T22:42:52.900Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Casbah Residency Night #1 Josephine Starr\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-20T11:58:25.091Z",
+        "created": "2026-12-21T22:44:46.177Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Vurv\\\"\"}": {
-      "fetched_at": "2026-11-20T11:57:41.245643+00:00",
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
-        "created": "2026-11-20T11:58:31.290Z",
+        "created": "2026-12-21T22:45:02.814Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -535247,6 +535247,254 @@
           "type": null
         },
         "gender-id": null
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Blaze Francisco\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:42:44.113Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "4a1a1c41-2706-4491-9649-473719f1edb6",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "BLAZE FRANCISCO",
+            "sort-name": "BLAZE FRANCISCO",
+            "gender": "male",
+            "area": {
+              "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Los Angeles",
+              "sort-name": "Los Angeles",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "“~divorced mom rock~”",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/4a1a1c41-2706-4491-9649-473719f1edb6?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "id": "4a1a1c41-2706-4491-9649-473719f1edb6",
+        "end-area": null,
+        "isnis": [],
+        "area": {
+          "type": null,
+          "type-id": null,
+          "sort-name": "Los Angeles",
+          "name": "Los Angeles",
+          "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+          "disambiguation": ""
+        },
+        "name": "BLAZE FRANCISCO",
+        "ipis": [],
+        "begin-area": null,
+        "disambiguation": "“~divorced mom rock~”",
+        "relations": [
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "type": "official homepage",
+            "attributes": [],
+            "begin": null,
+            "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://www.blazefrancisco.com/",
+              "id": "8de5661a-3c12-4bbf-b6ef-0e4d3f82dd58"
+            }
+          }
+        ],
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "gender": "Male",
+        "country": "US",
+        "sort-name": "BLAZE FRANCISCO",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Bloodstone The Street Preacher\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:43:41.532Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Hemo the Person\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:43:59.229Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Moody-Loc\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:44:15.023Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Fiesta Del Sol Battle of the Bands\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:44:30.840Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Projekt X\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:44:31.601Z",
+        "count": 2,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "0985b1a8-933d-45b3-893f-1d94603774fe",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Projekt X",
+            "sort-name": "Projekt X",
+            "country": "AU",
+            "area": {
+              "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Australia",
+              "sort-name": "Australia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "ce8882ee-b273-49bc-b43f-817cc50cd95e",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "Cyborg Projekt X",
+            "sort-name": "Cyborg Projekt X",
+            "country": "DE",
+            "area": {
+              "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Germany",
+              "sort-name": "Germany",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2025-05",
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/0985b1a8-933d-45b3-893f-1d94603774fe?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "relations": [
+          {
+            "type": "discogs",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "end": null,
+            "url": {
+              "resource": "https://www.discogs.com/artist/372664",
+              "id": "6257ce80-a200-4764-af00-e018d58a9f4c"
+            },
+            "target-credit": "",
+            "ended": false,
+            "attribute-ids": {},
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {}
+          }
+        ],
+        "gender-id": null,
+        "id": "0985b1a8-933d-45b3-893f-1d94603774fe",
+        "sort-name": "Projekt X",
+        "name": "Projekt X",
+        "life-span": {
+          "begin": null,
+          "ended": false,
+          "end": null
+        },
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "begin-area": null,
+        "type": "Group",
+        "area": {
+          "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+          "sort-name": "Australia",
+          "type": null,
+          "iso-3166-1-codes": [
+            "AU"
+          ],
+          "type-id": null,
+          "disambiguation": "",
+          "name": "Australia"
+        },
+        "end-area": null,
+        "gender": null,
+        "ipis": [],
+        "country": "AU",
+        "disambiguation": "",
+        "isnis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Dysfunktionals\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:44:40.216Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Sylvie Rose\\\"\"}": {
+      "fetched_at": "2026-12-21T22:41:00.712716+00:00",
+      "data": {
+        "created": "2026-12-21T22:44:46.006Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
       }
     }
   }

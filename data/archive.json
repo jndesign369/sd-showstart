@@ -13095,10 +13095,17 @@
    ],
    "artists": [
     {
-     "name": "Swirlies"
+     "name": "Swirlies",
+     "official_url": "http://rcarchives.com/swirlies/",
+     "listen_url": "https://swirlies.bandcamp.com/track/didnt-understand-4-track-remaster",
+     "listen_service": "Bandcamp",
+     "listen_title": "Didn't Understand (4-Track Remaster)"
     },
     {
-     "name": "Seko"
+     "name": "Seko",
+     "listen_url": "https://sekotastic.bandcamp.com/track/false-prophet",
+     "listen_service": "Bandcamp",
+     "listen_title": "False Prophet"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/",
@@ -13227,10 +13234,16 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "The Planet Smashers"
+     "name": "The Planet Smashers",
+     "official_url": "http://www.planetsmashers.net/",
+     "listen_url": "https://planetsmashers.bandcamp.com/track/wasted-tomorrows",
+     "listen_service": "Bandcamp",
+     "listen_title": "Wasted Tomorrows"
     },
     {
-     "name": "The Venomous Pinks"
+     "name": "The Venomous Pinks",
+     "listen_url": "https://open.spotify.com/artist/32b9fv7pPBjVrcdGYKQXH8",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/",
@@ -13272,7 +13285,10 @@
    ],
    "artists": [
     {
-     "name": "Egyptian Lover"
+     "name": "Egyptian Lover",
+     "listen_url": "https://thegyptianlover.bandcamp.com/track/lets-get-down-tonight-instrumental",
+     "listen_service": "Bandcamp",
+     "listen_title": "Let's Get Down Tonight (Instrumental)"
     }
    ],
    "venue_url": "https://3ozdiveclub.com/",
@@ -13339,7 +13355,8 @@
      "name": "In The End"
     },
     {
-     "name": "Blaze Francisco"
+     "name": "Blaze Francisco",
+     "official_url": "https://www.blazefrancisco.com/"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
@@ -13423,7 +13440,8 @@
    ],
    "artists": [
     {
-     "name": "Who's Bad"
+     "name": "Who's Bad",
+     "official_url": "http://www.whosbadmusic.com/"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/",
