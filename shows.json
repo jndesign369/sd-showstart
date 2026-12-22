@@ -1,60 +1,11 @@
 {
- "generated_at": "2026-12-21T14:41:00-08:00",
+ "generated_at": "2026-12-22T02:33:10-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 19, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-21:nancarrow",
-   "date": "2026-12-21",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Nancarrow",
-    "Brawley",
-    "Matt Axton",
-    "Badmoon"
-   ],
-   "artists": [
-    {
-     "name": "Nancarrow",
-     "mbid": "ddccf620-f645-4e6c-872e-b659d823208c",
-     "listen_url": "https://open.spotify.com/artist/05BYEPhmF0YRqm7MKdu81V",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Brawley",
-     "mbid": "eb5a1e9e-4b5e-4548-be94-0178f2672745",
-     "official_url": "http://www.stuartbrawley.com/"
-    },
-    {
-     "name": "Matt Axton",
-     "mbid": "90bdc080-ee28-41c0-9930-08b2024e9b2e",
-     "official_url": "https://mattaxton.com/"
-    },
-    {
-     "name": "Badmoon"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-21:motown-mistletoe",
-   "date": "2026-12-21",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "MOTOWN & MISTLETOE"
-   ],
-   "artists": [
-    {
-     "name": "MOTOWN & MISTLETOE"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-22:never-die-young",
    "date": "2026-12-22",
