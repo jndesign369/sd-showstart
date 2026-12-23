@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "shows": {
   "house-of-blues:2026-11-02:the-haunt": {
    "id": "house-of-blues:2026-11-02:the-haunt",
@@ -11449,7 +11449,24 @@
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "lou-lou-s:2026-12-23:motown-mistletoe": {
+   "id": "lou-lou-s:2026-12-23:motown-mistletoe",
+   "date": "2026-12-23",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "MOTOWN & MISTLETOE"
+   ],
+   "artists": [
+    {
+     "name": "MOTOWN & MISTLETOE"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2026-12-23:wiggle-wednesday": {
    "id": "the-holding-company:2026-12-23:wiggle-wednesday",
@@ -11466,7 +11483,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2026-12-23:vinyl-wednesday": {
    "id": "the-kensington-club:2026-12-23:vinyl-wednesday",
@@ -11483,7 +11500,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2026-12-23:execution-wednesdays-marujah": {
    "id": "the-tower-bar:2026-12-23:execution-wednesdays-marujah",
@@ -11510,7 +11527,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2026-12-24:exile-on-kettner-blvd": {
    "id": "casbah:2026-12-24:exile-on-kettner-blvd",
@@ -11527,7 +11544,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-backstage-live:2026-12-25:merry-christmas-closed": {
    "id": "humphreys-backstage-live:2026-12-25:merry-christmas-closed",
@@ -11544,7 +11561,7 @@
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "whistle-stop:2026-12-25:bar-opens-2pm": {
    "id": "whistle-stop:2026-12-25:bar-opens-2pm",
@@ -11565,7 +11582,7 @@
    ],
    "venue_url": "https://whistlestopbar.com/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2026-12-26:jimmy-s-buffet": {
    "id": "belly-up-tavern:2026-12-26:jimmy-s-buffet",
@@ -11599,7 +11616,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2026-12-26:big-sandy-and-his-fly-rite-boys": {
    "id": "casbah:2026-12-26:big-sandy-and-his-fly-rite-boys",
@@ -11625,7 +11642,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-backstage-live:2026-12-26:chris-james-patrick-rynn": {
    "id": "humphreys-backstage-live:2026-12-26:chris-james-patrick-rynn",
@@ -11647,7 +11664,7 @@
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2026-12-26:tyga": {
    "id": "nova-sd:2026-12-26:tyga",
@@ -11667,7 +11684,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2026-12-26:fresh-veggies-micro-brass": {
    "id": "soda-bar:2026-12-26:fresh-veggies-micro-brass",
@@ -11695,7 +11712,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2026-12-26:safety-orange": {
    "id": "the-holding-company:2026-12-26:safety-orange",
@@ -11717,7 +11734,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2026-12-26:holiday-hangover-chango-rey": {
    "id": "the-tower-bar:2026-12-26:holiday-hangover-chango-rey",
@@ -11742,7 +11759,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2026-12-27:easy-wind": {
    "id": "belly-up-tavern:2026-12-27:easy-wind",
@@ -11759,7 +11776,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-backstage-live:2026-12-27:home-for-the-holidays-jazz-jam": {
    "id": "humphreys-backstage-live:2026-12-27:home-for-the-holidays-jazz-jam",
@@ -11776,7 +11793,24 @@
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "lou-lou-s:2026-12-27:malachi-the-funk": {
+   "id": "lou-lou-s:2026-12-27:malachi-the-funk",
+   "date": "2026-12-27",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "MALACHI & THE FUNK"
+   ],
+   "artists": [
+    {
+     "name": "MALACHI & THE FUNK"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2026-12-27:the-erasers": {
    "id": "soda-bar:2026-12-27:the-erasers",
@@ -11801,7 +11835,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2026-12-27:horse-rider": {
    "id": "the-banshee:2026-12-27:horse-rider",
@@ -11855,7 +11889,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2026-12-27:north-county-nc-vs-san-diego-sd-hip-hop-showcase": {
    "id": "the-holding-company:2026-12-27:north-county-nc-vs-san-diego-sd-hip-hop-showcase",
@@ -11872,7 +11906,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2026-12-28:the-steely-damned-2": {
    "id": "belly-up-tavern:2026-12-28:the-steely-damned-2",
@@ -11909,7 +11943,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2026-12-30:steel-pulse": {
    "id": "belly-up-tavern:2026-12-30:steel-pulse",
@@ -11929,7 +11963,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2026-12-30:the-rightovers": {
    "id": "casbah:2026-12-30:the-rightovers",
@@ -11954,7 +11988,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-backstage-live:2026-12-30:cadillac-fringe": {
    "id": "humphreys-backstage-live:2026-12-30:cadillac-fringe",
@@ -11971,7 +12005,7 @@
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2026-12-30:thee-heart-tones-x-the-mccharmlys": {
    "id": "soda-bar:2026-12-30:thee-heart-tones-x-the-mccharmlys",
@@ -11988,7 +12022,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "temper-fest-petco-park:2026-12-30:bad-girl-bailey": {
    "id": "temper-fest-petco-park:2026-12-30:bad-girl-bailey",
@@ -12170,7 +12204,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2026-12-30:the-ams": {
    "id": "the-banshee:2026-12-30:the-ams",
@@ -12199,7 +12233,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2026-12-30:mash-up-meltdown": {
    "id": "the-holding-company:2026-12-30:mash-up-meltdown",
@@ -12216,7 +12250,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2026-12-30:stone-b-day-bash": {
    "id": "the-holding-company:2026-12-30:stone-b-day-bash",
@@ -12255,7 +12289,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2026-12-31:the-floozies": {
    "id": "belly-up-tavern:2026-12-31:the-floozies",
@@ -12286,7 +12320,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2026-12-31:casbah-and-borgcube-productions-present-starcrawler": {
    "id": "casbah:2026-12-31:casbah-and-borgcube-productions-present-starcrawler",
@@ -12335,7 +12369,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-backstage-live:2026-12-31:new-years-eve": {
    "id": "humphreys-backstage-live:2026-12-31:new-years-eve",
@@ -12344,19 +12378,19 @@
    "city": "San Diego",
    "performers": [
     "New Years Eve",
-    "Detroit Underground"
+    "Detroit Underground - Sold Out"
    ],
    "artists": [
     {
      "name": "New Years Eve"
     },
     {
-     "name": "Detroit Underground"
+     "name": "Detroit Underground - Sold Out"
     }
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2026-12-31:timmy-trumpet": {
    "id": "nova-sd:2026-12-31:timmy-trumpet",
@@ -12393,7 +12427,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2026-12-31:the-mccharmlys-x-thee-heart-tones": {
    "id": "soda-bar:2026-12-31:the-mccharmlys-x-thee-heart-tones",
@@ -12410,7 +12444,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2026-12-31:emo-vs-pop-punk-myspace-music-video-nye-party": {
    "id": "the-holding-company:2026-12-31:emo-vs-pop-punk-myspace-music-video-nye-party",
@@ -12427,7 +12461,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2026-12-31:tribal-seeds": {
    "id": "the-sound:2026-12-31:tribal-seeds",
@@ -12453,7 +12487,24 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "3oz-dive-club:2027-01-01:6am-breakfast-club": {
+   "id": "3oz-dive-club:2027-01-01:6am-breakfast-club",
+   "date": "2027-01-01",
+   "venue": "3OZ Dive Club",
+   "city": "San Diego",
+   "performers": [
+    "6AM Breakfast Club"
+   ],
+   "artists": [
+    {
+     "name": "6AM Breakfast Club"
+    }
+   ],
+   "venue_url": "https://3ozdiveclub.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-01:no-duh": {
    "id": "belly-up-tavern:2027-01-01:no-duh",
@@ -12530,7 +12581,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-01:ricky": {
    "id": "the-banshee:2027-01-01:ricky",
@@ -12562,7 +12613,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-01:stone-throws-shows-new-year-s-day-matinee": {
    "id": "the-holding-company:2027-01-01:stone-throws-shows-new-year-s-day-matinee",
@@ -12628,7 +12679,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "whistle-stop:2027-01-01:bar-opens-2pm": {
    "id": "whistle-stop:2027-01-01:bar-opens-2pm",
@@ -12645,7 +12696,7 @@
    ],
    "venue_url": "https://whistlestopbar.com/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-02:desperado": {
    "id": "belly-up-tavern:2027-01-02:desperado",
@@ -12662,7 +12713,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-02:casbah-and-borgcube-productions-present-starcrawler": {
    "id": "casbah:2027-01-02:casbah-and-borgcube-productions-present-starcrawler",
@@ -12691,7 +12742,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-02:boy-band-all-stars": {
    "id": "house-of-blues:2027-01-02:boy-band-all-stars",
@@ -12754,7 +12805,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-02:nghtmre-crshout-tutworth": {
    "id": "nova-sd:2027-01-02:nghtmre-crshout-tutworth",
@@ -12791,7 +12842,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-03:askee-art": {
    "id": "the-banshee:2027-01-03:askee-art",
@@ -12816,7 +12867,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-03:san-diego-metal-family-presents-new-years-metal-fest": {
    "id": "the-holding-company:2027-01-03:san-diego-metal-family-presents-new-years-metal-fest",
@@ -12833,7 +12884,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-04:auz-fontaine": {
    "id": "soda-bar:2027-01-04:auz-fontaine",
@@ -12861,7 +12912,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-05:deaf-club": {
    "id": "casbah:2027-01-05:deaf-club",
@@ -12869,7 +12920,8 @@
    "venue": "Casbah",
    "city": "San Diego",
    "performers": [
-    "Deaf Club"
+    "Deaf Club",
+    "SUNBENDR"
    ],
    "artists": [
     {
@@ -12877,11 +12929,14 @@
      "listen_url": "https://deafclub31g.bandcamp.com/track/nihilism-for-dummies",
      "listen_service": "Bandcamp",
      "listen_title": "Nihilism For Dummies"
+    },
+    {
+     "name": "SUNBENDR"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-05:12-rods": {
    "id": "soda-bar:2027-01-05:12-rods",
@@ -12901,7 +12956,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-06:joel-rafael": {
    "id": "belly-up-tavern:2027-01-06:joel-rafael",
@@ -12966,7 +13021,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-06:open-oscillator-61": {
    "id": "casbah:2027-01-06:open-oscillator-61",
@@ -12983,7 +13038,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-01-06:seapoodle": {
    "id": "music-box:2027-01-06:seapoodle",
@@ -12992,6 +13047,7 @@
    "city": "San Diego",
    "performers": [
     "Seapoodle",
+    "Sandollar",
     "Pocket Change"
    ],
    "artists": [
@@ -12999,12 +13055,16 @@
      "name": "Seapoodle"
     },
     {
+     "name": "Sandollar",
+     "official_url": "https://sandollartheband.com/"
+    },
+    {
      "name": "Pocket Change"
     }
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-06:doomfolk-starterkit": {
    "id": "soda-bar:2027-01-06:doomfolk-starterkit",
@@ -13036,7 +13096,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-06:perennial": {
    "id": "the-banshee:2027-01-06:perennial",
@@ -13064,7 +13124,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-06:the-vault": {
    "id": "the-holding-company:2027-01-06:the-vault",
@@ -13082,7 +13142,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-07:swirlies": {
    "id": "casbah:2027-01-07:swirlies",
@@ -13110,7 +13170,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-01-07:band-argument": {
    "id": "music-box:2027-01-07:band-argument",
@@ -13169,7 +13229,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-07:dan-kelly-fortunate-youth": {
    "id": "soda-bar:2027-01-07:dan-kelly-fortunate-youth",
@@ -13177,16 +13237,20 @@
    "venue": "Soda Bar",
    "city": "San Diego",
    "performers": [
-    "Dan Kelly (Fortunate Youth)"
+    "Dan Kelly (Fortunate Youth)",
+    "JAMM"
    ],
    "artists": [
     {
      "name": "Dan Kelly (Fortunate Youth)"
+    },
+    {
+     "name": "JAMM"
     }
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-07:skiimo": {
    "id": "the-banshee:2027-01-07:skiimo",
@@ -13214,7 +13278,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-07:mustard-plug": {
    "id": "the-holding-company:2027-01-07:mustard-plug",
@@ -13248,7 +13312,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-07:dj-chuck-terror": {
    "id": "the-tower-bar:2027-01-07:dj-chuck-terror",
@@ -13273,7 +13337,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "3oz-dive-club:2027-01-08:egyptian-lover": {
    "id": "3oz-dive-club:2027-01-08:egyptian-lover",
@@ -13293,7 +13357,7 @@
    ],
    "venue_url": "https://3ozdiveclub.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-08:full-strength": {
    "id": "belly-up-tavern:2027-01-08:full-strength",
@@ -13322,7 +13386,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "dizzy-s-jazz:2027-01-08:robert-dove-his-quintet": {
    "id": "dizzy-s-jazz:2027-01-08:robert-dove-his-quintet",
@@ -13339,7 +13403,7 @@
    ],
    "venue_url": "https://dizzysjazz.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-08:in-the-end": {
    "id": "house-of-blues:2027-01-08:in-the-end",
@@ -13361,7 +13425,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-01-08:salsa-under-the-stars": {
    "id": "quartyard:2027-01-08:salsa-under-the-stars",
@@ -13382,7 +13446,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-08:sun-burnette": {
    "id": "soda-bar:2027-01-08:sun-burnette",
@@ -13407,7 +13471,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-08:pretending-chrissie": {
    "id": "the-holding-company:2027-01-08:pretending-chrissie",
@@ -13428,7 +13492,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-01-08:who-s-bad": {
    "id": "the-magnolia:2027-01-08:who-s-bad",
@@ -13446,7 +13510,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-08:punchcard": {
    "id": "the-tower-bar:2027-01-08:punchcard",
@@ -13479,7 +13543,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-09:the-english-beat": {
    "id": "belly-up-tavern:2027-01-09:the-english-beat",
@@ -13503,7 +13567,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-09:m77": {
    "id": "casbah:2027-01-09:m77",
@@ -13532,7 +13596,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-01-09:dirt-road-the-jason-aldean-experience": {
    "id": "the-magnolia:2027-01-09:dirt-road-the-jason-aldean-experience",
@@ -13549,7 +13613,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-10:the-jam-berries": {
    "id": "belly-up-tavern:2027-01-10:the-jam-berries",
@@ -13578,7 +13642,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-10:black-flag": {
    "id": "house-of-blues:2027-01-10:black-flag",
@@ -13613,7 +13677,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-10:bloodstone-the-street-preacher": {
    "id": "soda-bar:2027-01-10:bloodstone-the-street-preacher",
@@ -13638,7 +13702,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-10:jeremy-field": {
    "id": "the-banshee:2027-01-10:jeremy-field",
@@ -13665,7 +13729,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-10:dj-ideal": {
    "id": "the-holding-company:2027-01-10:dj-ideal",
@@ -13701,7 +13765,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-11:fiesta-del-sol": {
    "id": "belly-up-tavern:2027-01-11:fiesta-del-sol",
@@ -13759,7 +13823,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-11:casbah-residency-night-1-josephine-starr": {
    "id": "casbah:2027-01-11:casbah-residency-night-1-josephine-starr",
@@ -13784,7 +13848,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-11:auz-fontaine": {
    "id": "soda-bar:2027-01-11:auz-fontaine",
@@ -13809,7 +13873,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-01-12:beth-hart": {
    "id": "balboa-theatre:2027-01-12:beth-hart",
@@ -13837,7 +13901,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-12:colin-newman": {
    "id": "casbah:2027-01-12:colin-newman",
@@ -13886,7 +13950,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-13:drumtastic-feat-sol-e-mar-kainga-music-antonio-econom-friends": {
    "id": "belly-up-tavern:2027-01-13:drumtastic-feat-sol-e-mar-kainga-music-antonio-econom-friends",
@@ -13928,7 +13992,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-13:blue-park-suites": {
    "id": "casbah:2027-01-13:blue-park-suites",
@@ -13953,7 +14017,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-13:ve-ondre-mitchell": {
    "id": "the-holding-company:2027-01-13:ve-ondre-mitchell",
@@ -13987,7 +14051,7 @@
    ],
    "venue_url": "https://3ozdiveclub.com/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-14:the-mountain-goats": {
    "id": "belly-up-tavern:2027-01-14:the-mountain-goats",
@@ -14004,7 +14068,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-14:generacion-suicida": {
    "id": "casbah:2027-01-14:generacion-suicida",
@@ -14024,7 +14088,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-14:taper-s-choice": {
    "id": "soda-bar:2027-01-14:taper-s-choice",
@@ -14041,7 +14105,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-14:ivy-pacific": {
    "id": "the-holding-company:2027-01-14:ivy-pacific",
@@ -14058,7 +14122,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "3oz-dive-club:2027-01-15:omnidisc-showcase-danny-daze": {
    "id": "3oz-dive-club:2027-01-15:omnidisc-showcase-danny-daze",
@@ -14083,7 +14147,7 @@
    ],
    "venue_url": "https://3ozdiveclub.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-15:the-record-company": {
    "id": "belly-up-tavern:2027-01-15:the-record-company",
@@ -14104,7 +14168,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "dizzy-s-jazz:2027-01-15:ant-nio-carlo-jobim-centennial": {
    "id": "dizzy-s-jazz:2027-01-15:ant-nio-carlo-jobim-centennial",
@@ -14138,7 +14202,7 @@
    ],
    "venue_url": "https://dizzysjazz.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-15:turnabout": {
    "id": "house-of-blues:2027-01-15:turnabout",
@@ -14155,7 +14219,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-15:ghengar-downcast-agni": {
    "id": "nova-sd:2027-01-15:ghengar-downcast-agni",
@@ -14174,6 +14238,27 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-22"
   },
+  "nova-sd:2027-01-15:ghengar-hamro": {
+   "id": "nova-sd:2027-01-15:ghengar-hamro",
+   "date": "2027-01-15",
+   "venue": "Nova SD",
+   "city": "San Diego",
+   "performers": [
+    "Ghengar HAMRO",
+    "DECIMATE"
+   ],
+   "artists": [
+    {
+     "name": "Ghengar HAMRO"
+    },
+    {
+     "name": "DECIMATE"
+    }
+   ],
+   "venue_url": "https://novasandiego.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
   "soda-bar:2027-01-15:tara-clerkin-trio": {
    "id": "soda-bar:2027-01-15:tara-clerkin-trio",
    "date": "2027-01-15",
@@ -14189,7 +14274,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-01-15:underminded": {
    "id": "soma:2027-01-15:underminded",
@@ -14206,7 +14291,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-15:21-with-valid-id": {
    "id": "the-banshee:2027-01-15:21-with-valid-id",
@@ -14235,7 +14320,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-15:tash-from-the-alkaholics": {
    "id": "the-holding-company:2027-01-15:tash-from-the-alkaholics",
@@ -14256,7 +14341,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-01-15:home-grown": {
    "id": "the-observatory-north-park:2027-01-15:home-grown",
@@ -14292,7 +14377,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-01-15:greensky-bluegrass": {
    "id": "the-sound:2027-01-15:greensky-bluegrass",
@@ -14320,7 +14405,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-16:tommy-castro-and-the-painkillers": {
    "id": "belly-up-tavern:2027-01-16:tommy-castro-and-the-painkillers",
@@ -14345,7 +14430,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-16:kottonmouth-kings": {
    "id": "house-of-blues:2027-01-16:kottonmouth-kings",
@@ -14373,7 +14458,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-16:noizu": {
    "id": "nova-sd:2027-01-16:noizu",
@@ -14390,7 +14475,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-16:jeffrey-silverstein": {
    "id": "soda-bar:2027-01-16:jeffrey-silverstein",
@@ -14415,7 +14500,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-16:human-future-weekend": {
    "id": "the-banshee:2027-01-16:human-future-weekend",
@@ -14436,7 +14521,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-16:new-year-s-revolution": {
    "id": "the-holding-company:2027-01-16:new-year-s-revolution",
@@ -14453,7 +14538,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-16:just-laughing": {
    "id": "the-tower-bar:2027-01-16:just-laughing",
@@ -14478,7 +14563,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-17:teenage-bottlerocket": {
    "id": "casbah:2027-01-17:teenage-bottlerocket",
@@ -14503,7 +14588,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-17:sidequest-360": {
    "id": "nova-sd:2027-01-17:sidequest-360",
@@ -14537,7 +14622,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-17:dopethrone": {
    "id": "soda-bar:2027-01-17:dopethrone",
@@ -14562,7 +14647,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-17:human-future-weekend": {
    "id": "the-banshee:2027-01-17:human-future-weekend",
@@ -14583,7 +14668,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-17:escape-from-the-zoo": {
    "id": "the-holding-company:2027-01-17:escape-from-the-zoo",
@@ -14603,7 +14688,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-01-17:pepper": {
    "id": "the-sound:2027-01-17:pepper",
@@ -14630,7 +14715,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-17:m-i-a": {
    "id": "the-tower-bar:2027-01-17:m-i-a",
@@ -14655,7 +14740,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-18:casbah-residency-night-2-josephine-starr": {
    "id": "casbah:2027-01-18:casbah-residency-night-2-josephine-starr",
@@ -14680,7 +14765,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-18:auz-fontaine": {
    "id": "soda-bar:2027-01-18:auz-fontaine",
@@ -14708,7 +14793,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-19:bebel-gilberto": {
    "id": "belly-up-tavern:2027-01-19:bebel-gilberto",
@@ -14725,7 +14810,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-01-19:the-piano-guys": {
    "id": "harrah-s-resort-southern-california:2027-01-19:the-piano-guys",
@@ -14763,7 +14848,7 @@
    ],
    "venue_url": "https://www.sandiegosymphony.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-19:dream-burglar": {
    "id": "soda-bar:2027-01-19:dream-burglar",
@@ -14788,7 +14873,32 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "belly-up-tavern:2027-01-20:cast-invade": {
+   "id": "belly-up-tavern:2027-01-20:cast-invade",
+   "date": "2027-01-20",
+   "venue": "Belly Up Tavern",
+   "city": "Solana Beach",
+   "performers": [
+    "Cast Invade",
+    "The Thieves About",
+    "MojoPin"
+   ],
+   "artists": [
+    {
+     "name": "Cast Invade"
+    },
+    {
+     "name": "The Thieves About"
+    },
+    {
+     "name": "MojoPin"
+    }
+   ],
+   "venue_url": "https://bellyup.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-20:the-mailroom": {
    "id": "casbah:2027-01-20:the-mailroom",
@@ -14813,7 +14923,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-20:sherane": {
    "id": "house-of-blues:2027-01-20:sherane",
@@ -14833,7 +14943,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-20:headworm": {
    "id": "soda-bar:2027-01-20:headworm",
@@ -14862,7 +14972,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-21:dogs-in-a-pile": {
    "id": "belly-up-tavern:2027-01-21:dogs-in-a-pile",
@@ -14884,7 +14994,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-21:alan-vuong": {
    "id": "house-of-blues:2027-01-21:alan-vuong",
@@ -14905,7 +15015,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-21:the-drowns": {
    "id": "soda-bar:2027-01-21:the-drowns",
@@ -14930,7 +15040,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-21:kool-keith": {
    "id": "the-holding-company:2027-01-21:kool-keith",
@@ -14950,7 +15060,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-22:dogs-in-a-pile": {
    "id": "belly-up-tavern:2027-01-22:dogs-in-a-pile",
@@ -14972,7 +15082,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-22:club-ascension": {
    "id": "casbah:2027-01-22:club-ascension",
@@ -15001,7 +15111,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-22:missing-persons": {
    "id": "house-of-blues:2027-01-22:missing-persons",
@@ -15034,7 +15144,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-22:cyclops": {
    "id": "nova-sd:2027-01-22:cyclops",
@@ -15051,7 +15161,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-01-22:christian-nodal": {
    "id": "pechanga-resort-casino:2027-01-22:christian-nodal",
@@ -15071,7 +15181,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-22:s-amus-scanlan": {
    "id": "soda-bar:2027-01-22:s-amus-scanlan",
@@ -15096,7 +15206,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-22:dragd": {
    "id": "the-banshee:2027-01-22:dragd",
@@ -15121,7 +15231,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-01-22:portugal-the-man": {
    "id": "the-sound:2027-01-22:portugal-the-man",
@@ -15150,7 +15260,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-22:supersonic-dragon-wagon": {
    "id": "the-tower-bar:2027-01-22:supersonic-dragon-wagon",
@@ -15177,7 +15287,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-23:cold-world-goes-west-the-flatliners": {
    "id": "casbah:2027-01-23:cold-world-goes-west-the-flatliners",
@@ -15194,7 +15304,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "dizzy-s-jazz:2027-01-23:young-sextet-spotlights-kenny-dorham": {
    "id": "dizzy-s-jazz:2027-01-23:young-sextet-spotlights-kenny-dorham",
@@ -15228,7 +15338,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-01-23:jang-yoon-jeong": {
    "id": "pechanga-resort-casino:2027-01-23:jang-yoon-jeong",
@@ -15245,7 +15355,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-01-23:zemi": {
    "id": "quartyard:2027-01-23:zemi",
@@ -15262,7 +15372,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-23:pet-mammoth": {
    "id": "soda-bar:2027-01-23:pet-mammoth",
@@ -15287,7 +15397,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-01-23:bad-grrrl-bash": {
    "id": "soma:2027-01-23:bad-grrrl-bash",
@@ -15304,7 +15414,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-23:metalachi": {
    "id": "the-holding-company:2027-01-23:metalachi",
@@ -15322,7 +15432,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-01-23:gimme": {
    "id": "the-observatory-north-park:2027-01-23:gimme",
@@ -15343,7 +15453,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-23:gizzards": {
    "id": "the-tower-bar:2027-01-23:gizzards",
@@ -15372,7 +15482,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-24:billy-joel-2-elton-john-featuring-adam-shapiro-of-billy-nation-and-kenny-metcalf": {
    "id": "belly-up-tavern:2027-01-24:billy-joel-2-elton-john-featuring-adam-shapiro-of-billy-nation-and-kenny-metcalf",
@@ -15406,7 +15516,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-24:nat-alex-wolff": {
    "id": "house-of-blues:2027-01-24:nat-alex-wolff",
@@ -15425,7 +15535,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-24:mariel": {
    "id": "soda-bar:2027-01-24:mariel",
@@ -15452,7 +15562,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-24:sunday-metal-mass-edge-of-destiny": {
    "id": "the-holding-company:2027-01-24:sunday-metal-mass-edge-of-destiny",
@@ -15487,7 +15597,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-25:auz-fontaine": {
    "id": "soda-bar:2027-01-25:auz-fontaine",
@@ -15512,7 +15622,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-26:five-for-fighting": {
    "id": "belly-up-tavern:2027-01-26:five-for-fighting",
@@ -15536,7 +15646,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "san-diego-civic-theatre:2027-01-26:the-legend-of-korra-in-concert": {
    "id": "san-diego-civic-theatre:2027-01-26:the-legend-of-korra-in-concert",
@@ -15553,7 +15663,7 @@
    ],
    "venue_url": "https://www.sdcivic.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-26:crunk-witch": {
    "id": "soda-bar:2027-01-26:crunk-witch",
@@ -15578,7 +15688,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-01-26:scary-kids-scaring-kids": {
    "id": "soma:2027-01-26:scary-kids-scaring-kids",
@@ -15598,7 +15708,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-27:fred-tackett-scott-sharrard": {
    "id": "belly-up-tavern:2027-01-27:fred-tackett-scott-sharrard",
@@ -15619,7 +15729,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-27:madeline-edwards": {
    "id": "casbah:2027-01-27:madeline-edwards",
@@ -15636,7 +15746,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-27:tony-jupiter": {
    "id": "soda-bar:2027-01-27:tony-jupiter",
@@ -15659,7 +15769,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-01-27:alleycvt": {
    "id": "soma:2027-01-27:alleycvt",
@@ -15693,7 +15803,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-01-28:five-for-fighting": {
    "id": "belly-up-tavern:2027-01-28:five-for-fighting",
@@ -15717,7 +15827,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-28:pratt-moody": {
    "id": "casbah:2027-01-28:pratt-moody",
@@ -15738,7 +15848,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-28:merkules": {
    "id": "house-of-blues:2027-01-28:merkules",
@@ -15763,7 +15873,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-28:elephant-stone": {
    "id": "soda-bar:2027-01-28:elephant-stone",
@@ -15784,7 +15894,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-01-28:winona-fighter": {
    "id": "soma:2027-01-28:winona-fighter",
@@ -15810,7 +15920,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-28:soul-providers": {
    "id": "the-holding-company:2027-01-28:soul-providers",
@@ -15827,7 +15937,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-01-28:jesse-cook": {
    "id": "the-magnolia:2027-01-28:jesse-cook",
@@ -15848,7 +15958,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-01-28:ibeyi": {
    "id": "the-observatory-north-park:2027-01-28:ibeyi",
@@ -15868,7 +15978,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-01-29:los-bravados-del-norte-de-mario-marichalar": {
    "id": "balboa-theatre:2027-01-29:los-bravados-del-norte-de-mario-marichalar",
@@ -15897,7 +16007,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-29:schizophonics": {
    "id": "casbah:2027-01-29:schizophonics",
@@ -15930,7 +16040,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-29:youth-fountain": {
    "id": "house-of-blues:2027-01-29:youth-fountain",
@@ -15958,7 +16068,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-01-29:ballyhoo": {
    "id": "music-box:2027-01-29:ballyhoo",
@@ -15987,7 +16097,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-29:infekt": {
    "id": "nova-sd:2027-01-29:infekt",
@@ -16012,7 +16122,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-29:satsang": {
    "id": "soda-bar:2027-01-29:satsang",
@@ -16029,7 +16139,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-01-29:flo": {
    "id": "soma:2027-01-29:flo",
@@ -16049,7 +16159,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-29:tigers-in-cairo": {
    "id": "the-banshee:2027-01-29:tigers-in-cairo",
@@ -16080,7 +16190,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-29:mickey-avalon": {
    "id": "the-holding-company:2027-01-29:mickey-avalon",
@@ -16100,7 +16210,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-29:dominique-and-the-diamonds": {
    "id": "the-tower-bar:2027-01-29:dominique-and-the-diamonds",
@@ -16125,7 +16235,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-01-30:schizophonics": {
    "id": "casbah:2027-01-30:schizophonics",
@@ -16150,7 +16260,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-01-30:maddix": {
    "id": "nova-sd:2027-01-30:maddix",
@@ -16187,7 +16297,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-30:trestles": {
    "id": "soda-bar:2027-01-30:trestles",
@@ -16204,7 +16314,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-01-30:pigeon-john": {
    "id": "the-banshee:2027-01-30:pigeon-john",
@@ -16233,7 +16343,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-01-30:big-mountain": {
    "id": "the-holding-company:2027-01-30:big-mountain",
@@ -16253,7 +16363,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-01-30:the-neighbors": {
    "id": "the-tower-bar:2027-01-30:the-neighbors",
@@ -16285,7 +16395,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-01-31:smith-myers": {
    "id": "house-of-blues:2027-01-31:smith-myers",
@@ -16312,7 +16422,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-01-31:marinero": {
    "id": "soda-bar:2027-01-31:marinero",
@@ -16337,7 +16447,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-01:vincen-garc-a": {
    "id": "belly-up-tavern:2027-02-01:vincen-garc-a",
@@ -16354,7 +16464,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-01:new-date-previous-tickets-will-be-honored-city-of-the-sun": {
    "id": "casbah:2027-02-01:new-date-previous-tickets-will-be-honored-city-of-the-sun",
@@ -16371,7 +16481,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-01:nero-s-day-at-disneyland": {
    "id": "house-of-blues:2027-02-01:nero-s-day-at-disneyland",
@@ -16392,7 +16502,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "north-island-credit-union-amphitheatre:2027-02-01:live-nation-lawn-pass": {
    "id": "north-island-credit-union-amphitheatre:2027-02-01:live-nation-lawn-pass",
@@ -16409,7 +16519,7 @@
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-02:the-sways": {
    "id": "casbah:2027-02-02:the-sways",
@@ -16430,7 +16540,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-02:zach-seabaugh": {
    "id": "house-of-blues:2027-02-02:zach-seabaugh",
@@ -16454,7 +16564,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-02-02:joshua-josue": {
    "id": "the-tower-bar:2027-02-02:joshua-josue",
@@ -16471,7 +16581,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-03:orleans": {
    "id": "belly-up-tavern:2027-02-03:orleans",
@@ -16491,7 +16601,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-03:a-different-shine-winter-2027-teenage-wrist": {
    "id": "casbah:2027-02-03:a-different-shine-winter-2027-teenage-wrist",
@@ -16508,7 +16618,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-04:the-snuts": {
    "id": "house-of-blues:2027-02-04:the-snuts",
@@ -16529,7 +16639,24 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "soda-bar:2027-02-04:just-tat-em": {
+   "id": "soda-bar:2027-02-04:just-tat-em",
+   "date": "2027-02-04",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Just Tat Em"
+   ],
+   "artists": [
+    {
+     "name": "Just Tat Em"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-02-05:kodo": {
    "id": "balboa-theatre:2027-02-05:kodo",
@@ -16551,7 +16678,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-05:super-diamond": {
    "id": "belly-up-tavern:2027-02-05:super-diamond",
@@ -16573,7 +16700,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "dizzy-s-jazz:2027-02-05:bill-laurance-from-snarky-puppy": {
    "id": "dizzy-s-jazz:2027-02-05:bill-laurance-from-snarky-puppy",
@@ -16619,7 +16746,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-02-05:surfer-girl": {
    "id": "music-box:2027-02-05:surfer-girl",
@@ -16645,7 +16772,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-05:what-so-not": {
    "id": "nova-sd:2027-02-05:what-so-not",
@@ -16666,7 +16793,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-05:what-so-not-koastle": {
    "id": "nova-sd:2027-02-05:what-so-not-koastle",
@@ -16700,7 +16827,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-05:pt-a-perfect-tool": {
    "id": "the-holding-company:2027-02-05:pt-a-perfect-tool",
@@ -16721,7 +16848,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-06:super-diamond": {
    "id": "belly-up-tavern:2027-02-06:super-diamond",
@@ -16729,17 +16856,21 @@
    "venue": "Belly Up Tavern",
    "city": "Solana Beach",
    "performers": [
-    "Super Diamond"
+    "Super Diamond",
+    "Xceptional ABBA"
    ],
    "artists": [
     {
      "name": "Super Diamond",
      "official_url": "http://www.superdiamond.com/"
+    },
+    {
+     "name": "Xceptional ABBA"
     }
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-11"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-06:house-of-heavy": {
    "id": "casbah:2027-02-06:house-of-heavy",
@@ -16756,7 +16887,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-06:chuyin": {
    "id": "house-of-blues:2027-02-06:chuyin",
@@ -16781,7 +16912,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-06:habstrakt": {
    "id": "nova-sd:2027-02-06:habstrakt",
@@ -16802,7 +16933,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-06:habstrakt-control-freak": {
    "id": "nova-sd:2027-02-06:habstrakt-control-freak",
@@ -16840,7 +16971,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-06:death-valley-girls": {
    "id": "soda-bar:2027-02-06:death-valley-girls",
@@ -16849,7 +16980,8 @@
    "city": "San Diego",
    "performers": [
     "Death Valley Girls",
-    "Julez and the Rollers"
+    "Julez and the Rollers",
+    "The Dimes"
    ],
    "artists": [
     {
@@ -16857,11 +16989,18 @@
     },
     {
      "name": "Julez and the Rollers"
+    },
+    {
+     "name": "The Dimes",
+     "official_url": "http://www.thedimes.com/",
+     "listen_url": "https://thedimes.bandcamp.com/track/stars-and-the-moon",
+     "listen_service": "Bandcamp",
+     "listen_title": "Stars and the Moon"
     }
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-02-06:puzzle": {
    "id": "the-observatory-north-park:2027-02-06:puzzle",
@@ -16881,7 +17020,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-02-06:dark-star-orchestra": {
    "id": "the-sound:2027-02-06:dark-star-orchestra",
@@ -16902,7 +17041,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-02-06:screamin-yeehaws": {
    "id": "the-tower-bar:2027-02-06:screamin-yeehaws",
@@ -16935,7 +17074,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-07:ladysmith-black-mambazo": {
    "id": "belly-up-tavern:2027-02-07:ladysmith-black-mambazo",
@@ -16955,7 +17094,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-02-07:dropkick-murphys": {
    "id": "the-sound:2027-02-07:dropkick-murphys",
@@ -16995,7 +17134,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-02-08:rum-gold": {
    "id": "music-box:2027-02-08:rum-gold",
@@ -17015,7 +17154,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-09:eddie-9v": {
    "id": "belly-up-tavern:2027-02-09:eddie-9v",
@@ -17040,7 +17179,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-09:eddie-9v": {
    "id": "soda-bar:2027-02-09:eddie-9v",
@@ -17079,7 +17218,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-10:the-sheepdogs": {
    "id": "casbah:2027-02-10:the-sheepdogs",
@@ -17096,7 +17235,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-10:rare-americans": {
    "id": "house-of-blues:2027-02-10:rare-americans",
@@ -17123,7 +17262,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-arena:2027-02-10:don-omar": {
    "id": "pechanga-arena:2027-02-10:don-omar",
@@ -17143,7 +17282,7 @@
    ],
    "venue_url": "https://www.pechangaarenasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-02-10:polyphia": {
    "id": "soma:2027-02-10:polyphia",
@@ -17164,7 +17303,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-10:lucha-love-bomb": {
    "id": "the-holding-company:2027-02-10:lucha-love-bomb",
@@ -17181,7 +17320,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-11:rebirth-brass-band": {
    "id": "belly-up-tavern:2027-02-11:rebirth-brass-band",
@@ -17206,7 +17345,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-11:bruvvy": {
    "id": "casbah:2027-02-11:bruvvy",
@@ -17223,7 +17362,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-02-11:blue-october": {
    "id": "harrah-s-resort-southern-california:2027-02-11:blue-october",
@@ -17240,7 +17379,7 @@
    ],
    "venue_url": "https://harrahssocal.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-02-11:rhiannon-giddens": {
    "id": "harrah-s-resort-southern-california:2027-02-11:rhiannon-giddens",
@@ -17287,7 +17426,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "jacobs-music-center:2027-02-11:rhiannon-giddens": {
    "id": "jacobs-music-center:2027-02-11:rhiannon-giddens",
@@ -17308,7 +17447,7 @@
    ],
    "venue_url": "https://www.sandiegosymphony.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-02-11:mike-gordon": {
    "id": "music-box:2027-02-11:mike-gordon",
@@ -17326,7 +17465,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-11:mark-mackay": {
    "id": "the-holding-company:2027-02-11:mark-mackay",
@@ -17343,7 +17482,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-02-12:air-supply": {
    "id": "harrah-s-resort-southern-california:2027-02-12:air-supply",
@@ -17360,7 +17499,7 @@
    ],
    "venue_url": "https://harrahssocal.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-02-12:railroad-earth": {
    "id": "music-box:2027-02-12:railroad-earth",
@@ -17377,7 +17516,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-12:animal-control": {
    "id": "nova-sd:2027-02-12:animal-control",
@@ -17394,7 +17533,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-12:computer-kill-x-future-nobodies": {
    "id": "soda-bar:2027-02-12:computer-kill-x-future-nobodies",
@@ -17411,7 +17550,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-12:the-transit-war": {
    "id": "the-holding-company:2027-02-12:the-transit-war",
@@ -17445,7 +17584,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-02-12:corazon-de-mana": {
    "id": "the-magnolia:2027-02-12:corazon-de-mana",
@@ -17466,7 +17605,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-02-12:the-bouncing-souls": {
    "id": "the-observatory-north-park:2027-02-12:the-bouncing-souls",
@@ -17500,7 +17639,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-13:dead-man-s-party": {
    "id": "belly-up-tavern:2027-02-13:dead-man-s-party",
@@ -17540,7 +17679,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-02-13:the-taylor-party-taylor-swift-night": {
    "id": "music-box:2027-02-13:the-taylor-party-taylor-swift-night",
@@ -17578,7 +17717,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-02-13:jackie-evans": {
    "id": "soma:2027-02-13:jackie-evans",
@@ -17599,7 +17738,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-14:haunt-me": {
    "id": "soda-bar:2027-02-14:haunt-me",
@@ -17632,7 +17771,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-15:forrest-nolan": {
    "id": "house-of-blues:2027-02-15:forrest-nolan",
@@ -17655,7 +17794,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-16:richard-thompson-band": {
    "id": "belly-up-tavern:2027-02-16:richard-thompson-band",
@@ -17672,7 +17811,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-17:richard-thompson-band": {
    "id": "belly-up-tavern:2027-02-17:richard-thompson-band",
@@ -17689,7 +17828,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-17:plastic-nancy": {
    "id": "soda-bar:2027-02-17:plastic-nancy",
@@ -17714,7 +17853,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-02-17:amira-elfeky": {
    "id": "soma:2027-02-17:amira-elfeky",
@@ -17739,7 +17878,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-02-17:john-davis-the-cicadas": {
    "id": "the-banshee:2027-02-17:john-davis-the-cicadas",
@@ -17760,7 +17899,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-02-17:baz-luhrmanns-romeo-juliet-nzl": {
    "id": "the-magnolia:2027-02-17:baz-luhrmanns-romeo-juliet-nzl",
@@ -17785,7 +17924,8 @@
    "venue": "Belly Up Tavern",
    "city": "Solana Beach",
    "performers": [
-    "Wade Bowen"
+    "Wade Bowen",
+    "Colton Mortensen"
    ],
    "artists": [
     {
@@ -17793,11 +17933,14 @@
      "official_url": "http://www.wadebowen.com/",
      "listen_url": "https://open.spotify.com/artist/3OftZbLfcqulxWNZMX8zLI",
      "listen_service": "Spotify"
+    },
+    {
+     "name": "Colton Mortensen"
     }
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-18:dropdead": {
    "id": "casbah:2027-02-18:dropdead",
@@ -17826,7 +17969,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-18:inspector": {
    "id": "house-of-blues:2027-02-18:inspector",
@@ -17851,7 +17994,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-02-18:two-lanes": {
    "id": "quartyard:2027-02-18:two-lanes",
@@ -17872,7 +18015,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-02-18:the-mavericks": {
    "id": "the-magnolia:2027-02-18:the-mavericks",
@@ -17892,7 +18035,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-19:through-the-roots": {
    "id": "belly-up-tavern:2027-02-19:through-the-roots",
@@ -17919,7 +18062,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "dizzy-s-jazz:2027-02-19:willie-jones-lll-brian-levy": {
    "id": "dizzy-s-jazz:2027-02-19:willie-jones-lll-brian-levy",
@@ -17936,7 +18079,7 @@
    ],
    "venue_url": "https://dizzysjazz.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-19:infected-mushroom": {
    "id": "nova-sd:2027-02-19:infected-mushroom",
@@ -17953,7 +18096,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-19:battalion-of-saints": {
    "id": "soda-bar:2027-02-19:battalion-of-saints",
@@ -17991,7 +18134,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-02-19:jasno": {
    "id": "the-banshee:2027-02-19:jasno",
@@ -18020,7 +18163,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-19:rage-against-the-machine-night": {
    "id": "the-holding-company:2027-02-19:rage-against-the-machine-night",
@@ -18037,7 +18180,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-02-19:lennon-stella": {
    "id": "the-observatory-north-park:2027-02-19:lennon-stella",
@@ -18057,7 +18200,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-02-19:vermin-class": {
    "id": "the-tower-bar:2027-02-19:vermin-class",
@@ -18074,7 +18217,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-20:steve-poltz": {
    "id": "belly-up-tavern:2027-02-20:steve-poltz",
@@ -18094,7 +18237,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-20:a-100s": {
    "id": "casbah:2027-02-20:a-100s",
@@ -18118,7 +18261,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-20:mouse-powell": {
    "id": "house-of-blues:2027-02-20:mouse-powell",
@@ -18169,7 +18312,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-02-20:raymond-lam": {
    "id": "pechanga-resort-casino:2027-02-20:raymond-lam",
@@ -18190,7 +18333,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-20:a-girl-edm-internet-club-party": {
    "id": "soda-bar:2027-02-20:a-girl-edm-internet-club-party",
@@ -18208,6 +18351,27 @@
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-22"
+  },
+  "soda-bar:2027-02-20:lia-juno": {
+   "id": "soda-bar:2027-02-20:lia-juno",
+   "date": "2027-02-20",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Lia Juno",
+    "A Girl-EDM & Internet Club Party"
+   ],
+   "artists": [
+    {
+     "name": "Lia Juno"
+    },
+    {
+     "name": "A Girl-EDM & Internet Club Party"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-20:big-d-and-the-kids-table": {
    "id": "the-holding-company:2027-02-20:big-d-and-the-kids-table",
@@ -18232,7 +18396,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-tower-bar:2027-02-20:bitchkiss": {
    "id": "the-tower-bar:2027-02-20:bitchkiss",
@@ -18257,7 +18421,7 @@
    ],
    "venue_url": "https://www.thetowerbar.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-21:steve-poltz": {
    "id": "belly-up-tavern:2027-02-21:steve-poltz",
@@ -18277,7 +18441,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-21:bad-suns": {
    "id": "house-of-blues:2027-02-21:bad-suns",
@@ -18305,7 +18469,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-21:small-brown-bike": {
    "id": "soda-bar:2027-02-21:small-brown-bike",
@@ -18330,7 +18494,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-22:hot-freaks": {
    "id": "house-of-blues:2027-02-22:hot-freaks",
@@ -18350,7 +18514,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-02-22:abbie-gamboa": {
    "id": "the-sound:2027-02-22:abbie-gamboa",
@@ -18369,7 +18533,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-23:by-george": {
    "id": "belly-up-tavern:2027-02-23:by-george",
@@ -18426,7 +18590,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-23:good-boy-daisy": {
    "id": "house-of-blues:2027-02-23:good-boy-daisy",
@@ -18466,7 +18630,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-23:the-mystery-lights": {
    "id": "soda-bar:2027-02-23:the-mystery-lights",
@@ -18483,7 +18647,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-24:l-a-b": {
    "id": "belly-up-tavern:2027-02-24:l-a-b",
@@ -18503,7 +18667,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-24:hot-8-brass-band": {
    "id": "casbah:2027-02-24:hot-8-brass-band",
@@ -18523,7 +18687,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-24:bears-in-trees": {
    "id": "house-of-blues:2027-02-24:bears-in-trees",
@@ -18544,7 +18708,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-24:trever-m-keith-lilly-hiatt": {
    "id": "soda-bar:2027-02-24:trever-m-keith-lilly-hiatt",
@@ -18561,7 +18725,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-25:paco-versailles": {
    "id": "belly-up-tavern:2027-02-25:paco-versailles",
@@ -18581,7 +18745,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-25:where-s-west": {
    "id": "casbah:2027-02-25:where-s-west",
@@ -18598,7 +18762,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-25:westwood": {
    "id": "house-of-blues:2027-02-25:westwood",
@@ -18619,7 +18783,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-25:gatta-morta": {
    "id": "soda-bar:2027-02-25:gatta-morta",
@@ -18636,7 +18800,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-25:north-by-north": {
    "id": "the-holding-company:2027-02-25:north-by-north",
@@ -18667,7 +18831,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-02-25:the-altons": {
    "id": "the-observatory-north-park:2027-02-25:the-altons",
@@ -18684,7 +18848,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-26:assisted-living": {
    "id": "belly-up-tavern:2027-02-26:assisted-living",
@@ -18705,7 +18869,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-26:the-brothers-comatose": {
    "id": "belly-up-tavern:2027-02-26:the-brothers-comatose",
@@ -18752,7 +18916,7 @@
    ],
    "venue_url": "https://dizzysjazz.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-02-26:dwight-yoakam": {
    "id": "harrah-s-resort-southern-california:2027-02-26:dwight-yoakam",
@@ -18772,7 +18936,7 @@
    ],
    "venue_url": "https://harrahssocal.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-26:emily-ann-roberts": {
    "id": "house-of-blues:2027-02-26:emily-ann-roberts",
@@ -18796,7 +18960,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-02-26:diggin-dirt": {
    "id": "music-box:2027-02-26:diggin-dirt",
@@ -18814,7 +18978,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-26:adventure-club-throwback-set": {
    "id": "nova-sd:2027-02-26:adventure-club-throwback-set",
@@ -18831,7 +18995,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-26:starbenders": {
    "id": "soda-bar:2027-02-26:starbenders",
@@ -18848,7 +19012,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-02-26:hauntu": {
    "id": "the-banshee:2027-02-26:hauntu",
@@ -18885,7 +19049,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-02-26:kenia-os": {
    "id": "the-magnolia:2027-02-26:kenia-os",
@@ -18905,7 +19069,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-02-26:passion-pit": {
    "id": "the-observatory-north-park:2027-02-26:passion-pit",
@@ -18922,7 +19086,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-27:melvin-seals-and-jgb": {
    "id": "belly-up-tavern:2027-02-27:melvin-seals-and-jgb",
@@ -18939,7 +19103,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-02-27:deerhoof": {
    "id": "casbah:2027-02-27:deerhoof",
@@ -18960,7 +19124,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "dizzy-s-jazz:2027-02-27:remembering-george-harrison": {
    "id": "dizzy-s-jazz:2027-02-27:remembering-george-harrison",
@@ -18994,7 +19158,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-02-27:dillon-francis": {
    "id": "nova-sd:2027-02-27:dillon-francis",
@@ -19011,7 +19175,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-02-27:sh-heri": {
    "id": "quartyard:2027-02-27:sh-heri",
@@ -19058,7 +19222,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-02-27:daily-bread": {
    "id": "soma:2027-02-27:daily-bread",
@@ -19083,7 +19247,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-02-27:alt-bloom-doublecamp": {
    "id": "the-holding-company:2027-02-27:alt-bloom-doublecamp",
@@ -19100,7 +19264,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-02-27:los-iracundos-franco": {
    "id": "the-magnolia:2027-02-27:los-iracundos-franco",
@@ -19125,7 +19289,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-02-27:joyce-wrice": {
    "id": "the-observatory-north-park:2027-02-27:joyce-wrice",
@@ -19154,7 +19318,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-02-27:trampled-by-turtles": {
    "id": "the-sound:2027-02-27:trampled-by-turtles",
@@ -19171,7 +19335,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-02-28:alex-ubago": {
    "id": "balboa-theatre:2027-02-28:alex-ubago",
@@ -19188,7 +19352,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-02-28:mike-love-solo": {
    "id": "belly-up-tavern:2027-02-28:mike-love-solo",
@@ -19205,7 +19369,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-02-28:andrea-bejar": {
    "id": "house-of-blues:2027-02-28:andrea-bejar",
@@ -19224,7 +19388,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-02-28:matt-faulk-friends-presented-by-public-domain": {
    "id": "quartyard:2027-02-28:matt-faulk-friends-presented-by-public-domain",
@@ -19241,7 +19405,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-02-28:blu-khrysis": {
    "id": "soda-bar:2027-02-28:blu-khrysis",
@@ -19262,7 +19426,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-02-28:yuridia": {
    "id": "viejas-arena:2027-02-28:yuridia",
@@ -19282,7 +19446,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-01:way-dynamic": {
    "id": "casbah:2027-03-01:way-dynamic",
@@ -19299,7 +19463,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-01:ulrika-spacek": {
    "id": "soda-bar:2027-03-01:ulrika-spacek",
@@ -19316,7 +19480,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-03-01:sylvan-esso": {
    "id": "the-sound:2027-03-01:sylvan-esso",
@@ -19337,7 +19501,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-02:marian-hill": {
    "id": "belly-up-tavern:2027-03-02:marian-hill",
@@ -19357,7 +19521,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-02:cloud-types": {
    "id": "casbah:2027-03-02:cloud-types",
@@ -19374,7 +19538,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-02:jack-jack": {
    "id": "house-of-blues:2027-03-02:jack-jack",
@@ -19394,7 +19558,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-03-02:james-marriott": {
    "id": "music-box:2027-03-02:james-marriott",
@@ -19413,7 +19577,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-03-02:2hollis": {
    "id": "petco-park:2027-03-02:2hollis",
@@ -19444,7 +19608,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-02:cloud-nothings": {
    "id": "soda-bar:2027-03-02:cloud-nothings",
@@ -19469,7 +19633,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-02:rayland-baxter": {
    "id": "the-observatory-north-park:2027-03-02:rayland-baxter",
@@ -19498,7 +19662,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-03:umphrey-s-mcgee": {
    "id": "belly-up-tavern:2027-03-03:umphrey-s-mcgee",
@@ -19518,7 +19682,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-03:braxton-keith": {
    "id": "house-of-blues:2027-03-03:braxton-keith",
@@ -19549,7 +19713,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-03:sparklmami": {
    "id": "soda-bar:2027-03-03:sparklmami",
@@ -19566,7 +19730,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-04:nena-anderson-s-dolly-parton-valentine": {
    "id": "belly-up-tavern:2027-03-04:nena-anderson-s-dolly-parton-valentine",
@@ -19583,7 +19747,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-04:crooked-fingers": {
    "id": "casbah:2027-03-04:crooked-fingers",
@@ -19604,7 +19768,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-04:danielle-ponder": {
    "id": "house-of-blues:2027-03-04:danielle-ponder",
@@ -19625,7 +19789,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-04:brakence": {
    "id": "soma:2027-03-04:brakence",
@@ -19646,7 +19810,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-05:journey-usa": {
    "id": "belly-up-tavern:2027-03-05:journey-usa",
@@ -19670,7 +19834,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-05:wasia-project": {
    "id": "house-of-blues:2027-03-05:wasia-project",
@@ -19690,7 +19854,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-03-05:ely-oaks": {
    "id": "nova-sd:2027-03-05:ely-oaks",
@@ -19709,7 +19873,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-05:christian-kuria": {
    "id": "quartyard:2027-03-05:christian-kuria",
@@ -19728,7 +19892,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-05:chelsea-cutler": {
    "id": "the-observatory-north-park:2027-03-05:chelsea-cutler",
@@ -19754,7 +19918,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-03-05:grace-potter": {
    "id": "the-sound:2027-03-05:grace-potter",
@@ -19775,7 +19939,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-03-05:elevation-worship": {
    "id": "viejas-arena:2027-03-05:elevation-worship",
@@ -19827,7 +19991,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-06:love-letter": {
    "id": "house-of-blues:2027-03-06:love-letter",
@@ -19846,7 +20010,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-03-06:moontricks": {
    "id": "music-box:2027-03-06:moontricks",
@@ -19867,7 +20031,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "nova-sd:2027-03-06:troyboi-360": {
    "id": "nova-sd:2027-03-06:troyboi-360",
@@ -19901,7 +20065,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-06:noche-de-cumbia": {
    "id": "quartyard:2027-03-06:noche-de-cumbia",
@@ -19918,7 +20082,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-06:dying-fetus": {
    "id": "soda-bar:2027-03-06:dying-fetus",
@@ -19943,7 +20107,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-03-06:marlon-asher": {
    "id": "the-holding-company:2027-03-06:marlon-asher",
@@ -19962,7 +20126,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-07:pete-yorn": {
    "id": "belly-up-tavern:2027-03-07:pete-yorn",
@@ -19983,7 +20147,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-07:grieves-grieves-horrorshow": {
    "id": "casbah:2027-03-07:grieves-grieves-horrorshow",
@@ -20004,7 +20168,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-07:sam-burchfield": {
    "id": "house-of-blues:2027-03-07:sam-burchfield",
@@ -20021,7 +20185,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-07:codefendants": {
    "id": "soma:2027-03-07:codefendants",
@@ -20042,7 +20206,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-07:as-i-lay-dying": {
    "id": "the-observatory-north-park:2027-03-07:as-i-lay-dying",
@@ -20071,7 +20235,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-09:they-might-be-giants": {
    "id": "belly-up-tavern:2027-03-09:they-might-be-giants",
@@ -20092,7 +20256,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-09:rebounder": {
    "id": "casbah:2027-03-09:rebounder",
@@ -20109,7 +20273,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-09:the-wilder-blue": {
    "id": "house-of-blues:2027-03-09:the-wilder-blue",
@@ -20126,7 +20290,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-09:goes-poppunk": {
    "id": "soda-bar:2027-03-09:goes-poppunk",
@@ -20143,7 +20307,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-10:lunasa": {
    "id": "belly-up-tavern:2027-03-10:lunasa",
@@ -20187,7 +20351,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-10:murphy-s-law": {
    "id": "casbah:2027-03-10:murphy-s-law",
@@ -20204,7 +20368,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-03-10:lunasa": {
    "id": "music-box:2027-03-10:lunasa",
@@ -20224,7 +20388,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-10:haywire": {
    "id": "soma:2027-03-10:haywire",
@@ -20244,7 +20408,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-10:beach-bunny": {
    "id": "the-observatory-north-park:2027-03-10:beach-bunny",
@@ -20265,7 +20429,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-11:g-love-special-sauce": {
    "id": "belly-up-tavern:2027-03-11:g-love-special-sauce",
@@ -20289,7 +20453,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-11:veggi": {
    "id": "soda-bar:2027-03-11:veggi",
@@ -20306,7 +20470,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-12:wayward-sons": {
    "id": "belly-up-tavern:2027-03-12:wayward-sons",
@@ -20348,7 +20512,7 @@
    ],
    "venue_url": "https://novasandiego.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-12:2027": {
    "id": "quartyard:2027-03-12:2027",
@@ -20384,7 +20548,7 @@
    ],
    "venue_url": "https://www.sdcivic.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-12:knoll": {
    "id": "soda-bar:2027-03-12:knoll",
@@ -20400,9 +20564,9 @@
     {
      "name": "Knoll",
      "official_url": "https://www.untoviewing.com/",
-     "listen_url": "https://knollgrind.bandcamp.com/track/as-spoken",
+     "listen_url": "https://knollgrind.bandcamp.com/track/inopportune",
      "listen_service": "Bandcamp",
-     "listen_title": "As Spoken"
+     "listen_title": "Inopportune"
     },
     {
      "name": "TEETH"
@@ -20413,7 +20577,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-12:liquid-stranger": {
    "id": "soma:2027-03-12:liquid-stranger",
@@ -20452,7 +20616,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-03-12:buena-vista-orchestra": {
    "id": "the-magnolia:2027-03-12:buena-vista-orchestra",
@@ -20471,7 +20635,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-12:chvrches": {
    "id": "the-observatory-north-park:2027-03-12:chvrches",
@@ -20491,7 +20655,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-03-13:el-as-medina": {
    "id": "balboa-theatre:2027-03-13:el-as-medina",
@@ -20511,7 +20675,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-13:penelope-road": {
    "id": "belly-up-tavern:2027-03-13:penelope-road",
@@ -20531,7 +20695,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "crssd:2027-03-13:disco-lines": {
    "id": "crssd:2027-03-13:disco-lines",
@@ -20842,7 +21006,7 @@
    ],
    "venue_url": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-13:beach-weather": {
    "id": "house-of-blues:2027-03-13:beach-weather",
@@ -20888,7 +21052,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-arena:2027-03-13:ella-langley": {
    "id": "pechanga-arena:2027-03-13:ella-langley",
@@ -20913,7 +21077,7 @@
    ],
    "venue_url": "https://www.pechangaarenasd.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-03-13:los-tigres-del-norte": {
    "id": "pechanga-resort-casino:2027-03-13:los-tigres-del-norte",
@@ -20933,7 +21097,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-03-13:wheeler-walker-jr": {
    "id": "the-sound:2027-03-13:wheeler-walker-jr",
@@ -20952,7 +21116,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-14:daniel-donato-s-cosmic-country": {
    "id": "belly-up-tavern:2027-03-14:daniel-donato-s-cosmic-country",
@@ -20969,7 +21133,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-14:southall": {
    "id": "house-of-blues:2027-03-14:southall",
@@ -20986,7 +21150,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-14:luke-chiang": {
    "id": "the-observatory-north-park:2027-03-14:luke-chiang",
@@ -21003,7 +21167,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-15:young-dubliners": {
    "id": "belly-up-tavern:2027-03-15:young-dubliners",
@@ -21025,7 +21189,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-03-15:little-big": {
    "id": "music-box:2027-03-15:little-big",
@@ -21045,7 +21209,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-16:crush-40": {
    "id": "house-of-blues:2027-03-16:crush-40",
@@ -21064,7 +21228,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-03-16:saxsquatch": {
    "id": "music-box:2027-03-16:saxsquatch",
@@ -21085,7 +21249,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-16:sevendust": {
    "id": "the-observatory-north-park:2027-03-16:sevendust",
@@ -21106,7 +21270,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-17:tori-kelly": {
    "id": "house-of-blues:2027-03-17:tori-kelly",
@@ -21123,7 +21287,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-17:lady-radiator": {
    "id": "quartyard:2027-03-17:lady-radiator",
@@ -21148,7 +21312,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-17:bay-ledges": {
    "id": "soda-bar:2027-03-17:bay-ledges",
@@ -21165,7 +21329,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-03-17:black-jacket-symphony": {
    "id": "the-magnolia:2027-03-17:black-jacket-symphony",
@@ -21182,7 +21346,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-18:cursive": {
    "id": "belly-up-tavern:2027-03-18:cursive",
@@ -21203,7 +21367,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-18:gwenifer-raymond": {
    "id": "casbah:2027-03-18:gwenifer-raymond",
@@ -21224,7 +21388,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-18:kami-kehoe": {
    "id": "house-of-blues:2027-03-18:kami-kehoe",
@@ -21248,7 +21412,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-18:winyah": {
    "id": "house-of-blues:2027-03-18:winyah",
@@ -21285,7 +21449,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-19:wild-child": {
    "id": "belly-up-tavern:2027-03-19:wild-child",
@@ -21306,7 +21470,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-19:noah-gundersen": {
    "id": "soda-bar:2027-03-19:noah-gundersen",
@@ -21352,7 +21516,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-19:aurorawave": {
    "id": "soma:2027-03-19:aurorawave",
@@ -21369,7 +21533,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-03-19:punk-rock-rodeo-hotel-weekend-passes": {
    "id": "the-holding-company:2027-03-19:punk-rock-rodeo-hotel-weekend-passes",
@@ -21407,7 +21571,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-03-19:twin-temple": {
    "id": "the-observatory-north-park:2027-03-19:twin-temple",
@@ -21431,7 +21595,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-20:matisyahu": {
    "id": "belly-up-tavern:2027-03-20:matisyahu",
@@ -21448,7 +21612,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-20:caiola": {
    "id": "casbah:2027-03-20:caiola",
@@ -21469,7 +21633,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-03-20:brett-young": {
    "id": "harrah-s-resort-southern-california:2027-03-20:brett-young",
@@ -21486,7 +21650,7 @@
    ],
    "venue_url": "https://harrahssocal.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-20:noah-rinker": {
    "id": "house-of-blues:2027-03-20:noah-rinker",
@@ -21503,7 +21667,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-20:vacations": {
    "id": "soma:2027-03-20:vacations",
@@ -21532,7 +21696,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-03-20:punk-rock-rodeo-saturday-day-pass": {
    "id": "the-holding-company:2027-03-20:punk-rock-rodeo-saturday-day-pass",
@@ -21549,7 +21713,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-21:matisyahu": {
    "id": "belly-up-tavern:2027-03-21:matisyahu",
@@ -21566,7 +21730,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-21:we-are-scientists": {
    "id": "casbah:2027-03-21:we-are-scientists",
@@ -21586,7 +21750,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-21:nile": {
    "id": "house-of-blues:2027-03-21:nile",
@@ -21626,7 +21790,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-21:bo-staloch": {
    "id": "soma:2027-03-21:bo-staloch",
@@ -21650,7 +21814,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-22:delivery": {
    "id": "casbah:2027-03-22:delivery",
@@ -21667,7 +21831,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-22:lily-seabird": {
    "id": "soda-bar:2027-03-22:lily-seabird",
@@ -21691,7 +21855,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-23:oscar-lindsey": {
    "id": "house-of-blues:2027-03-23:oscar-lindsey",
@@ -21708,7 +21872,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-24:surfing-for-daisy": {
    "id": "casbah:2027-03-24:surfing-for-daisy",
@@ -21729,7 +21893,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-24:rio-romeo": {
    "id": "house-of-blues:2027-03-24:rio-romeo",
@@ -21746,7 +21910,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-24:susannah-joffe": {
    "id": "quartyard:2027-03-24:susannah-joffe",
@@ -21767,7 +21931,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-24:wild-pink": {
    "id": "soda-bar:2027-03-24:wild-pink",
@@ -21788,7 +21952,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-25:nick-aiello": {
    "id": "belly-up-tavern:2027-03-25:nick-aiello",
@@ -21805,7 +21969,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-25:is-doomed-hudson-freeman": {
    "id": "casbah:2027-03-25:is-doomed-hudson-freeman",
@@ -21826,7 +21990,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-25:frank-turner-the-sleeping-souls": {
    "id": "house-of-blues:2027-03-25:frank-turner-the-sleeping-souls",
@@ -21871,7 +22035,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-25:world-news": {
    "id": "soda-bar:2027-03-25:world-news",
@@ -21888,7 +22052,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-26:pato-banton": {
    "id": "belly-up-tavern:2027-03-26:pato-banton",
@@ -21913,7 +22077,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-03-26:worldpeace-dmt": {
    "id": "casbah:2027-03-26:worldpeace-dmt",
@@ -21930,7 +22094,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "harrah-s-resort-southern-california:2027-03-26:the-midtown-men": {
    "id": "harrah-s-resort-southern-california:2027-03-26:the-midtown-men",
@@ -21969,7 +22133,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "jacobs-music-center:2027-03-26:the-midtown-men": {
    "id": "jacobs-music-center:2027-03-26:the-midtown-men",
@@ -21987,7 +22151,7 @@
    ],
    "venue_url": "https://www.sandiegosymphony.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-03-26:harry-styles-night": {
    "id": "the-holding-company:2027-03-26:harry-styles-night",
@@ -22004,7 +22168,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-27:chasing-abbey": {
    "id": "belly-up-tavern:2027-03-27:chasing-abbey",
@@ -22024,7 +22188,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-27:sh-heri": {
    "id": "quartyard:2027-03-27:sh-heri",
@@ -22045,7 +22209,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-03-27:w-knuckleheadz": {
    "id": "soda-bar:2027-03-27:w-knuckleheadz",
@@ -22078,7 +22242,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-27:george-clanton": {
    "id": "soma:2027-03-27:george-clanton",
@@ -22099,7 +22263,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-28:the-paladins": {
    "id": "belly-up-tavern:2027-03-28:the-paladins",
@@ -22120,7 +22284,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-28:orca": {
    "id": "house-of-blues:2027-03-28:orca",
@@ -22141,7 +22305,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-28:hans-williams": {
    "id": "soma:2027-03-28:hans-williams",
@@ -22161,7 +22325,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-03-30:anders-osborne": {
    "id": "belly-up-tavern:2027-03-30:anders-osborne",
@@ -22178,7 +22342,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-03-30:gotts-street-park": {
    "id": "house-of-blues:2027-03-30:gotts-street-park",
@@ -22197,7 +22361,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-03-30:gyedu-blay-ambolley": {
    "id": "quartyard:2027-03-30:gyedu-blay-ambolley",
@@ -22214,7 +22378,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-03-31:gus-dapperton": {
    "id": "soma:2027-03-31:gus-dapperton",
@@ -22238,7 +22402,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-03-31:xscape": {
    "id": "the-magnolia:2027-03-31:xscape",
@@ -22255,7 +22419,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-03-31:dancing-with-the-stars": {
    "id": "viejas-arena:2027-03-31:dancing-with-the-stars",
@@ -22289,7 +22453,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-04-02:fey": {
    "id": "balboa-theatre:2027-04-02:fey",
@@ -22306,7 +22470,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-02:ricky-montgomery": {
    "id": "house-of-blues:2027-04-02:ricky-montgomery",
@@ -22330,7 +22494,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-04-02:forever-grey": {
    "id": "the-banshee:2027-04-02:forever-grey",
@@ -22350,7 +22514,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-04-02:kash-d-out": {
    "id": "the-holding-company:2027-04-02:kash-d-out",
@@ -22369,7 +22533,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-03:valencia-grace": {
    "id": "house-of-blues:2027-04-03:valencia-grace",
@@ -22388,7 +22552,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-04-03:meldrop": {
    "id": "soda-bar:2027-04-03:meldrop",
@@ -22409,7 +22573,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-04:the-devil-makes-three": {
    "id": "belly-up-tavern:2027-04-04:the-devil-makes-three",
@@ -22426,7 +22590,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-04:mike-watt": {
    "id": "casbah:2027-04-04:mike-watt",
@@ -22435,7 +22599,8 @@
    "city": "San Diego",
    "performers": [
     "mike watt",
-    "the missingmen"
+    "the missingmen",
+    "La Mouche"
    ],
    "artists": [
     {
@@ -22443,11 +22608,14 @@
     },
     {
      "name": "the missingmen"
+    },
+    {
+     "name": "La Mouche"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-04:delta-sleep": {
    "id": "soma:2027-04-04:delta-sleep",
@@ -22464,7 +22632,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-04-04:drakulas": {
    "id": "the-holding-company:2027-04-04:drakulas",
@@ -22481,7 +22649,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-05:meshell-ndegeocello": {
    "id": "belly-up-tavern:2027-04-05:meshell-ndegeocello",
@@ -22501,7 +22669,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-06:the-palms": {
    "id": "belly-up-tavern:2027-04-06:the-palms",
@@ -22521,7 +22689,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-06:nothing-but-thieves": {
    "id": "soma:2027-04-06:nothing-but-thieves",
@@ -22541,7 +22709,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-07:jeffrey-lewis-the-voltage": {
    "id": "casbah:2027-04-07:jeffrey-lewis-the-voltage",
@@ -22558,7 +22726,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-07:four-year-strong": {
    "id": "house-of-blues:2027-04-07:four-year-strong",
@@ -22599,7 +22767,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-04-07:gorilla-biscuits": {
    "id": "the-observatory-north-park:2027-04-07:gorilla-biscuits",
@@ -22632,7 +22800,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-08:the-california-honeydrops": {
    "id": "belly-up-tavern:2027-04-08:the-california-honeydrops",
@@ -22653,7 +22821,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-08:narrow-head": {
    "id": "soma:2027-04-08:narrow-head",
@@ -22682,7 +22850,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-09:the-california-honeydrops": {
    "id": "belly-up-tavern:2027-04-09:the-california-honeydrops",
@@ -22703,7 +22871,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-09:tim-barry": {
    "id": "casbah:2027-04-09:tim-barry",
@@ -22736,7 +22904,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-04-09:babes-in-canyon": {
    "id": "the-holding-company:2027-04-09:babes-in-canyon",
@@ -22756,7 +22924,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-04-09:the-starting-line": {
    "id": "the-observatory-north-park:2027-04-09:the-starting-line",
@@ -22776,7 +22944,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-10:jerry-s-middle-finger": {
    "id": "belly-up-tavern:2027-04-10:jerry-s-middle-finger",
@@ -22794,7 +22962,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-04-10:bonnie-raitt": {
    "id": "humphreys-concerts-by-the-bay:2027-04-10:bonnie-raitt",
@@ -22811,7 +22979,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-10:movements": {
    "id": "soma:2027-04-10:movements",
@@ -22840,7 +23008,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-04-10:midnight-riders": {
    "id": "the-holding-company:2027-04-10:midnight-riders",
@@ -22857,7 +23025,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-04-10:guster": {
    "id": "the-sound:2027-04-10:guster",
@@ -22874,7 +23042,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-11:martin-sexton": {
    "id": "belly-up-tavern:2027-04-11:martin-sexton",
@@ -22895,7 +23063,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-11:almost-a-m": {
    "id": "casbah:2027-04-11:almost-a-m",
@@ -22916,7 +23084,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-11:rocco": {
    "id": "house-of-blues:2027-04-11:rocco",
@@ -22933,7 +23101,24 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "humphreys-concerts-by-the-bay:2027-04-11:bonnie-raitt": {
+   "id": "humphreys-concerts-by-the-bay:2027-04-11:bonnie-raitt",
+   "date": "2027-04-11",
+   "venue": "Humphreys Concerts By the Bay",
+   "city": "San Diego",
+   "performers": [
+    "Bonnie Raitt"
+   ],
+   "artists": [
+    {
+     "name": "Bonnie Raitt"
+    }
+   ],
+   "venue_url": "https://www.humphreysconcerts.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-11:ninth-key": {
    "id": "soma:2027-04-11:ninth-key",
@@ -22953,7 +23138,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-13:okonski": {
    "id": "casbah:2027-04-13:okonski",
@@ -22970,7 +23155,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-15:robert-lester-folsom": {
    "id": "belly-up-tavern:2027-04-15:robert-lester-folsom",
@@ -22987,7 +23172,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-04-15:son-rompe-pera": {
    "id": "music-box:2027-04-15:son-rompe-pera",
@@ -23004,7 +23189,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-16:the-castellows": {
    "id": "belly-up-tavern:2027-04-16:the-castellows",
@@ -23024,7 +23209,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-04-16:earth-tongue": {
    "id": "soda-bar:2027-04-16:earth-tongue",
@@ -23041,7 +23226,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-04-16:enter-shikari": {
    "id": "the-observatory-north-park:2027-04-16:enter-shikari",
@@ -23066,7 +23251,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-holding-company:2027-04-17:wacken-metal-battle-usa": {
    "id": "the-holding-company:2027-04-17:wacken-metal-battle-usa",
@@ -23083,7 +23268,7 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-04-17:the-morgan-wallen-experience": {
    "id": "the-sound:2027-04-17:the-morgan-wallen-experience",
@@ -23100,7 +23285,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-18:the-uninvited-la-winter": {
    "id": "belly-up-tavern:2027-04-18:the-uninvited-la-winter",
@@ -23117,7 +23302,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-04-18:jesse-joy": {
    "id": "petco-park:2027-04-18:jesse-joy",
@@ -23154,7 +23339,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-rady-shell:2027-04-18:yuri": {
    "id": "the-rady-shell:2027-04-18:yuri",
@@ -23181,7 +23366,24 @@
    ],
    "venue_url": "https://theshell.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "soda-bar:2027-04-19:jesse-beaman": {
+   "id": "soda-bar:2027-04-19:jesse-beaman",
+   "date": "2027-04-19",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Jesse Beaman"
+   ],
+   "artists": [
+    {
+     "name": "Jesse Beaman"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-04-20:mike": {
    "id": "quartyard:2027-04-20:mike",
@@ -23198,7 +23400,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-04-20:fonseca": {
    "id": "the-magnolia:2027-04-20:fonseca",
@@ -23218,7 +23420,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-21:the-motels": {
    "id": "belly-up-tavern:2027-04-21:the-motels",
@@ -23239,7 +23441,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-04-21:mei-semones": {
    "id": "music-box:2027-04-21:mei-semones",
@@ -23264,7 +23466,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "north-island-credit-union-amphitheatre:2027-04-22:iron-maiden": {
    "id": "north-island-credit-union-amphitheatre:2027-04-22:iron-maiden",
@@ -23298,7 +23500,7 @@
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-22:president": {
    "id": "soma:2027-04-22:president",
@@ -23338,7 +23540,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-23:the-robert-cray-band": {
    "id": "belly-up-tavern:2027-04-23:the-robert-cray-band",
@@ -23355,7 +23557,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-23:korpiklaani": {
    "id": "house-of-blues:2027-04-23:korpiklaani",
@@ -23380,7 +23582,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-arena:2027-04-23:feid": {
    "id": "pechanga-arena:2027-04-23:feid",
@@ -23399,7 +23601,7 @@
    ],
    "venue_url": "https://www.pechangaarenasd.com/",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-04-23:carly-rae-jepsen": {
    "id": "petco-park:2027-04-23:carly-rae-jepsen",
@@ -23426,7 +23628,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-23:mayday-parade": {
    "id": "soma:2027-04-23:mayday-parade",
@@ -23451,7 +23653,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-24:red-aunts": {
    "id": "casbah:2027-04-24:red-aunts",
@@ -23476,7 +23678,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-24:los-aut-nticos-decadentes": {
    "id": "house-of-blues:2027-04-24:los-aut-nticos-decadentes",
@@ -23493,7 +23695,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-04-24:sasha-keable": {
    "id": "the-observatory-north-park:2027-04-24:sasha-keable",
@@ -23514,7 +23716,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-04-24:lsdream": {
    "id": "the-sound:2027-04-24:lsdream",
@@ -23552,7 +23754,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-25:conor-oberst": {
    "id": "belly-up-tavern:2027-04-25:conor-oberst",
@@ -23569,7 +23771,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-25:rec-hall": {
    "id": "house-of-blues:2027-04-25:rec-hall",
@@ -23589,7 +23791,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-26:conor-oberst": {
    "id": "belly-up-tavern:2027-04-26:conor-oberst",
@@ -23606,7 +23808,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-04-27:tony-hadley": {
    "id": "the-magnolia:2027-04-27:tony-hadley",
@@ -23623,7 +23825,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-04-27:the-simon-garfunkel-story": {
    "id": "the-sound:2027-04-27:the-simon-garfunkel-story",
@@ -23661,7 +23863,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-04-29:the-sergio-mendes-band": {
    "id": "belly-up-tavern:2027-04-29:the-sergio-mendes-band",
@@ -23678,7 +23880,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-04-29:forager": {
    "id": "casbah:2027-04-29:forager",
@@ -23695,7 +23897,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-04-29:steely-dead": {
    "id": "music-box:2027-04-29:steely-dead",
@@ -23713,7 +23915,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-29:macseal": {
    "id": "soma:2027-04-29:macseal",
@@ -23742,7 +23944,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-04-29:slash": {
    "id": "the-sound:2027-04-29:slash",
@@ -23763,7 +23965,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-04-29:slash-feat-myles-kennedy-and-the-conspirators": {
    "id": "the-sound:2027-04-29:slash-feat-myles-kennedy-and-the-conspirators",
@@ -23799,7 +24001,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-04-30:terrian": {
    "id": "house-of-blues:2027-04-30:terrian",
@@ -23819,7 +24021,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-04-30:michael-shannon-jason-narducy": {
    "id": "music-box:2027-04-30:michael-shannon-jason-narducy",
@@ -23836,7 +24038,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-04-30:veaux-the-hyperdeath-tour": {
    "id": "soda-bar:2027-04-30:veaux-the-hyperdeath-tour",
@@ -23853,7 +24055,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-04-30:spencer-sutherland": {
    "id": "soma:2027-04-30:spencer-sutherland",
@@ -23870,7 +24072,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-04-30:josiah-queen": {
    "id": "viejas-arena:2027-04-30:josiah-queen",
@@ -23890,7 +24092,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-05-01:tally-hall": {
    "id": "belly-up-tavern:2027-05-01:tally-hall",
@@ -23929,7 +24131,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-01:shadow-of-intent": {
    "id": "house-of-blues:2027-05-01:shadow-of-intent",
@@ -23972,7 +24174,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-05-01:the-interrupters": {
    "id": "soma:2027-05-01:the-interrupters",
@@ -24003,7 +24205,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-05-01:couch": {
    "id": "the-observatory-north-park:2027-05-01:couch",
@@ -24024,7 +24226,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-05-01:tally-hall": {
    "id": "the-sound:2027-05-01:tally-hall",
@@ -24045,7 +24247,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-05-01:queens-of-the-stone-age": {
    "id": "viejas-arena:2027-05-01:queens-of-the-stone-age",
@@ -24082,7 +24284,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-casino:2027-05-01:zz-top": {
    "id": "viejas-casino:2027-05-01:zz-top",
@@ -24099,7 +24301,7 @@
    ],
    "venue_url": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "jacobs-music-center:2027-05-02:deva-premal": {
    "id": "jacobs-music-center:2027-05-02:deva-premal",
@@ -24124,7 +24326,7 @@
    ],
    "venue_url": "https://www.sandiegosymphony.org/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-05-03:the-longest-johns": {
    "id": "music-box:2027-05-03:the-longest-johns",
@@ -24141,7 +24343,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-05-04:al-stewart": {
    "id": "belly-up-tavern:2027-05-04:al-stewart",
@@ -24161,7 +24363,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-04:adam-doleac": {
    "id": "house-of-blues:2027-05-04:adam-doleac",
@@ -24178,7 +24380,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-05-04:wilco": {
    "id": "humphreys-concerts-by-the-bay:2027-05-04:wilco",
@@ -24195,7 +24397,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-05-05:wilco": {
    "id": "humphreys-concerts-by-the-bay:2027-05-05:wilco",
@@ -24212,7 +24414,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-05-05:hotel-mira": {
    "id": "soda-bar:2027-05-05:hotel-mira",
@@ -24237,7 +24439,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-05-05:goldie-boutilier": {
    "id": "the-observatory-north-park:2027-05-05:goldie-boutilier",
@@ -24258,7 +24460,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-05-05:silversun-pickups": {
    "id": "the-sound:2027-05-05:silversun-pickups",
@@ -24279,7 +24481,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-06:alaska-thunderfuck": {
    "id": "house-of-blues:2027-05-06:alaska-thunderfuck",
@@ -24299,7 +24501,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-05-06:slaughter-the-dogs": {
    "id": "soda-bar:2027-05-06:slaughter-the-dogs",
@@ -24327,7 +24529,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-07:cleopatrick": {
    "id": "house-of-blues:2027-05-07:cleopatrick",
@@ -24348,7 +24550,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-05-07:too-many-zooz": {
    "id": "music-box:2027-05-07:too-many-zooz",
@@ -24369,7 +24571,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-05-07:rehash": {
    "id": "quartyard:2027-05-07:rehash",
@@ -24386,7 +24588,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-05-07:luka-sulic": {
    "id": "the-magnolia:2027-05-07:luka-sulic",
@@ -24404,7 +24606,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-08:chuwi": {
    "id": "house-of-blues:2027-05-08:chuwi",
@@ -24421,7 +24623,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-05-09:madness": {
    "id": "petco-park:2027-05-09:madness",
@@ -24442,7 +24644,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-05-09:ryley-walker": {
    "id": "soda-bar:2027-05-09:ryley-walker",
@@ -24459,7 +24661,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-05-09:mariachi-champana-nevin": {
    "id": "the-magnolia:2027-05-09:mariachi-champana-nevin",
@@ -24476,7 +24678,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-05-12:the-chameleons": {
    "id": "casbah:2027-05-12:the-chameleons",
@@ -24497,7 +24699,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-05-13:north-america-2027-peel-dream-magazine": {
    "id": "casbah:2027-05-13:north-america-2027-peel-dream-magazine",
@@ -24518,7 +24720,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-05-13:hurray-for-the-riff-raff": {
    "id": "quartyard:2027-05-13:hurray-for-the-riff-raff",
@@ -24535,7 +24737,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "snapdragon-stadium:2027-05-13:metallica": {
    "id": "snapdragon-stadium:2027-05-13:metallica",
@@ -24570,7 +24772,7 @@
    ],
    "venue_url": "https://www.snapdragonstadium.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-05-14:john-splithoff": {
    "id": "belly-up-tavern:2027-05-14:john-splithoff",
@@ -24589,7 +24791,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-16:westside-cowboy": {
    "id": "house-of-blues:2027-05-16:westside-cowboy",
@@ -24610,7 +24812,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-05-16:the-chats": {
    "id": "soma:2027-05-16:the-chats",
@@ -24645,7 +24847,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-05-16:cavetown": {
    "id": "the-observatory-north-park:2027-05-16:cavetown",
@@ -24673,7 +24875,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "north-island-credit-union-amphitheatre:2027-05-18:megadeth": {
    "id": "north-island-credit-union-amphitheatre:2027-05-18:megadeth",
@@ -24698,7 +24900,7 @@
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-19:keo": {
    "id": "house-of-blues:2027-05-19:keo",
@@ -24718,7 +24920,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-05-20:leo-middea": {
    "id": "music-box:2027-05-20:leo-middea",
@@ -24735,7 +24937,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-05-21:cg5": {
    "id": "casbah:2027-05-21:cg5",
@@ -24752,7 +24954,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-05-21:powerman-5000": {
    "id": "house-of-blues:2027-05-21:powerman-5000",
@@ -24778,7 +24980,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-05-21:marc-scibilia": {
    "id": "music-box:2027-05-21:marc-scibilia",
@@ -24795,7 +24997,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-05-21:el-fantasma": {
    "id": "pechanga-resort-casino:2027-05-21:el-fantasma",
@@ -24816,7 +25018,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-05-21:the-gamer-tour": {
    "id": "quartyard:2027-05-21:the-gamer-tour",
@@ -24833,7 +25035,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-05-21:diiv": {
    "id": "the-observatory-north-park:2027-05-21:diiv",
@@ -24861,7 +25063,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-05-21:calvin-harris": {
    "id": "viejas-arena:2027-05-21:calvin-harris",
@@ -24881,7 +25083,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-05-22:whitney": {
    "id": "music-box:2027-05-22:whitney",
@@ -24902,7 +25104,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-05-22:enjambre": {
    "id": "soma:2027-05-22:enjambre",
@@ -24921,7 +25123,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-observatory-north-park:2027-05-22:midnight-generation": {
    "id": "the-observatory-north-park:2027-05-22:midnight-generation",
@@ -24942,7 +25144,7 @@
    ],
    "venue_url": "https://www.observatorysd.com",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-05-22:calvin-harris": {
    "id": "viejas-arena:2027-05-22:calvin-harris",
@@ -24962,7 +25164,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-05-23:madra-salach": {
    "id": "casbah:2027-05-23:madra-salach",
@@ -24979,7 +25181,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "viejas-arena:2027-05-23:calvin-harris": {
    "id": "viejas-arena:2027-05-23:calvin-harris",
@@ -24999,7 +25201,7 @@
    ],
    "venue_url": "https://as.sdsu.edu/viejas_arena/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-05-24:two-door-cinema-club": {
    "id": "the-sound:2027-05-24:two-door-cinema-club",
@@ -25026,7 +25228,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-05-25:stray-kids": {
    "id": "petco-park:2027-05-25:stray-kids",
@@ -25043,7 +25245,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "casbah:2027-05-27:runner-and-bobby": {
    "id": "casbah:2027-05-27:runner-and-bobby",
@@ -25060,7 +25262,7 @@
    ],
    "venue_url": "https://www.casbahmusic.com/",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-05-31:heart": {
    "id": "pechanga-resort-casino:2027-05-31:heart",
@@ -25077,7 +25279,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-rady-shell:2027-06-02:crowded-house": {
    "id": "the-rady-shell:2027-06-02:crowded-house",
@@ -25097,7 +25299,7 @@
    ],
    "venue_url": "https://theshell.org/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-06-04:hazlett": {
    "id": "music-box:2027-06-04:hazlett",
@@ -25123,7 +25325,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "quartyard:2027-06-05:east-village-blues-festival": {
    "id": "quartyard:2027-06-05:east-village-blues-festival",
@@ -25140,7 +25342,7 @@
    ],
    "venue_url": "https://quartyardsd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soma:2027-06-05:ocean-alley": {
    "id": "soma:2027-06-05:ocean-alley",
@@ -25161,7 +25363,7 @@
    ],
    "venue_url": "https://www.somasandiego.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-06-06:nsqk": {
    "id": "house-of-blues:2027-06-06:nsqk",
@@ -25180,7 +25382,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "north-island-credit-union-amphitheatre:2027-06-08:a-perfect-circle": {
    "id": "north-island-credit-union-amphitheatre:2027-06-08:a-perfect-circle",
@@ -25207,7 +25409,7 @@
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-06-10:hippie-sabotage": {
    "id": "house-of-blues:2027-06-10:hippie-sabotage",
@@ -25224,7 +25426,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "house-of-blues:2027-06-12:tx2": {
    "id": "house-of-blues:2027-06-12:tx2",
@@ -25249,7 +25451,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-06-15:boogie-belgique": {
    "id": "soda-bar:2027-06-15:boogie-belgique",
@@ -25266,7 +25468,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "north-island-credit-union-amphitheatre:2027-06-18:creed": {
    "id": "north-island-credit-union-amphitheatre:2027-06-18:creed",
@@ -25304,7 +25506,7 @@
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-banshee:2027-06-18:uncle-strut": {
    "id": "the-banshee:2027-06-18:uncle-strut",
@@ -25325,7 +25527,7 @@
    ],
    "venue_url": "https://thebansheebar.com/",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-rady-shell:2027-06-18:third-eye-blind": {
    "id": "the-rady-shell:2027-06-18:third-eye-blind",
@@ -25360,7 +25562,7 @@
    ],
    "venue_url": "https://theshell.org/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "queen-bee-s:2027-06-19:summer-nights": {
    "id": "queen-bee-s:2027-06-19:summer-nights",
@@ -25377,7 +25579,7 @@
    ],
    "venue_url": "https://www.queenbeessd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-06-21:yo-la-tengo": {
    "id": "belly-up-tavern:2027-06-21:yo-la-tengo",
@@ -25394,7 +25596,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-06-21:donny-osmond": {
    "id": "the-magnolia:2027-06-21:donny-osmond",
@@ -25414,7 +25616,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-06-22:yo-la-tengo": {
    "id": "belly-up-tavern:2027-06-22:yo-la-tengo",
@@ -25431,7 +25633,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-06-22:brit-floyd": {
    "id": "the-magnolia:2027-06-22:brit-floyd",
@@ -25448,7 +25650,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-magnolia:2027-06-23:brit-floyd": {
    "id": "the-magnolia:2027-06-23:brit-floyd",
@@ -25465,7 +25667,7 @@
    ],
    "venue_url": "https://www.magnoliasd.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soda-bar:2027-06-26:vlad-holiday": {
    "id": "soda-bar:2027-06-26:vlad-holiday",
@@ -25482,7 +25684,7 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-06-27:chicago": {
    "id": "humphreys-concerts-by-the-bay:2027-06-27:chicago",
@@ -25502,7 +25704,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-06-28:chicago": {
    "id": "humphreys-concerts-by-the-bay:2027-06-28:chicago",
@@ -25522,7 +25724,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-07-07:ambrosia": {
    "id": "belly-up-tavern:2027-07-07:ambrosia",
@@ -25541,7 +25743,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-07-09:the-white-buffalo": {
    "id": "belly-up-tavern:2027-07-09:the-white-buffalo",
@@ -25558,7 +25760,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-rady-shell:2027-07-09:lizzy-mcalpine": {
    "id": "the-rady-shell:2027-07-09:lizzy-mcalpine",
@@ -25595,7 +25797,7 @@
    ],
    "venue_url": "https://theshell.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-07-10:the-white-buffalo": {
    "id": "belly-up-tavern:2027-07-10:the-white-buffalo",
@@ -25612,7 +25814,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "north-island-credit-union-amphitheatre:2027-07-10:stick-figure": {
    "id": "north-island-credit-union-amphitheatre:2027-07-10:stick-figure",
@@ -25647,7 +25849,7 @@
    ],
    "venue_url": "https://www.northislandcreditunionamp.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "queen-bee-s:2027-07-10:ciscaux": {
    "id": "queen-bee-s:2027-07-10:ciscaux",
@@ -25666,7 +25868,7 @@
    ],
    "venue_url": "https://www.queenbeessd.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-07-18:jewel": {
    "id": "humphreys-concerts-by-the-bay:2027-07-18:jewel",
@@ -25686,7 +25888,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-arena:2027-07-18:slayyyter": {
    "id": "pechanga-arena:2027-07-18:slayyyter",
@@ -25707,7 +25909,7 @@
    ],
    "venue_url": "https://www.pechangaarenasd.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park-gallagher-square:2027-07-18:the-teskey-brothers": {
    "id": "petco-park-gallagher-square:2027-07-18:the-teskey-brothers",
@@ -25728,7 +25930,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark/gallagher-square",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-07-18:durand-jones-the-indications": {
    "id": "petco-park:2027-07-18:durand-jones-the-indications",
@@ -25749,7 +25951,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pacific-highlands-ranch:2027-07-23:gaby-aparicio": {
    "id": "pacific-highlands-ranch:2027-07-23:gaby-aparicio",
@@ -25783,7 +25985,7 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-08-07:ben-rector": {
    "id": "humphreys-concerts-by-the-bay:2027-08-07:ben-rector",
@@ -25808,7 +26010,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-rady-shell:2027-08-07:king-gizzard-and-the-lizard-wizard": {
    "id": "the-rady-shell:2027-08-07:king-gizzard-and-the-lizard-wizard",
@@ -25825,7 +26027,7 @@
    ],
    "venue_url": "https://theshell.org/",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-08-17:fall-out-boy": {
    "id": "petco-park:2027-08-17:fall-out-boy",
@@ -25858,7 +26060,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-08-19:yacht-rock-revue": {
    "id": "humphreys-concerts-by-the-bay:2027-08-19:yacht-rock-revue",
@@ -25875,7 +26077,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "humphreys-concerts-by-the-bay:2027-08-20:mat-kearney": {
    "id": "humphreys-concerts-by-the-bay:2027-08-20:mat-kearney",
@@ -25895,7 +26097,7 @@
    ],
    "venue_url": "https://www.humphreysconcerts.com/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "balboa-theatre:2027-08-21:stephen-bishop": {
    "id": "balboa-theatre:2027-08-21:stephen-bishop",
@@ -25930,7 +26132,7 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "belly-up-tavern:2027-09-09:windhand": {
    "id": "belly-up-tavern:2027-09-09:windhand",
@@ -25957,7 +26159,7 @@
    ],
    "venue_url": "https://bellyup.com/",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "petco-park:2027-09-12:forrest-frank": {
    "id": "petco-park:2027-09-12:forrest-frank",
@@ -25978,7 +26180,7 @@
    ],
    "venue_url": "https://www.mlb.com/padres/ballpark",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-09-14:earth-wind-fire": {
    "id": "pechanga-resort-casino:2027-09-14:earth-wind-fire",
@@ -25995,7 +26197,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "pechanga-resort-casino:2027-09-15:earth-wind-fire": {
    "id": "pechanga-resort-casino:2027-09-15:earth-wind-fire",
@@ -26012,7 +26214,7 @@
    ],
    "venue_url": "https://www.pechanga.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-09-19:reel-big-fish": {
    "id": "the-sound:2027-09-19:reel-big-fish",
@@ -26029,7 +26231,28 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  "balboa-theatre:2027-10-10:mei-lan": {
+   "id": "balboa-theatre:2027-10-10:mei-lan",
+   "date": "2027-10-10",
+   "venue": "Balboa Theatre",
+   "city": "San Diego",
+   "performers": [
+    "Mei-Lan",
+    "Ali Pervez Mehdi"
+   ],
+   "artists": [
+    {
+     "name": "Mei-Lan"
+    },
+    {
+     "name": "Ali Pervez Mehdi"
+    }
+   ],
+   "venue_url": "https://www.balboatheatre.org/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   "music-box:2027-10-15:the-flatliners": {
    "id": "music-box:2027-10-15:the-flatliners",
@@ -26046,7 +26269,7 @@
    ],
    "venue_url": "https://www.musicboxsd.com/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-sound:2027-10-19:ed-maverick": {
    "id": "the-sound:2027-10-19:ed-maverick",
@@ -26063,7 +26286,7 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-10-22:joseph-henry-loveless": {
    "id": "the-kensington-club:2027-10-22:joseph-henry-loveless",
@@ -26276,7 +26499,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-03:promised-paradigm": {
    "id": "the-kensington-club:2027-12-03:promised-paradigm",
@@ -26301,7 +26524,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-04:los-chillones": {
    "id": "the-kensington-club:2027-12-04:los-chillones",
@@ -26326,7 +26549,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-05:deadly-dispute": {
    "id": "the-kensington-club:2027-12-05:deadly-dispute",
@@ -26351,7 +26574,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-09:vinyl-wednesday": {
    "id": "the-kensington-club:2027-12-09:vinyl-wednesday",
@@ -26368,7 +26591,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-10:feliz-navidead": {
    "id": "the-kensington-club:2027-12-10:feliz-navidead",
@@ -26385,7 +26608,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-11:oasiz": {
    "id": "the-kensington-club:2027-12-11:oasiz",
@@ -26414,7 +26637,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "the-kensington-club:2027-12-12:cumbia-kult": {
    "id": "the-kensington-club:2027-12-12:cumbia-kult",
@@ -26431,7 +26654,7 @@
    ],
    "venue_url": "https://www.kensingtonclub1935.com/",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   }
  }
 }

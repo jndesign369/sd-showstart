@@ -333506,9 +333506,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Suzies Casket\\\"\"}": {
-      "fetched_at": "2026-11-08T10:37:22.156038+00:00",
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
       "data": {
-        "created": "2026-11-08T10:40:27.870Z",
+        "created": "2026-12-23T10:35:20.168Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -357975,18 +357975,18 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Sol e Mar\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
       "data": {
-        "created": "2026-11-09T11:55:32.675Z",
+        "created": "2026-12-23T10:34:48.160Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Kainga Music\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
       "data": {
-        "created": "2026-11-09T11:56:04.168Z",
+        "created": "2026-12-23T10:34:48.276Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -535492,6 +535492,525 @@
       "fetched_at": "2026-12-21T22:41:00.712716+00:00",
       "data": {
         "created": "2026-12-21T22:44:46.006Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"MALACHI & THE FUNK\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:33:25.666Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Detroit Underground - Sold Out\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:33:25.792Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"6AM Breakfast Club\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:33:31.981Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Sandollar\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:34:25.761Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "8f974d8c-5a81-4b2f-aee5-68a3d0ec7b73",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Sandollar",
+            "sort-name": "Sandollar",
+            "area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2006",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "reggae"
+              },
+              {
+                "count": 1,
+                "name": "indie surf"
+              },
+              {
+                "count": 1,
+                "name": "hip hop"
+              },
+              {
+                "count": 1,
+                "name": "rock"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/8f974d8c-5a81-4b2f-aee5-68a3d0ec7b73?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "begin-area": {
+          "disambiguation": "",
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "name": "San Diego",
+          "sort-name": "San Diego",
+          "type-id": null,
+          "type": null
+        },
+        "ipis": [],
+        "country": "US",
+        "sort-name": "Sandollar",
+        "gender-id": null,
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "disambiguation": "",
+        "relations": [
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "ended": false,
+            "type": "discogs",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "id": "be2cc57c-9b05-45ea-bc2f-7c96ead78359",
+              "resource": "https://www.discogs.com/artist/7754148"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://sandollartheband.com/",
+              "id": "1d4f4d35-a0fa-4108-8bc3-a73e81b97375"
+            },
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "ended": false,
+            "type": "official homepage",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null
+          }
+        ],
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": "2006"
+        },
+        "gender": null,
+        "isnis": [],
+        "end-area": null,
+        "id": "8f974d8c-5a81-4b2f-aee5-68a3d0ec7b73",
+        "area": {
+          "sort-name": "San Diego",
+          "type": null,
+          "type-id": null,
+          "disambiguation": "",
+          "name": "San Diego",
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10"
+        },
+        "name": "Sandollar"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"JAMM\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:34:32.081Z",
+        "count": 17,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "e5c0281e-29b5-482d-bff7-b8b7ad0624cc",
+            "score": 100,
+            "name": "JAMM",
+            "sort-name": "JAMM",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "bac5a51d-da2e-4fdd-80ea-32c738bbf5b8",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 99,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "JAMM'",
+            "sort-name": "JAMM'",
+            "gender": "male",
+            "country": "BR",
+            "area": {
+              "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Brazil",
+              "sort-name": "Brazil",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "5a3a8fd2-fc67-4d79-b598-cd6c06604ba5",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "C Jamm",
+            "sort-name": "C Jamm",
+            "gender": "male",
+            "country": "KR",
+            "area": {
+              "id": "b9f7d640-46e8-313e-b158-ded6d18593b3",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "South Korea",
+              "sort-name": "South Korea",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "a7f2517f-d77b-4e98-a8a2-c4c3a4c21639",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Jeju",
+              "sort-name": "Jeju",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "ipis": [
+              "00719106160"
+            ],
+            "isnis": [
+              "000000046583118X"
+            ],
+            "life-span": {
+              "begin": "1993-02-28",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "류성민",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "류성민",
+                "locale": "ko",
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "씨잼",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "씨잼",
+                "locale": "ko",
+                "type": "Artist name",
+                "primary": true,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "C.Jamm",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "C.Jamm",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "CJamm",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "CJamm",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "hip hop"
+              },
+              {
+                "count": 1,
+                "name": "trap"
+              }
+            ]
+          },
+          {
+            "id": "266a93ed-edc9-40bc-babc-f573d859c804",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 93,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "DJ Jamm",
+            "sort-name": "DJ Jamm",
+            "gender": "male",
+            "country": "RU",
+            "area": {
+              "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Russia",
+              "sort-name": "Russia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Russia",
+              "sort-name": "Russia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "e2155e0d-7e14-491f-98b6-866d6cfe22a7",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 92,
+            "name": "Hizbut Jámm",
+            "sort-name": "Hizbut Jámm",
+            "area": {
+              "id": "93c6bcf5-5336-48b5-a16b-39454458eb66",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Warsaw",
+              "sort-name": "Warsaw",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "93c6bcf5-5336-48b5-a16b-39454458eb66",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Warsaw",
+              "sort-name": "Warsaw",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Psychedelic Folk group from Warsaw, Poland",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "e605c8f2-af04-46eb-b3cc-fa6ad8ab7bad",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "Nasty Jamm",
+            "sort-name": "Nasty Jamm",
+            "disambiguation": "90's Japanese House",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "d9f81593-1c33-4e03-ba75-585b9d53ffde",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "Local Jamm",
+            "sort-name": "Local Jamm",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "0b5847e9-924f-49a1-943e-b945ab079818",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "Cracker Jamm",
+            "sort-name": "Cracker Jamm",
+            "country": "DE",
+            "area": {
+              "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Germany",
+              "sort-name": "Germany",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "e6634c87-3068-483d-ae68-e785b03ca9e3",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Mönchengladbach",
+              "sort-name": "Mönchengladbach",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "German hard rock band",
+            "life-span": {
+              "begin": "2013-02",
+              "ended": null
+            }
+          },
+          {
+            "id": "ef7d011c-c14b-49a4-ad3b-a38891cf31de",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "Pearl Jamm",
+            "sort-name": "Pearl Jamm",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "7f355e09-d033-4997-93a7-2e0960c06ae8",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 90,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Jimmy Jamm",
+            "sort-name": "Jamm, Jimmy",
+            "gender": "male",
+            "disambiguation": "violinist",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/e5c0281e-29b5-482d-bff7-b8b7ad0624cc?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "end-area": null,
+        "id": "e5c0281e-29b5-482d-bff7-b8b7ad0624cc",
+        "sort-name": "JAMM",
+        "disambiguation": "",
+        "area": null,
+        "gender-id": null,
+        "begin-area": null,
+        "gender": null,
+        "ipis": [],
+        "name": "JAMM",
+        "relations": [],
+        "type-id": null,
+        "type": null,
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "country": null,
+        "isnis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Colin Newman of Wire\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:34:41.552Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Malka Spigel of Minimal Compact Immersion\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:34:42.727Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Stouper\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:35:25.771Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"3oz Selekts-Z@P\\\"\"}": {
+      "fetched_at": "2026-12-23T10:33:09.717106+00:00",
+      "data": {
+        "created": "2026-12-23T10:35:25.893Z",
         "count": 0,
         "offset": 0,
         "artists": []
