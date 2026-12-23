@@ -11925,6 +11925,23 @@
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-06"
   },
+  "lou-lou-s:2026-12-28:donavon-hendrix-frankenreiter": {
+   "id": "lou-lou-s:2026-12-28:donavon-hendrix-frankenreiter",
+   "date": "2026-12-28",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "DONAVON & HENDRIX FRANKENREITER"
+   ],
+   "artists": [
+    {
+     "name": "DONAVON & HENDRIX FRANKENREITER"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
   "belly-up-tavern:2026-12-29:steel-pulse": {
    "id": "belly-up-tavern:2026-12-29:steel-pulse",
    "date": "2026-12-29",
@@ -12978,16 +12995,10 @@
    ],
    "artists": [
     {
-     "name": "Joel Rafael",
-     "official_url": "http://www.joelrafael.com/",
-     "listen_url": "https://open.spotify.com/artist/5IrGlonoT4oaG6fuL9rytI",
-     "listen_service": "Spotify"
+     "name": "Joel Rafael"
     },
     {
-     "name": "Calamity",
-     "listen_url": "https://doofcake.bandcamp.com/track/the-better-times",
-     "listen_service": "Bandcamp",
-     "listen_title": "Karl August Kaljuste - The Better Times"
+     "name": "Calamity"
     },
     {
      "name": "Dan Gindling"
@@ -13011,8 +13022,7 @@
      "name": "Shawn Rohlf"
     },
     {
-     "name": "James Lee Stanley",
-     "official_url": "https://jamesleestanley.com/"
+     "name": "James Lee Stanley"
     },
     {
      "name": "Claudia Russell",
@@ -16110,11 +16120,7 @@
    ],
    "artists": [
     {
-     "name": "Infekt",
-     "official_url": "https://infektdubstep.com/",
-     "listen_url": "https://infektdubstep.bandcamp.com/track/unity-w-yinyandy",
-     "listen_service": "Bandcamp",
-     "listen_title": "UNITY (w/ yinyandy)"
+     "name": "Infekt"
     },
     {
      "name": "The Resistance"
@@ -20003,9 +20009,7 @@
    ],
    "artists": [
     {
-     "name": "Love Letter",
-     "listen_url": "https://open.spotify.com/artist/58dOfabvkhScGZJNO2HONt",
-     "listen_service": "Spotify"
+     "name": "Love Letter"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
@@ -20504,10 +20508,7 @@
    ],
    "artists": [
     {
-     "name": "Barely Alive",
-     "official_url": "http://barelyalivemusic.com/",
-     "listen_url": "https://open.spotify.com/artist/5c3akKV3CUqAVOnGZqf4S3",
-     "listen_service": "Spotify"
+     "name": "Barely Alive"
     }
    ],
    "venue_url": "https://novasandiego.com/",
@@ -24122,11 +24123,7 @@
    ],
    "artists": [
     {
-     "name": "Ron Gallo",
-     "official_url": "http://rongallomusic.com/",
-     "listen_url": "https://rongallo.bandcamp.com/track/young-lady-youre-scaring-me-cello-version",
-     "listen_service": "Bandcamp",
-     "listen_title": "Ron Gallo, Chiara D'Anzieri - Young Lady, You're Scaring Me (Cello Version)"
+     "name": "Ron Gallo"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/",
@@ -25518,11 +25515,7 @@
    ],
    "artists": [
     {
-     "name": "Uncle Strut",
-     "official_url": "https://unclestrut.com/",
-     "listen_url": "https://unclestrut.bandcamp.com/track/aint-coming-back",
-     "listen_service": "Bandcamp",
-     "listen_title": "Ain't Coming Back"
+     "name": "Uncle Strut"
     }
    ],
    "venue_url": "https://thebansheebar.com/",

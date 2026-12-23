@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T02:33:09-08:00",
+ "generated_at": "2026-12-23T12:48:14-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 22, 2026"
+  "updated": "December 23, 2026"
  },
  "shows": [
   {
@@ -401,6 +401,21 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "lou-lou-s:2026-12-28:donavon-hendrix-frankenreiter",
+   "date": "2026-12-28",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "DONAVON & HENDRIX FRANKENREITER"
+   ],
+   "artists": [
+    {
+     "name": "DONAVON & HENDRIX FRANKENREITER"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
   },
   {
    "id": "belly-up-tavern:2026-12-29:steel-pulse",
@@ -1229,18 +1244,10 @@
    ],
    "artists": [
     {
-     "name": "Joel Rafael",
-     "mbid": "64655743-5b82-49fd-8cac-83ce5aaf972b",
-     "official_url": "http://www.joelrafael.com/",
-     "listen_url": "https://open.spotify.com/artist/5IrGlonoT4oaG6fuL9rytI",
-     "listen_service": "Spotify"
+     "name": "Joel Rafael"
     },
     {
-     "name": "Calamity",
-     "mbid": "ca071cd1-a344-4b13-8b5b-5a610dbb0589",
-     "listen_url": "https://doofcake.bandcamp.com/track/the-better-times",
-     "listen_service": "Bandcamp",
-     "listen_title": "Karl August Kaljuste - The Better Times"
+     "name": "Calamity"
     },
     {
      "name": "Dan Gindling"
@@ -1252,8 +1259,7 @@
      "name": "Lindsay White"
     },
     {
-     "name": "Lisa Sanders & Brown Sugar",
-     "mbid": "6728eaf7-6ef0-4b6f-97fb-aadcf4183762"
+     "name": "Lisa Sanders & Brown Sugar"
     },
     {
      "name": "Mark Montijo with Lenny Bole"
@@ -1265,9 +1271,7 @@
      "name": "Shawn Rohlf"
     },
     {
-     "name": "James Lee Stanley",
-     "mbid": "00ddeeba-11a8-46a9-bcac-0e5fbc4f4008",
-     "official_url": "https://jamesleestanley.com/"
+     "name": "James Lee Stanley"
     },
     {
      "name": "Claudia Russell",
@@ -3746,8 +3750,7 @@
    ],
    "artists": [
     {
-     "name": "Tony Jupiter",
-     "mbid": "c0606331-4a88-46aa-95f5-a4736bfad3d1"
+     "name": "Tony Jupiter"
     },
     {
      "name": "Chicano Mosh",
@@ -4052,16 +4055,10 @@
    ],
    "artists": [
     {
-     "name": "Infekt",
-     "mbid": "41d95b1d-643b-441d-bc9e-aa3ad732b7b1",
-     "official_url": "https://infektdubstep.com/",
-     "listen_url": "https://infektdubstep.bandcamp.com/track/unity-w-yinyandy",
-     "listen_service": "Bandcamp",
-     "listen_title": "UNITY (w/ yinyandy)"
+     "name": "Infekt"
     },
     {
-     "name": "The Resistance",
-     "mbid": "785cc25b-de4e-47a1-a9de-8b9b9cc999ff"
+     "name": "The Resistance"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -7396,10 +7393,7 @@
    ],
    "artists": [
     {
-     "name": "Love Letter",
-     "mbid": "5b9dca0e-64e9-4036-b9a2-567cbca9d1ce",
-     "listen_url": "https://open.spotify.com/artist/58dOfabvkhScGZJNO2HONt",
-     "listen_service": "Spotify"
+     "name": "Love Letter"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -7802,11 +7796,7 @@
    ],
    "artists": [
     {
-     "name": "Barely Alive",
-     "mbid": "3a0719ac-28d4-4202-8362-fe76acc2f6a6",
-     "official_url": "http://barelyalivemusic.com/",
-     "listen_url": "https://open.spotify.com/artist/5c3akKV3CUqAVOnGZqf4S3",
-     "listen_service": "Spotify"
+     "name": "Barely Alive"
     }
    ],
    "venue_url": "https://novasandiego.com/"
@@ -11151,12 +11141,7 @@
    ],
    "artists": [
     {
-     "name": "Ron Gallo",
-     "mbid": "d0acf0a0-d4fe-458f-be0c-efa88198ed7a",
-     "official_url": "http://rongallomusic.com/",
-     "listen_url": "https://rongallo.bandcamp.com/track/young-lady-youre-scaring-me-cello-version",
-     "listen_service": "Bandcamp",
-     "listen_title": "Ron Gallo, Chiara D'Anzieri - Young Lady, You're Scaring Me (Cello Version)"
+     "name": "Ron Gallo"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -12508,12 +12493,7 @@
    ],
    "artists": [
     {
-     "name": "Uncle Strut",
-     "mbid": "a51ed7ca-783a-4992-9a80-543676e3edd5",
-     "official_url": "https://unclestrut.com/",
-     "listen_url": "https://unclestrut.bandcamp.com/track/aint-coming-back",
-     "listen_service": "Bandcamp",
-     "listen_title": "Ain't Coming Back"
+     "name": "Uncle Strut"
     }
    ],
    "venue_url": "https://thebansheebar.com/"
