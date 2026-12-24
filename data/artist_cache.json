@@ -446391,9 +446391,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Joel Rafael\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "created": "2026-11-23T13:21:30.799Z",
+        "created": "2026-12-24T20:45:20.503Z",
         "count": 2,
         "offset": 0,
         "artists": [
@@ -446450,396 +446450,396 @@
       }
     },
     "/artist/64655743-5b82-49fd-8cac-83ce5aaf972b?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "end-area": null,
-        "ipis": [],
-        "isnis": [
-          "0000000081295648"
-        ],
-        "id": "64655743-5b82-49fd-8cac-83ce5aaf972b",
-        "life-span": {
-          "ended": false,
-          "begin": "1949",
-          "end": null
-        },
-        "begin-area": {
-          "type": null,
-          "name": "Chicago",
-          "id": "29a709d8-0320-493e-8d0c-f2c386662b7f",
-          "type-id": null,
-          "sort-name": "Chicago",
-          "disambiguation": ""
-        },
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "area": {
-          "disambiguation": "",
-          "type": null,
+          "sort-name": "United States",
+          "name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
           "iso-3166-1-codes": [
             "US"
           ],
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "name": "United States",
           "type-id": null,
-          "sort-name": "United States"
+          "type": null,
+          "disambiguation": ""
         },
+        "id": "64655743-5b82-49fd-8cac-83ce5aaf972b",
+        "life-span": {
+          "begin": "1949",
+          "ended": false,
+          "end": null
+        },
+        "ipis": [],
+        "name": "Joel Rafael",
         "disambiguation": "",
-        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
         "relations": [
           {
             "ended": false,
-            "url": {
-              "resource": "https://www.allmusic.com/artist/mn0000689836",
-              "id": "a06a5878-32bd-4bf9-a181-5de050ac2d82"
-            },
             "target-credit": "",
-            "target-type": "url",
-            "end": null,
-            "begin": null,
-            "source-credit": "",
             "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "direction": "forward",
+            "end": null,
+            "target-type": "url",
+            "source-credit": "",
             "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "a06a5878-32bd-4bf9-a181-5de050ac2d82",
+              "resource": "https://www.allmusic.com/artist/mn0000689836"
+            },
+            "direction": "forward",
+            "begin": null,
             "type": "allmusic",
-            "attributes": [],
-            "attribute-values": {}
+            "attributes": []
           },
           {
-            "begin": null,
+            "end": null,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "ended": false,
+            "target-credit": "",
+            "direction": "forward",
             "url": {
               "id": "cd0cdc59-67bf-44b2-bee9-ef3d9bc09346",
               "resource": "https://www.discogs.com/artist/2996364"
             },
-            "target-credit": "",
-            "ended": false,
-            "target-type": "url",
-            "end": null,
             "attributes": [],
-            "attribute-values": {},
-            "source-credit": "",
             "type": "discogs",
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "direction": "forward",
-            "attribute-ids": {}
-          },
-          {
-            "type": "free streaming",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
-            "direction": "forward",
+            "begin": null,
             "attribute-ids": {},
             "source-credit": "",
-            "attribute-values": {},
-            "attributes": [],
             "target-type": "url",
+            "attribute-values": {}
+          },
+          {
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "end": null,
+            "target-credit": "",
+            "ended": false,
+            "begin": null,
+            "type": "free streaming",
+            "attributes": [],
             "url": {
               "id": "42cd66e0-839a-4d90-ad42-a3cdccf247ca",
               "resource": "https://open.spotify.com/artist/5IrGlonoT4oaG6fuL9rytI"
             },
-            "target-credit": "",
-            "ended": false,
-            "begin": null
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {}
           },
           {
-            "begin": null,
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
             "url": {
               "resource": "https://www.deezer.com/artist/414960",
               "id": "7ad5e39d-4b4f-4d7b-9f42-42bce06e950b"
             },
-            "target-credit": "",
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "attribute-values": {},
-            "source-credit": "",
-            "type": "free streaming",
-            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
             "direction": "forward",
-            "attribute-ids": {}
+            "begin": null,
+            "attributes": [],
+            "type": "free streaming",
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
           },
           {
             "begin": null,
-            "ended": false,
-            "target-credit": "",
+            "attributes": [],
+            "type": "image",
             "url": {
               "id": "b0df1426-bf1e-4cc0-a59c-2d774f0aba6c",
               "resource": "https://commons.wikimedia.org/wiki/File:Joel_Rafael_2_2006.jpg"
             },
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
+            "direction": "forward",
             "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
             "source-credit": "",
+            "end": null,
             "type-id": "221132e9-e30e-43f2-a741-15afc4c5fa7c",
-            "attribute-ids": {},
-            "direction": "forward",
-            "type": "image"
-          },
-          {
-            "begin": null,
-            "target-credit": "",
-            "url": {
-              "id": "bafa0717-a43f-434b-bd98-a228bdb20dfd",
-              "resource": "https://www.last.fm/music/Joel%20Rafael"
-            },
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "attribute-values": {},
-            "source-credit": "",
-            "type": "last.fm",
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "attribute-ids": {},
-            "direction": "forward"
-          },
-          {
-            "attribute-values": {},
-            "attributes": [],
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "attribute-ids": {},
-            "direction": "forward",
-            "type": "official homepage",
-            "source-credit": "",
-            "begin": null,
-            "target-type": "url",
-            "end": null,
-            "ended": false,
-            "target-credit": "",
-            "url": {
-              "id": "3d7c0e4b-2548-4ccf-8368-1aa22adc5534",
-              "resource": "http://www.joelrafael.com/"
-            }
-          },
-          {
-            "type": "other databases",
-            "attribute-ids": {},
-            "direction": "forward",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "source-credit": "",
-            "attribute-values": {},
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
-            "target-credit": "",
-            "url": {
-              "resource": "http://id.loc.gov/authorities/names/no2002049497",
-              "id": "cff3be69-6df0-4091-8781-f07607e7f808"
-            },
-            "ended": false,
-            "begin": null
-          },
-          {
-            "ended": false,
-            "url": {
-              "id": "9aa9f9ed-2fef-40a2-aab6-98815ab72d93",
-              "resource": "https://catalogue.bnf.fr/ark:/12148/cb15828012k"
-            },
-            "target-credit": "",
-            "target-type": "url",
-            "end": null,
-            "begin": null,
-            "source-credit": "",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-ids": {},
-            "direction": "forward",
-            "type": "other databases",
-            "attributes": [],
-            "attribute-values": {}
-          },
-          {
-            "begin": null,
-            "ended": false,
-            "url": {
-              "id": "be53cdd2-deea-4939-a71b-729eb4419741",
-              "resource": "https://d-nb.info/gnd/1071419412"
-            },
-            "target-credit": "",
-            "end": null,
-            "target-type": "url",
-            "attributes": [],
-            "attribute-values": {},
-            "source-credit": "",
-            "attribute-ids": {},
-            "direction": "forward",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "type": "other databases"
-          },
-          {
-            "attribute-values": {},
-            "attributes": [],
-            "type": "other databases",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "attribute-ids": {},
-            "direction": "forward",
-            "source-credit": "",
-            "begin": null,
-            "target-type": "url",
-            "end": null,
-            "url": {
-              "id": "d27397cb-ed95-40ba-9506-5e569663d9a2",
-              "resource": "https://www.worldcat.org/identities/lccn-no2002049497/"
-            },
             "target-credit": "",
             "ended": false
           },
           {
+            "end": null,
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "ended": false,
+            "target-credit": "",
+            "url": {
+              "resource": "https://www.last.fm/music/Joel%20Rafael",
+              "id": "bafa0717-a43f-434b-bd98-a228bdb20dfd"
+            },
+            "direction": "forward",
+            "begin": null,
+            "attributes": [],
+            "type": "last.fm",
+            "target-type": "url",
+            "attribute-ids": {},
             "source-credit": "",
-            "type": "purchase for download",
-            "direction": "forward",
+            "attribute-values": {}
+          },
+          {
+            "attribute-values": {},
+            "target-type": "url",
             "attribute-ids": {},
+            "source-credit": "",
+            "begin": null,
+            "attributes": [],
+            "type": "official homepage",
+            "url": {
+              "resource": "http://www.joelrafael.com/",
+              "id": "3d7c0e4b-2548-4ccf-8368-1aa22adc5534"
+            },
+            "direction": "forward",
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15"
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "other databases",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "http://id.loc.gov/authorities/names/no2002049497",
+              "id": "cff3be69-6df0-4091-8781-f07607e7f808"
+            }
+          },
+          {
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "url": {
+              "resource": "https://catalogue.bnf.fr/ark:/12148/cb15828012k",
+              "id": "9aa9f9ed-2fef-40a2-aab6-98815ab72d93"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "other databases",
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://d-nb.info/gnd/1071419412",
+              "id": "be53cdd2-deea-4939-a71b-729eb4419741"
+            },
+            "attributes": [],
+            "type": "other databases",
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55"
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "other databases",
+            "url": {
+              "resource": "https://www.worldcat.org/identities/lccn-no2002049497/",
+              "id": "d27397cb-ed95-40ba-9506-5e569663d9a2"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "end": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "end": null,
             "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
-            "attributes": [],
-            "attribute-values": {},
             "target-credit": "",
-            "url": {
-              "resource": "https://itunes.apple.com/us/artist/id120502231",
-              "id": "4c1a0d47-28b6-4b3d-8190-d7e98717cfb9"
-            },
             "ended": false,
-            "end": null,
-            "target-type": "url",
-            "begin": null
-          },
-          {
+            "attributes": [],
+            "type": "purchase for download",
             "begin": null,
-            "target-type": "url",
-            "end": null,
-            "url": {
-              "resource": "https://twitter.com/joelrafaelmusic",
-              "id": "b394faf9-8e47-4710-a7c2-87df9538e021"
-            },
-            "target-credit": "",
-            "ended": false,
-            "attribute-values": {},
-            "attributes": [],
-            "type": "social network",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
             "direction": "forward",
+            "url": {
+              "id": "4c1a0d47-28b6-4b3d-8190-d7e98717cfb9",
+              "resource": "https://itunes.apple.com/us/artist/id120502231"
+            },
+            "attribute-values": {},
             "attribute-ids": {},
-            "source-credit": ""
+            "source-credit": "",
+            "target-type": "url"
           },
           {
+            "attribute-values": {},
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "type": "social network",
+            "attributes": [],
             "begin": null,
+            "direction": "forward",
+            "url": {
+              "id": "b394faf9-8e47-4710-a7c2-87df9538e021",
+              "resource": "https://twitter.com/joelrafaelmusic"
+            },
             "target-credit": "",
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null
+          },
+          {
+            "direction": "forward",
             "url": {
               "id": "fdc76b7a-9289-44af-9fbc-dd88eb70adce",
               "resource": "https://www.facebook.com/pages/Joel-Rafael/105604942806057"
             },
-            "ended": false,
-            "end": null,
-            "target-type": "url",
-            "attributes": [],
-            "attribute-values": {},
-            "source-credit": "",
             "type": "social network",
-            "direction": "forward",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
             "attribute-ids": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null,
+            "ended": false,
+            "target-credit": ""
           },
           {
+            "attributes": [],
+            "type": "social network",
+            "begin": null,
+            "direction": "forward",
             "url": {
               "id": "642f3299-d08b-4ef0-992d-7a2302f435ed",
               "resource": "https://www.instagram.com/joelrafaelofficial/"
             },
-            "target-credit": "",
-            "ended": false,
-            "end": null,
-            "target-type": "url",
-            "begin": null,
-            "source-credit": "",
-            "type": "social network",
+            "attribute-values": {},
             "attribute-ids": {},
-            "direction": "forward",
+            "source-credit": "",
+            "target-type": "url",
+            "end": null,
             "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "attributes": [],
-            "attribute-values": {}
+            "target-credit": "",
+            "ended": false
           },
           {
-            "target-type": "url",
-            "end": null,
-            "ended": false,
             "url": {
               "resource": "https://www.songkick.com/artists/4416533",
               "id": "89b95882-a010-4fa4-964e-481a5226d769"
             },
-            "target-credit": "",
-            "begin": null,
-            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
-            "attribute-ids": {},
             "direction": "forward",
+            "begin": null,
             "type": "songkick",
-            "source-credit": "",
-            "attribute-values": {},
-            "attributes": []
-          },
-          {
-            "attribute-values": {},
             "attributes": [],
-            "type": "VIAF",
-            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
-            "direction": "forward",
-            "attribute-ids": {},
-            "source-credit": "",
-            "begin": null,
             "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
             "end": null,
-            "target-credit": "",
-            "url": {
-              "id": "9ea432a4-746b-4aae-b029-9e1fbdcf9450",
-              "resource": "http://viaf.org/viaf/51356960"
-            },
-            "ended": false
+            "ended": false,
+            "target-credit": ""
           },
           {
-            "begin": null,
             "url": {
-              "id": "d0d858a9-7aa6-4b88-9355-3a3b6aacdfe7",
-              "resource": "https://www.wikidata.org/wiki/Q6213867"
+              "resource": "http://viaf.org/viaf/51356960",
+              "id": "9ea432a4-746b-4aae-b029-9e1fbdcf9450"
             },
+            "direction": "forward",
+            "begin": null,
+            "type": "VIAF",
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "end": null,
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "end": null,
             "target-credit": "",
             "ended": false,
-            "target-type": "url",
-            "end": null,
-            "attributes": [],
-            "attribute-values": {},
-            "source-credit": "",
+            "begin": null,
             "type": "wikidata",
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "attributes": [],
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q6213867",
+              "id": "d0d858a9-7aa6-4b88-9355-3a3b6aacdfe7"
+            },
             "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "",
             "attribute-ids": {}
           },
           {
-            "attribute-ids": {},
-            "direction": "forward",
-            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
-            "type": "youtube",
-            "source-credit": "",
-            "attribute-values": {},
-            "attributes": [],
-            "end": null,
-            "target-type": "url",
             "ended": false,
             "target-credit": "",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "end": null,
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
             "url": {
-              "id": "a09728da-8124-412a-a3d7-bcd1f8293cac",
-              "resource": "https://www.youtube.com/channel/UCxEDMOPybpQtEn3Ke5K7p_A"
+              "resource": "https://www.youtube.com/channel/UCxEDMOPybpQtEn3Ke5K7p_A",
+              "id": "a09728da-8124-412a-a3d7-bcd1f8293cac"
             },
-            "begin": null
+            "direction": "forward",
+            "begin": null,
+            "type": "youtube",
+            "attributes": []
           }
         ],
-        "name": "Joel Rafael",
         "sort-name": "Rafael, Joel",
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "begin-area": {
+          "disambiguation": "",
+          "type": null,
+          "type-id": null,
+          "id": "29a709d8-0320-493e-8d0c-f2c386662b7f",
+          "name": "Chicago",
+          "sort-name": "Chicago"
+        },
+        "country": "US",
         "gender": "Male",
+        "end-area": null,
+        "isnis": [
+          "0000000081295648"
+        ],
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "type": "Person"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Calamity\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "created": "2026-11-23T13:21:42.406Z",
+        "created": "2026-12-24T20:45:26.907Z",
         "count": 45,
         "offset": 0,
         "artists": [
@@ -446952,6 +446952,16 @@
             }
           },
           {
+            "id": "ce9754e5-c6ea-4b41-8bb4-2edf0705c78d",
+            "score": 97,
+            "name": "Calamity",
+            "sort-name": "Calamity",
+            "disambiguation": "Italien disco band",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
             "id": "5ef843bd-61e1-4544-b283-0a0f98336cf3",
             "type": "Group",
             "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
@@ -446978,16 +446988,6 @@
                 "name": "hardcore punk"
               }
             ]
-          },
-          {
-            "id": "ce9754e5-c6ea-4b41-8bb4-2edf0705c78d",
-            "score": 97,
-            "name": "Calamity",
-            "sort-name": "Calamity",
-            "disambiguation": "Italien disco band",
-            "life-span": {
-              "ended": null
-            }
           },
           {
             "id": "46c9dbaf-3855-47f1-bf0a-6fbfb5b4ccc0",
@@ -447077,90 +447077,90 @@
       }
     },
     "/artist/ca071cd1-a344-4b13-8b5b-5a610dbb0589?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
+        "gender": null,
+        "end-area": null,
+        "isnis": [],
+        "type": "Person",
+        "gender-id": null,
+        "ipis": [],
+        "name": "Calamity",
+        "area": {
+          "disambiguation": "",
+          "type": null,
+          "type-id": null,
+          "iso-3166-1-codes": [
+            "EE"
+          ],
+          "id": "e1c1215f-dcc0-35b4-b840-d2ca2151593b",
+          "name": "Estonia",
+          "sort-name": "Estonia"
+        },
+        "id": "ca071cd1-a344-4b13-8b5b-5a610dbb0589",
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
         "disambiguation": "Estonian ambiance artist",
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
         "relations": [
           {
-            "attributes": [],
-            "begin": null,
+            "direction": "forward",
             "url": {
               "id": "c4e66d32-ddfa-4e55-85b9-d28240b8c6a9",
               "resource": "https://doofcake.bandcamp.com/"
             },
-            "target-credit": "",
+            "attributes": [],
             "type": "bandcamp",
+            "begin": null,
             "attribute-ids": {},
-            "ended": false,
-            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
-            "attribute-values": {},
             "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
             "end": null,
-            "direction": "forward",
-            "target-type": "url"
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "ended": false,
+            "target-credit": ""
           }
         ],
-        "life-span": {
-          "ended": false,
-          "begin": null,
-          "end": null
-        },
-        "id": "ca071cd1-a344-4b13-8b5b-5a610dbb0589",
-        "ipis": [],
-        "begin-area": null,
-        "name": "Calamity",
-        "gender": null,
         "sort-name": "Calamity",
-        "area": {
-          "id": "e1c1215f-dcc0-35b4-b840-d2ca2151593b",
-          "iso-3166-1-codes": [
-            "EE"
-          ],
-          "sort-name": "Estonia",
-          "type": null,
-          "name": "Estonia",
-          "disambiguation": "",
-          "type-id": null
-        },
-        "end-area": null,
-        "type": "Person",
-        "country": "EE",
-        "isnis": [],
-        "gender-id": null
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "begin-area": null,
+        "country": "EE"
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Dan Gindling\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "created": "2026-11-23T13:21:43.762Z",
+        "created": "2026-12-24T20:45:58.580Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"JT Moring Cohort\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "created": "2026-11-23T13:21:44.934Z",
+        "created": "2026-12-24T20:45:58.740Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Lindsay White\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "created": "2026-11-23T13:21:51.050Z",
+        "created": "2026-12-24T20:46:04.978Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Lisa Sanders & Brown Sugar\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "created": "2026-11-23T13:21:56.383Z",
+        "created": "2026-12-24T20:46:35.626Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -447189,51 +447189,51 @@
       }
     },
     "/artist/6728eaf7-6ef0-4b6f-97fb-aadcf4183762?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
       "data": {
-        "type": "Group",
-        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-        "life-span": {
-          "end": null,
-          "begin": null,
-          "ended": false
-        },
-        "begin-area": null,
+        "gender": null,
+        "end-area": null,
         "gender-id": null,
-        "country": "US",
+        "type": "Group",
+        "isnis": [],
         "disambiguation": "",
-        "id": "6728eaf7-6ef0-4b6f-97fb-aadcf4183762",
         "area": {
           "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
           "type-id": null,
-          "type": null,
-          "disambiguation": "",
+          "sort-name": "San Diego",
           "name": "San Diego",
-          "sort-name": "San Diego"
+          "disambiguation": "",
+          "type": null
+        },
+        "id": "6728eaf7-6ef0-4b6f-97fb-aadcf4183762",
+        "life-span": {
+          "begin": null,
+          "ended": false,
+          "end": null
         },
         "ipis": [],
-        "end-area": null,
-        "gender": null,
         "name": "Lisa Sanders & Brown Sugar",
-        "isnis": [],
+        "begin-area": null,
+        "country": "US",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
         "relations": [
           {
-            "type": "social network",
-            "attribute-values": {},
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.facebook.com/LisasandersBrownsugar",
-              "id": "c4dece1e-5532-4531-99db-99563945251e"
-            },
             "target-credit": "",
-            "source-credit": "",
-            "end": null,
             "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null,
+            "attribute-values": {},
             "target-type": "url",
+            "source-credit": "",
             "attribute-ids": {},
             "begin": null,
-            "attributes": []
+            "type": "social network",
+            "attributes": [],
+            "url": {
+              "id": "c4dece1e-5532-4531-99db-99563945251e",
+              "resource": "https://www.facebook.com/LisasandersBrownsugar"
+            },
+            "direction": "forward"
           }
         ],
         "sort-name": "Sanders, Lisa & Sugar, Brown"
@@ -536014,6 +536014,119 @@
         "count": 0,
         "offset": 0,
         "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"DONAVON & HENDRIX FRANKENREITER\\\"\"}": {
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
+      "data": {
+        "created": "2026-12-24T20:44:58.624Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SUNBENDR\\\"\"}": {
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
+      "data": {
+        "created": "2026-12-24T20:44:58.787Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "013ccc0f-68e6-4f4a-a178-b88b6c9d7714",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "SUNBENDR",
+            "sort-name": "SUNBENDR",
+            "area": {
+              "id": "ae0110b6-13d4-4998-9116-5b926287aa23",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "California",
+              "sort-name": "California",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Band from Southern California",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/013ccc0f-68e6-4f4a-a178-b88b6c9d7714?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-24T20:44:52.913240+00:00",
+      "data": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "isnis": [],
+        "country": "US",
+        "ipis": [],
+        "type": "Group",
+        "begin-area": null,
+        "relations": [
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "target-type": "url",
+            "type": "purchase for download",
+            "ended": false,
+            "url": {
+              "id": "25f66f30-b3b3-4642-9b06-6de602d52185",
+              "resource": "https://music.apple.com/us/artist/1732943124"
+            },
+            "begin": null,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attributes": [],
+            "attribute-values": {},
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {}
+          },
+          {
+            "url": {
+              "resource": "https://www.instagram.com/sunbendr.band/",
+              "id": "26351610-9322-46b4-819b-404a62fc0a25"
+            },
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "source-credit": "",
+            "target-credit": "",
+            "target-type": "url",
+            "type": "social network",
+            "ended": false,
+            "direction": "forward",
+            "attribute-ids": {},
+            "attributes": [],
+            "attribute-values": {},
+            "end": null
+          }
+        ],
+        "sort-name": "SUNBENDR",
+        "area": {
+          "iso-3166-2-codes": [
+            "US-CA"
+          ],
+          "id": "ae0110b6-13d4-4998-9116-5b926287aa23",
+          "type-id": null,
+          "sort-name": "California",
+          "type": null,
+          "disambiguation": "",
+          "name": "California"
+        },
+        "gender-id": null,
+        "gender": null,
+        "id": "013ccc0f-68e6-4f4a-a178-b88b6c9d7714",
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": null
+        },
+        "end-area": null,
+        "name": "SUNBENDR",
+        "disambiguation": "Band from Southern California"
       }
     }
   }

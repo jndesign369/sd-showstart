@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:44:44-08:00",
+ "generated_at": "2026-12-24T12:44:52-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -1114,7 +1114,8 @@
      "listen_title": "Nihilism For Dummies"
     },
     {
-     "name": "SUNBENDR"
+     "name": "SUNBENDR",
+     "mbid": "013ccc0f-68e6-4f4a-a178-b88b6c9d7714"
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
@@ -1158,10 +1159,18 @@
    ],
    "artists": [
     {
-     "name": "Joel Rafael"
+     "name": "Joel Rafael",
+     "mbid": "64655743-5b82-49fd-8cac-83ce5aaf972b",
+     "official_url": "http://www.joelrafael.com/",
+     "listen_url": "https://open.spotify.com/artist/5IrGlonoT4oaG6fuL9rytI",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Calamity"
+     "name": "Calamity",
+     "mbid": "ca071cd1-a344-4b13-8b5b-5a610dbb0589",
+     "listen_url": "https://doofcake.bandcamp.com/track/the-better-times",
+     "listen_service": "Bandcamp",
+     "listen_title": "Karl August Kaljuste - The Better Times"
     },
     {
      "name": "Dan Gindling"
@@ -1173,7 +1182,8 @@
      "name": "Lindsay White"
     },
     {
-     "name": "Lisa Sanders & Brown Sugar"
+     "name": "Lisa Sanders & Brown Sugar",
+     "mbid": "6728eaf7-6ef0-4b6f-97fb-aadcf4183762"
     },
     {
      "name": "Mark Montijo with Lenny Bole"

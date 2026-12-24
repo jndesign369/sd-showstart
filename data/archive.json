@@ -12995,10 +12995,16 @@
    ],
    "artists": [
     {
-     "name": "Joel Rafael"
+     "name": "Joel Rafael",
+     "official_url": "http://www.joelrafael.com/",
+     "listen_url": "https://open.spotify.com/artist/5IrGlonoT4oaG6fuL9rytI",
+     "listen_service": "Spotify"
     },
     {
-     "name": "Calamity"
+     "name": "Calamity",
+     "listen_url": "https://doofcake.bandcamp.com/track/the-better-times",
+     "listen_service": "Bandcamp",
+     "listen_title": "Karl August Kaljuste - The Better Times"
     },
     {
      "name": "Dan Gindling"
