@@ -1615,7 +1615,7 @@
       "reason": null
     },
     "https://plaguelyfe.bandcamp.com/": {
-      "checked_at": "2026-12-17T10:15:14.815482+00:00",
+      "checked_at": "2026-12-24T10:45:16.511377+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": {
         "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
@@ -2127,7 +2127,7 @@
       "reason": null
     },
     "https://theaggrolites.bandcamp.com/": {
-      "checked_at": "2026-12-22T20:55:25.077761+00:00",
+      "checked_at": "2026-12-24T10:45:16.511377+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "no_streamable_track"
@@ -3041,7 +3041,7 @@
       "reason": null
     },
     "https://a-perfect-circle.bandcamp.com/": {
-      "checked_at": "2026-12-22T20:55:25.077761+00:00",
+      "checked_at": "2026-12-24T10:45:16.511377+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"
@@ -4098,7 +4098,7 @@
       "reason": null
     },
     "https://daily.bandcamp.com/2018/10/01/windhand-eternal-return-interview/": {
-      "checked_at": "2026-12-22T20:55:25.077761+00:00",
+      "checked_at": "2026-12-24T10:45:16.511377+00:00",
       "selection": "catalog-order-first-streamable-v1",
       "result": null,
       "reason": "http_404"

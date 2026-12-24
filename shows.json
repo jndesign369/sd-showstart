@@ -1,97 +1,11 @@
 {
- "generated_at": "2026-12-23T12:48:14-08:00",
+ "generated_at": "2026-12-24T02:44:44-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 23, 2026"
  },
  "shows": [
-  {
-   "id": "humphreys-backstage-live:2026-12-23:dj-john-phillips-annual-christmas-party",
-   "date": "2026-12-23",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "DJ John Phillips Annual Christmas Party"
-   ],
-   "artists": [
-    {
-     "name": "DJ John Phillips Annual Christmas Party"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-23:motown-mistletoe",
-   "date": "2026-12-23",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "MOTOWN & MISTLETOE"
-   ],
-   "artists": [
-    {
-     "name": "MOTOWN & MISTLETOE"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-23:wiggle-wednesday",
-   "date": "2026-12-23",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "Wiggle Wednesday"
-   ],
-   "artists": [
-    {
-     "name": "Wiggle Wednesday"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-23:vinyl-wednesday",
-   "date": "2026-12-23",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Vinyl Wednesday"
-   ],
-   "artists": [
-    {
-     "name": "Vinyl Wednesday"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-tower-bar:2026-12-23:execution-wednesdays-marujah",
-   "date": "2026-12-23",
-   "venue": "The Tower Bar",
-   "city": "San Diego",
-   "performers": [
-    "Execution Wednesdays -Marujah",
-    "Sex Panther",
-    "Better Before"
-   ],
-   "artists": [
-    {
-     "name": "Execution Wednesdays -Marujah"
-    },
-    {
-     "name": "Sex Panther",
-     "mbid": "f02cc6c6-d75a-4662-878d-ca0aeb68a4ed",
-     "listen_url": "https://open.spotify.com/artist/0apyqSV6jJXL8QLFjOoiTe",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Better Before"
-    }
-   ],
-   "venue_url": "https://www.thetowerbar.com/"
-  },
   {
    "id": "casbah:2026-12-24:exile-on-kettner-blvd",
    "date": "2026-12-24",
@@ -1749,16 +1663,10 @@
      "name": "Making Incredible Time"
     },
     {
-     "name": "Hardly Human",
-     "mbid": "de94b7f1-0ad2-4c16-9a49-c5e4a38672d6"
+     "name": "Hardly Human"
     },
     {
-     "name": "Hooch",
-     "mbid": "abf9640c-076c-4f89-9dad-df9ee851ff29",
-     "official_url": "https://www.moonhooch.com/",
-     "listen_url": "https://moonhooch.bandcamp.com/track/one-planet",
-     "listen_service": "Bandcamp",
-     "listen_title": "One Planet"
+     "name": "Hooch"
     }
    ],
    "venue_url": "https://www.thetowerbar.com/"
@@ -3846,10 +3754,7 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Max Diaz",
-     "mbid": "999f1412-a09e-42ec-9f96-478bb0040b8c",
-     "listen_url": "https://open.spotify.com/artist/1pS55lIysppNO0zbvF3qlB",
-     "listen_service": "Spotify"
+     "name": "Max Diaz"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
