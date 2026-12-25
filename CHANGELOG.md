@@ -4,6 +4,13 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.10 (2026-12-25)
+
+- Add three lines of guidance under the page subtitle: venue names open show
+  times, prices, and tickets; LISTEN UP! opens the band's music on Bandcamp or
+  Spotify; and a linked note for bands whose info needs updating, pointing to
+  the artist link update form.
+
 ## v0.4.9 (2026-12-20)
 
 - The Manage page now shows a status for every show you added: Not saved,
