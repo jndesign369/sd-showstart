@@ -447249,9 +447249,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Peggy Watson & David Beldock\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-25T20:43:14.061663+00:00",
       "data": {
-        "created": "2026-11-23T13:21:58.759Z",
+        "created": "2026-12-25T20:43:19.833Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -447267,9 +447267,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"James Lee Stanley\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-25T20:43:14.061663+00:00",
       "data": {
-        "created": "2026-11-23T13:22:10.348Z",
+        "created": "2026-12-25T20:43:25.179Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -447315,230 +447315,8 @@
       }
     },
     "/artist/00ddeeba-11a8-46a9-bcac-0e5fbc4f4008?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-25T20:43:14.061663+00:00",
       "data": {
-        "sort-name": "Stanley, James Lee",
-        "relations": [
-          {
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "source-credit": "",
-            "end": null,
-            "target-credit": "",
-            "attribute-values": {},
-            "type": "allmusic",
-            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
-            "url": {
-              "id": "0a697ccb-0371-44df-ae31-58ef23175b94",
-              "resource": "https://www.allmusic.com/artist/mn0000124971"
-            },
-            "direction": "forward"
-          },
-          {
-            "direction": "forward",
-            "url": {
-              "resource": "https://www.discogs.com/artist/461534",
-              "id": "e36eab8f-7f53-441e-a7dc-c0388d3f7f3d"
-            },
-            "type": "discogs",
-            "attribute-values": {},
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "target-credit": "",
-            "end": null,
-            "source-credit": "",
-            "begin": null,
-            "attributes": [],
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {}
-          },
-          {
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "source-credit": "",
-            "end": null,
-            "target-credit": "",
-            "type": "IMDb",
-            "attribute-values": {},
-            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
-            "url": {
-              "resource": "https://www.imdb.com/name/nm0822508/",
-              "id": "f103db76-e448-4236-aa4e-868391fffd04"
-            },
-            "direction": "forward"
-          },
-          {
-            "target-credit": "",
-            "type": "last.fm",
-            "attribute-values": {},
-            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
-            "direction": "forward",
-            "url": {
-              "id": "0ede817c-55be-41db-82a9-28db1e9f70a3",
-              "resource": "https://www.last.fm/music/James+Lee+Stanley"
-            },
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "source-credit": "",
-            "end": null
-          },
-          {
-            "end": null,
-            "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "direction": "forward",
-            "url": {
-              "resource": "https://jamesleestanley.com/",
-              "id": "06699934-e922-4852-9083-2016b1a59176"
-            },
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
-            "type": "official homepage",
-            "attribute-values": {},
-            "target-credit": ""
-          },
-          {
-            "target-credit": "",
-            "url": {
-              "id": "c06a1e98-b867-4a1a-9ab5-213559da285e",
-              "resource": "https://rateyourmusic.com/artist/james_lee_stanley"
-            },
-            "direction": "forward",
-            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
-            "type": "other databases",
-            "attribute-values": {},
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
-            "end": null,
-            "source-credit": ""
-          },
-          {
-            "target-credit": "",
-            "direction": "forward",
-            "url": {
-              "id": "ced466bb-e51a-400b-81d3-2180ac10895f",
-              "resource": "https://www.setlist.fm/setlists/james-lee-stanley-7bd3ce9c.html"
-            },
-            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
-            "attribute-values": {},
-            "type": "setlistfm",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "end": null,
-            "source-credit": ""
-          },
-          {
-            "target-credit": "",
-            "direction": "forward",
-            "url": {
-              "resource": "https://twitter.com/jamesleestanley",
-              "id": "7efd68ef-f705-4976-a783-22e9d7feab76"
-            },
-            "attribute-values": {},
-            "type": "social network",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "begin": null,
-            "attributes": [],
-            "target-type": "url",
-            "ended": false,
-            "attribute-ids": {},
-            "end": null,
-            "source-credit": ""
-          },
-          {
-            "source-credit": "",
-            "end": null,
-            "ended": false,
-            "target-type": "url",
-            "attribute-ids": {},
-            "begin": null,
-            "attributes": [],
-            "attribute-values": {},
-            "type": "social network",
-            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
-            "url": {
-              "id": "4c35eded-4252-4257-84d1-b37523959be7",
-              "resource": "https://www.facebook.com/James-Lee-Stanley-204118426762"
-            },
-            "direction": "forward",
-            "target-credit": ""
-          },
-          {
-            "target-credit": "",
-            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
-            "attribute-values": {},
-            "type": "VIAF",
-            "direction": "forward",
-            "url": {
-              "resource": "http://viaf.org/viaf/79856416",
-              "id": "6465bc09-9e88-4861-b9d8-7ffd24d328fd"
-            },
-            "attribute-ids": {},
-            "ended": false,
-            "target-type": "url",
-            "attributes": [],
-            "begin": null,
-            "source-credit": "",
-            "end": null
-          },
-          {
-            "end": null,
-            "source-credit": "",
-            "attributes": [],
-            "begin": null,
-            "attribute-ids": {},
-            "target-type": "url",
-            "ended": false,
-            "url": {
-              "id": "15f17407-ce0c-4c48-888b-c83fef36fc77",
-              "resource": "https://www.wikidata.org/wiki/Q15452701"
-            },
-            "direction": "forward",
-            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
-            "attribute-values": {},
-            "type": "wikidata",
-            "target-credit": ""
-          }
-        ],
-        "isnis": [
-          "0000000057467489"
-        ],
-        "name": "James Lee Stanley",
-        "gender": "Male",
-        "end-area": null,
-        "area": {
-          "type-id": null,
-          "id": "489ce91b-6658-3307-9877-795b68554c98",
-          "iso-3166-1-codes": [
-            "US"
-          ],
-          "type": null,
-          "disambiguation": "",
-          "name": "United States",
-          "sort-name": "United States"
-        },
-        "ipis": [],
-        "id": "00ddeeba-11a8-46a9-bcac-0e5fbc4f4008",
-        "disambiguation": "",
-        "country": "US",
         "begin-area": {
           "type": null,
           "type-id": null,
@@ -447547,29 +447325,251 @@
           "disambiguation": "",
           "sort-name": "Philadelphia"
         },
-        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
-        "life-span": {
-          "ended": false,
-          "end": null,
-          "begin": "1946-04-30"
-        },
+        "relations": [
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
+            "begin": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "allmusic",
+            "url": {
+              "resource": "https://www.allmusic.com/artist/mn0000124971",
+              "id": "0a697ccb-0371-44df-ae31-58ef23175b94"
+            },
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null
+          },
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
+            "begin": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "discogs",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "url": {
+              "resource": "https://www.discogs.com/artist/461534",
+              "id": "e36eab8f-7f53-441e-a7dc-c0388d3f7f3d"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
+            "url": {
+              "resource": "https://www.imdb.com/name/nm0822508/",
+              "id": "f103db76-e448-4236-aa4e-868391fffd04"
+            },
+            "type": "IMDb",
+            "attributes": [],
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "0ede817c-55be-41db-82a9-28db1e9f70a3",
+              "resource": "https://www.last.fm/music/James+Lee+Stanley"
+            },
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "type": "last.fm",
+            "attributes": [],
+            "target-type": "url",
+            "begin": null
+          },
+          {
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "url": {
+              "resource": "https://jamesleestanley.com/",
+              "id": "06699934-e922-4852-9083-2016b1a59176"
+            },
+            "attributes": [],
+            "type": "official homepage",
+            "target-type": "url",
+            "begin": null,
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "begin": null,
+            "target-type": "url",
+            "attributes": [],
+            "type": "other databases",
+            "url": {
+              "id": "c06a1e98-b867-4a1a-9ab5-213559da285e",
+              "resource": "https://rateyourmusic.com/artist/james_lee_stanley"
+            },
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
+          },
+          {
+            "target-type": "url",
+            "begin": null,
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
+            "url": {
+              "id": "ced466bb-e51a-400b-81d3-2180ac10895f",
+              "resource": "https://www.setlist.fm/setlists/james-lee-stanley-7bd3ce9c.html"
+            },
+            "attributes": [],
+            "type": "setlistfm",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward"
+          },
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "url": {
+              "resource": "https://twitter.com/jamesleestanley",
+              "id": "7efd68ef-f705-4976-a783-22e9d7feab76"
+            },
+            "type": "social network",
+            "attributes": [],
+            "target-type": "url",
+            "begin": null
+          },
+          {
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "target-type": "url",
+            "begin": null,
+            "url": {
+              "id": "4c35eded-4252-4257-84d1-b37523959be7",
+              "resource": "https://www.facebook.com/James-Lee-Stanley-204118426762"
+            },
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "attributes": []
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward",
+            "url": {
+              "resource": "http://viaf.org/viaf/79856416",
+              "id": "6465bc09-9e88-4861-b9d8-7ffd24d328fd"
+            },
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "type": "VIAF",
+            "attributes": [],
+            "target-type": "url",
+            "begin": null,
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null,
+            "begin": null,
+            "target-type": "url",
+            "type": "wikidata",
+            "attributes": [],
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q15452701",
+              "id": "15f17407-ce0c-4c48-888b-c83fef36fc77"
+            }
+          }
+        ],
+        "name": "James Lee Stanley",
+        "ipis": [],
+        "gender": "Male",
         "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "type": "Person"
+        "type": "Person",
+        "life-span": {
+          "begin": "1946-04-30",
+          "end": null,
+          "ended": false
+        },
+        "country": "US",
+        "isnis": [
+          "0000000057467489"
+        ],
+        "end-area": null,
+        "id": "00ddeeba-11a8-46a9-bcac-0e5fbc4f4008",
+        "sort-name": "Stanley, James Lee",
+        "disambiguation": "",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "area": {
+          "sort-name": "United States",
+          "disambiguation": "",
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "name": "United States",
+          "type": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Sun Burnette\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-25T20:43:14.061663+00:00",
       "data": {
-        "created": "2026-11-23T13:22:11.675Z",
+        "created": "2026-12-25T20:43:56.943Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Cory Lomberg\\\"\"}": {
-      "fetched_at": "2026-11-23T13:19:58.977297+00:00",
+      "fetched_at": "2026-12-25T20:43:14.061663+00:00",
       "data": {
-        "created": "2026-11-23T13:22:12.725Z",
+        "created": "2026-12-25T20:43:57.215Z",
         "count": 0,
         "offset": 0,
         "artists": []

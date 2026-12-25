@@ -1,26 +1,11 @@
 {
- "generated_at": "2026-12-24T12:44:52-08:00",
+ "generated_at": "2026-12-25T12:43:13-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 23, 2026"
  },
  "shows": [
-  {
-   "id": "casbah:2026-12-24:exile-on-kettner-blvd",
-   "date": "2026-12-24",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Exile on Kettner Blvd."
-   ],
-   "artists": [
-    {
-     "name": "Exile on Kettner Blvd."
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
   {
    "id": "humphreys-backstage-live:2026-12-25:merry-christmas-closed",
    "date": "2026-12-25",
@@ -1195,7 +1180,9 @@
      "name": "Shawn Rohlf"
     },
     {
-     "name": "James Lee Stanley"
+     "name": "James Lee Stanley",
+     "mbid": "00ddeeba-11a8-46a9-bcac-0e5fbc4f4008",
+     "official_url": "https://jamesleestanley.com/"
     },
     {
      "name": "Claudia Russell",
