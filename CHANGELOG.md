@@ -4,6 +4,11 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.13 (2026-12-26)
+
+- Note on the Manage page that a website or listen link is chosen once and
+  then kept, so it stays the same from one update to the next.
+
 ## v0.4.12 (2026-12-26)
 
 - Keep artist homepage and LISTEN UP! links permanent. A link is stored the
