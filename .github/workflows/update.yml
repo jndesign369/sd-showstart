@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add shows.json data/artist_cache.json data/listen_cache.json data/archive.json
+          git add shows.json data/artist_cache.json data/listen_cache.json data/archive.json data/artist_links.json data/listen_links.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh ConcertsSD listings"
             git push origin HEAD:main

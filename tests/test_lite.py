@@ -214,6 +214,44 @@ class EnrichTests(unittest.TestCase):
         self.assertNotIn("official_url", shows[0]["artists"][0])
         self.assertEqual(results["A"]["reason"], "not_cached_or_expired")
 
+    def test_settled_link_is_remembered_and_never_searched_again(self):
+        cache = self.cache_with(self.search_key("King Buffalo"),
+                                {"artists": [{"id": "kb-1", "name": "King Buffalo"}]})
+        cache["responses"]['/artist/kb-1?{"inc": "url-rels"}'] = {
+            "fetched_at": "2026-11-01T00:00:00+00:00",
+            "data": {"relations": [{"type": "official homepage", "ended": False,
+                                    "url": {"resource": "https://kingbuffalo.com/"}}]}}
+        links = {"artists": {}}
+        client = enrich.MusicBrainz(cache, online=False,
+                                   now=datetime(2026, 11, 2, tzinfo=timezone.utc))
+        first = enrich.lookup("King Buffalo", client, links)
+        self.assertEqual(first["official_url"], "https://kingbuffalo.com/")
+        self.assertEqual(links["artists"]["King Buffalo"]["mbid"], "kb-1")
+        # A later run with no usable cache still publishes the same link.
+        empty = enrich.MusicBrainz({"responses": {}}, online=False)
+        shows = [{"performers": ["King Buffalo"]}]
+        enrich.enrich(shows, empty, links)
+        self.assertEqual(shows[0]["artists"][0]["official_url"], "https://kingbuffalo.com/")
+        self.assertEqual(empty.requests_made, 0)
+
+    def test_outage_never_forgets_a_remembered_link(self):
+        links = {"artists": {"Skiimo": {"mbid": "sk-1",
+                                       "official_url": "https://skiimo.bandcamp.com/",
+                                       "settled_at": "2026-12-01T00:00:00+00:00"}}}
+        client = enrich.MusicBrainz({"responses": {}}, online=False)
+        client.paused, client.last_error = True, "service_unavailable"
+        shows = [{"performers": ["Skiimo", "Nobody"]}]
+        enrich.enrich(shows, client, links)
+        self.assertEqual(shows[0]["artists"][0]["official_url"], "https://skiimo.bandcamp.com/")
+        self.assertEqual(shows[0]["artists"][1], {"name": "Nobody"})
+        self.assertNotIn("Nobody", links["artists"])
+
+    def test_transient_failure_is_not_settled(self):
+        links = {"artists": {}}
+        client = enrich.MusicBrainz({"responses": {}}, online=False)
+        enrich.lookup("Fresh Name", client, links)
+        self.assertEqual(links["artists"], {})
+
     def test_real_cache_key_matches(self):
         # The reused cache from the previous version must keep hitting.
         cache = json.loads((ROOT / "data" / "artist_cache.json").read_text())

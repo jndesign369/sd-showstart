@@ -4,6 +4,16 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.12 (2026-12-26)
+
+- Keep artist homepage and LISTEN UP! links permanent. A link is stored the
+  first time it is found and reused without another lookup, so a MusicBrainz
+  outage or expired cache can no longer remove a published link.
+- Record settled non-matches too, so settled artist names are not searched
+  again, and retry only unsettled results (outages, exhausted budgets).
+- Restore links dropped by the 2026-12-26 refresh for Skiimo, Sherane,
+  Underminded, Luke Tyler Shelton, Outcold, Oasiz, and Pants.
+
 ## v0.4.11 (2026-12-26)
 
 - Remove the "Manage bands and shows" update link from the index page footer.

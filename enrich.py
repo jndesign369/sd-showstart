@@ -2,8 +2,12 @@
 
 Automatic acceptance, no approval gate: the first active official-homepage
 relationship on MusicBrainz's highest-ranked search result becomes the link.
-No homepage returned means the artist name stays plain text. Results are
-cached so routine updates make few or no API requests.
+No homepage returned means the artist name stays plain text.
+
+A settled answer -- a homepage, an artist id, or a definite non-match -- is
+remembered in data/artist_links.json and never looked up again, so a link that
+has been published stays put and a MusicBrainz outage cannot remove it.
+Unsettled answers (outages, exhausted budgets) are retried on a later run.
 """
 from __future__ import annotations
 
@@ -22,6 +26,8 @@ import requests
 ROOT = Path(__file__).resolve().parent
 API = "https://musicbrainz.org/ws/2"
 CACHE_PATH = ROOT / "data" / "artist_cache.json"
+LINKS_PATH = ROOT / "data" / "artist_links.json"
+SETTLED = {None, "no_artist_match", "no_active_official_homepage"}
 USER_AGENT = "SanDiegoShows/1.0 (personal noncommercial concert listing; github.com/jndesign369)"
 DEFAULTS = {"max_requests": 400, "cache_days": 30}
 
@@ -142,14 +148,14 @@ class MusicBrainz:
         return None
 
 
-def enrich(shows, client):
+def enrich(shows, client, links=None):
     results = {}
     for show in shows:
         artists = []
         for name in show.get("performers", []):
             key = name
             if key not in results:
-                results[key] = lookup(name, client)
+                results[key] = lookup(name, client, links)
             record = results[key]
             artist = {"name": name}
             if record.get("mbid"):
@@ -161,7 +167,31 @@ def enrich(shows, client):
     return results
 
 
-def lookup(name, client):
+def load_links(path=LINKS_PATH):
+    """Permanent store of settled artist answers, keyed by performer name."""
+    store = load_json(path, {"artists": {}})
+    store.setdefault("artists", {})
+    return store
+
+
+def settled(record):
+    """True when a record is a real answer, not a transient failure."""
+    return "reason" not in record or record.get("reason") in SETTLED
+
+
+def lookup(name, client, links=None):
+    store = links.setdefault("artists", {}) if links is not None else {}
+    remembered = store.get(name)
+    if isinstance(remembered, dict):
+        # Settled once: never ask MusicBrainz about this name again.
+        return dict(remembered)
+    record = resolve(name, client)
+    if links is not None and settled(record):
+        store[name] = {**record, "settled_at": client.now.isoformat()}
+    return record
+
+
+def resolve(name, client):
     data, error = client.search(name)
     if error:
         return {"reason": error}
@@ -196,14 +226,20 @@ def main() -> int:
         return 1
 
     cache = load_json(CACHE_PATH, {"responses": {}})
+    links = load_links()
+    before = len(links["artists"])
     client = MusicBrainz(cache, online=not args.offline, max_requests=args.max_requests)
-    results = enrich(shows, client)
+    results = enrich(shows, client, links)
 
     linked = sum(1 for r in results.values() if r.get("official_url"))
     print(f"Artists: {len(results)} unique names, {linked} with homepages, "
           f"{client.requests_made} API requests")
+    print(f"Remembered: {before} settled names, "
+          f"{len(links['artists']) - before} newly settled")
     if not args.offline and client.requests_made:
         write_json(CACHE_PATH, cache)
+    if not args.offline:
+        write_json(LINKS_PATH, links)
 
     reasons = {}
     for record in results.values():

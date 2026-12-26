@@ -2,6 +2,10 @@
 
 Background-only: the browser never contacts either service until a link is
 clicked. Use only URLs supplied by MusicBrainz or Bandcamp, never guessed slugs.
+
+A chosen link is remembered in data/listen_links.json and reused without a new
+check, so a published LISTEN UP! link stays put and is not re-verified on every
+update.
 """
 from __future__ import annotations
 
@@ -19,6 +23,7 @@ import requests
 from enrich import ROOT, USER_AGENT, load_json, write_json
 
 CACHE_PATH = ROOT / "data" / "listen_cache.json"
+LINKS_PATH = ROOT / "data" / "listen_links.json"
 SELECTION = "catalog-order-first-streamable-v1"
 
 
@@ -192,23 +197,39 @@ class Bandcamp:
         return result
 
 
-def add_listen(shows, mb_cache, resolver):
+def load_links(path=LINKS_PATH):
+    """Permanent store of chosen listen links, keyed by performer name."""
+    store = load_json(path, {"artists": {}})
+    store.setdefault("artists", {})
+    return store
+
+
+def add_listen(shows, mb_cache, resolver, links=None):
+    store = links.setdefault("artists", {}) if links is not None else {}
     results = {}
     for show in shows:
         for artist in show.get("artists", []):
-            mbid = artist.get("mbid")
-            if mbid not in results:
+            name = artist.get("name")
+            if name in store:
+                # Chosen once: reuse the published link, never re-verify it.
+                result = store[name]
+            elif name in results:
+                result = results[name]
+            else:
+                mbid = artist.get("mbid")
                 key = "/artist/" + str(mbid) + '?' + json.dumps({"inc": "url-rels"}, sort_keys=True)
                 detail = mb_cache.get("responses", {}).get(key, {}).get("data", {})
                 bandcamp, spotify = music_links(detail)
                 result = resolver.resolve(bandcamp) if bandcamp else None
                 if not result and spotify:
                     result = {"listen_url": spotify, "listen_service": "Spotify"}
-                results[mbid] = result
+                if result and links is not None:
+                    store[name] = dict(result)
+            results[name] = result
             for key in ("listen_url", "listen_service", "listen_title"):
                 artist.pop(key, None)
-                if results[mbid] and results[mbid].get(key):
-                    artist[key] = results[mbid][key]
+                if result and result.get(key):
+                    artist[key] = result[key]
     return results
 
 
@@ -222,14 +243,18 @@ def main():
     if not data.get("shows"):
         parser.error("No shows found")
     cache = load_json(CACHE_PATH, {"artists": {}})
+    links = load_links()
+    before = len(links["artists"])
     resolver = Bandcamp(cache, online=not args.offline, max_requests=args.max_requests)
     try:
         results = add_listen(data["shows"], load_json(ROOT / "data" / "artist_cache.json", {}),
-                             resolver)
+                             resolver, links)
     finally:
         # Preserve completed lookups even if interrupted; never deploy caches.
         if not args.offline:
             write_json(CACHE_PATH, cache)
+            if len(links["artists"]) != before:
+                write_json(LINKS_PATH, links)
     args.shows.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
     counts = {s: sum(bool(r and r.get("listen_service") == s) for r in results.values())
               for s in ("Bandcamp", "Spotify")}

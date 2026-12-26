@@ -8,6 +8,10 @@ A text-only list of upcoming San Diego concerts: artists, dates, and venues.
 - **Our own links:** artist names link to MusicBrainz "official homepage"
   results; venue names link to official venue websites listed in
   `venue_links.json`. No ticket or event links are republished.
+- **Links are settled once:** an artist homepage or LISTEN UP! link is stored in
+  `data/artist_links.json` and `data/listen_links.json` the first time it is
+  found, then reused without another check. A MusicBrainz outage or an expired
+  lookup cache can never remove a link that is already published.
 - **No graphics, no frameworks:** one static HTML page and one JSON file.
 
 ## Update the listings
@@ -17,6 +21,10 @@ python collect.py     # fetch ConcertsSD (two requests, 10s apart) -> shows.json
 python enrich.py      # link artists via MusicBrainz (cached; few requests)
 python listen.py      # choose Bandcamp song links; Spotify artist fallback
 ```
+
+`data/artist_links.json` and `data/listen_links.json` remember every settled
+artist homepage and listen link, so routine updates only look up names they
+have never seen. Delete an entry there to make the next run look it up again.
 
 Run the tests first if you changed anything:
 

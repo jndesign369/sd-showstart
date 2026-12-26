@@ -240,6 +240,25 @@ class ListeningTests(unittest.TestCase):
         listen.add_listen(shows, {}, mock.Mock())
         self.assertEqual(shows, [{"artists": [{"name": "Unknown"}]}])
 
+    def test_chosen_link_is_remembered_and_not_reverified(self):
+        key = '/artist/id?{"inc": "url-rels"}'
+        mb = {"responses": {key: {"data": {"relations": [
+            {"url": {"resource": BASE}}, {"url": {"resource": SPOTIFY}}]}}}}
+        links = {"artists": {}}
+        resolver = mock.Mock()
+        resolver.resolve.return_value = {
+            "listen_url": BASE + "/track/song", "listen_service": "Bandcamp",
+            "listen_title": "A Song"}
+        shows = [{"artists": [{"name": "Band", "mbid": "id"}]}]
+        listen.add_listen(shows, mb, resolver, links)
+        self.assertEqual(links["artists"]["Band"]["listen_url"], BASE + "/track/song")
+        # Next run: no MusicBrainz detail, no Bandcamp check, same link.
+        again = mock.Mock()
+        shows = [{"artists": [{"name": "Band", "mbid": "id"}]}]
+        listen.add_listen(shows, {}, again, links)
+        self.assertEqual(shows[0]["artists"][0]["listen_url"], BASE + "/track/song")
+        again.resolve.assert_not_called()
+
     def test_spotify_without_bandcamp_does_not_fetch(self):
         key = '/artist/id?{"inc": "url-rels"}'
         mb = {"responses": {key: {"data": {"relations": [
