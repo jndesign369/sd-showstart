@@ -1,45 +1,11 @@
 {
- "generated_at": "2026-12-25T12:43:13-08:00",
+ "generated_at": "2026-12-26T02:24:00-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 23, 2026"
  },
  "shows": [
-  {
-   "id": "humphreys-backstage-live:2026-12-25:merry-christmas-closed",
-   "date": "2026-12-25",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Merry Christmas - Closed"
-   ],
-   "artists": [
-    {
-     "name": "Merry Christmas - Closed"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "whistle-stop:2026-12-25:bar-opens-2pm",
-   "date": "2026-12-25",
-   "venue": "Whistle Stop",
-   "city": "San Diego",
-   "performers": [
-    "\ud83c\udf81\ud83c\udf84\u2744\ufe0f Bar Opens 2Pm",
-    "Christmas Night Oldies Presented By Sleepwalking"
-   ],
-   "artists": [
-    {
-     "name": "\ud83c\udf81\ud83c\udf84\u2744\ufe0f Bar Opens 2Pm"
-    },
-    {
-     "name": "Christmas Night Oldies Presented By Sleepwalking"
-    }
-   ],
-   "venue_url": "https://whistlestopbar.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-26:jimmy-s-buffet-a-pirate-looks-at-80-birthday-bash",
    "date": "2026-12-26",
@@ -1404,11 +1370,7 @@
    ],
    "artists": [
     {
-     "name": "Skiimo",
-     "mbid": "893a6c50-8867-4130-abdd-20619b66e1af",
-     "listen_url": "https://skiimo.bandcamp.com/track/calvins-song",
-     "listen_service": "Bandcamp",
-     "listen_title": "Calvin's Song"
+     "name": "Skiimo"
     },
     {
      "name": "Fieldrush"
@@ -2253,8 +2215,7 @@
    ],
    "artists": [
     {
-     "name": "Underminded",
-     "mbid": "8412d2af-f875-4ba9-b8ab-db474b986b91"
+     "name": "Underminded"
     }
    ],
    "venue_url": "https://www.somasandiego.com/"
@@ -2845,11 +2806,7 @@
    ],
    "artists": [
     {
-     "name": "Sherane",
-     "mbid": "5b864b6c-eb46-474e-aa51-29ece945ec64",
-     "listen_url": "https://sherane.bandcamp.com/track/only-yours",
-     "listen_service": "Bandcamp",
-     "listen_title": "only yours"
+     "name": "Sherane"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -4354,9 +4311,7 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Luke Tyler Shelton",
-     "mbid": "18ce3df5-5208-48d2-b5bf-fe6d9e8e38b8",
-     "official_url": "https://luketylershelton.com/"
+     "name": "Luke Tyler Shelton"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -13302,8 +13257,7 @@
      "name": "Promised Paradigm"
     },
     {
-     "name": "Outcold",
-     "mbid": "5123fac8-ee38-465f-b769-f9c00c7cf991"
+     "name": "Outcold"
     },
     {
      "name": "Candour"
@@ -13399,16 +13353,10 @@
    ],
    "artists": [
     {
-     "name": "Oasiz",
-     "mbid": "b8fa1d05-aa8e-4271-8132-c84a3dac10d1",
-     "official_url": "https://tributeactsmanagement.com/artists/oasiz/"
+     "name": "Oasiz"
     },
     {
-     "name": "Pants",
-     "mbid": "4e40b975-270b-4f97-b295-8db157f06a77",
-     "official_url": "http://www.stonesthrow.com/jamespants",
-     "listen_url": "https://open.spotify.com/artist/4EtL7r3oJtiNsgpgbvlHcO",
-     "listen_service": "Spotify"
+     "name": "Pants"
     },
     {
      "name": "Stones N' Roses"

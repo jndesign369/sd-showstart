@@ -454522,9 +454522,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Windsprints\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-26T10:24:00.497577+00:00",
       "data": {
-        "created": "2026-11-25T23:44:47.990Z",
+        "created": "2026-12-26T10:24:49.534Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -454549,36 +454549,36 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Girls Got Nerve\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-26T10:24:00.497577+00:00",
       "data": {
-        "created": "2026-11-25T23:44:51.332Z",
+        "created": "2026-12-26T10:24:06.158Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Big MT\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-26T10:24:00.497577+00:00",
       "data": {
-        "created": "2026-11-25T23:44:52.481Z",
+        "created": "2026-12-26T10:24:11.455Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Mark Montijo with Lenny Bole\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-26T10:24:00.497577+00:00",
       "data": {
-        "created": "2026-11-25T23:44:53.513Z",
+        "created": "2026-12-26T10:24:11.619Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Claudia Russell\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-26T10:24:00.497577+00:00",
       "data": {
-        "created": "2026-11-25T23:44:54.594Z",
+        "created": "2026-12-26T10:24:43.134Z",
         "count": 1,
         "offset": 0,
         "artists": [
@@ -454600,83 +454600,83 @@
       }
     },
     "/artist/69c39b31-7c12-4b27-b57d-e955e85d6222?{\"inc\": \"url-rels\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-26T10:24:00.497577+00:00",
       "data": {
         "type": "Person",
+        "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+        "isnis": [],
+        "gender": "Female",
+        "end-area": null,
         "begin-area": null,
-        "ipis": [],
-        "id": "69c39b31-7c12-4b27-b57d-e955e85d6222",
-        "area": null,
-        "life-span": {
-          "begin": null,
-          "ended": false,
-          "end": null
-        },
         "country": null,
         "relations": [
           {
-            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
-            "attribute-ids": {},
-            "target-credit": "",
-            "attributes": [],
-            "target-type": "url",
-            "begin": null,
-            "direction": "forward",
-            "type": "discogs",
             "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "begin": null,
+            "type": "discogs",
+            "attributes": [],
             "url": {
               "id": "271e566d-7e38-46a0-ac88-576249a13db8",
               "resource": "https://www.discogs.com/artist/3642637"
             },
+            "direction": "forward",
+            "target-credit": "",
             "ended": false,
-            "source-credit": "",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
             "end": null
           },
           {
-            "attributes": [],
-            "attribute-ids": {},
-            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
-            "target-credit": "",
-            "type": "myspace",
-            "attribute-values": {},
-            "target-type": "url",
             "direction": "forward",
-            "begin": null,
             "url": {
-              "id": "ca038e01-3953-48d8-92d2-5214d2bf5a77",
-              "resource": "https://myspace.com/claudiarussellband"
+              "resource": "https://myspace.com/claudiarussellband",
+              "id": "ca038e01-3953-48d8-92d2-5214d2bf5a77"
             },
+            "type": "myspace",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
             "end": null,
             "ended": false,
-            "source-credit": ""
+            "target-credit": ""
           },
           {
-            "url": {
-              "resource": "http://www.claudiarussell.com/",
-              "id": "f001c4b2-ddca-4af9-814d-93ad5444ab2a"
-            },
-            "end": null,
             "source-credit": "",
-            "ended": false,
-            "attributes": [],
-            "target-credit": "",
             "attribute-ids": {},
-            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "target-type": "url",
             "attribute-values": {},
-            "type": "official homepage",
             "direction": "forward",
+            "url": {
+              "id": "f001c4b2-ddca-4af9-814d-93ad5444ab2a",
+              "resource": "http://www.claudiarussell.com/"
+            },
+            "type": "official homepage",
+            "attributes": [],
             "begin": null,
-            "target-type": "url"
+            "ended": false,
+            "target-credit": "",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "end": null
           }
         ],
-        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-        "name": "Claudia Russell",
-        "isnis": [],
-        "end-area": null,
         "sort-name": "Claudia Russell",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
         "disambiguation": "Folk singer/songwriter",
-        "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
-        "gender": "Female"
+        "ipis": [],
+        "name": "Claudia Russell",
+        "area": null,
+        "id": "69c39b31-7c12-4b27-b57d-e955e85d6222",
+        "life-span": {
+          "end": null,
+          "ended": false,
+          "begin": null
+        }
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Skiimo\\\"\"}": {
