@@ -4,6 +4,11 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.4.14 (2026-12-26)
+
+- Replace the top image with a new Make Unique header artwork, resized to the
+  300 x 300 display size and saved as a 24 KB WebP instead of a 29 KB PNG.
+
 ## v0.4.13 (2026-12-26)
 
 - Note on the Manage page that a website or listen link is chosen once and
