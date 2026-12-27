@@ -450053,18 +450053,18 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"PunchCard\\\"\"}": {
-      "fetched_at": "2026-11-24T02:25:27.688375+00:00",
+      "fetched_at": "2026-12-27T10:33:50.459599+00:00",
       "data": {
-        "created": "2026-11-24T02:25:28.952Z",
+        "created": "2026-12-27T10:34:33.231Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Making Incredible Time\\\"\"}": {
-      "fetched_at": "2026-11-24T02:25:27.688375+00:00",
+      "fetched_at": "2026-12-27T10:33:50.459599+00:00",
       "data": {
-        "created": "2026-11-24T02:25:30.119Z",
+        "created": "2026-12-27T10:34:39.467Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -454888,27 +454888,27 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Yujin13.\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-27T10:33:50.459599+00:00",
       "data": {
-        "created": "2026-11-25T23:45:13.108Z",
+        "created": "2026-12-27T10:34:01.168Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Pretending Chrissie\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-27T10:33:50.459599+00:00",
       "data": {
-        "created": "2026-11-25T23:45:20.257Z",
+        "created": "2026-12-27T10:34:01.323Z",
         "count": 0,
         "offset": 0,
         "artists": []
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"We Belong\\\"\"}": {
-      "fetched_at": "2026-11-25T23:42:42.389626+00:00",
+      "fetched_at": "2026-12-27T10:33:50.459599+00:00",
       "data": {
-        "created": "2026-11-25T23:45:20.393Z",
+        "created": "2026-12-27T10:34:33.057Z",
         "count": 0,
         "offset": 0,
         "artists": []
