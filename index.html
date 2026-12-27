@@ -14,7 +14,8 @@
     <img id="top-image" width="300" height="300" alt="">
   </div>
   <h1>San Diego Shows</h1>
-  <p class="sub">Upcoming live music. Find your next show or <a href="archive/index.html">a past show</a>.</p>
+  <p class="sub">Upcoming live music. Select a date for show details.</p>
+  <nav class="crumbs"><a href="archive/index.html">Search all shows</a> · <a href="artists/index.html">Artists</a> · <a href="venues/index.html">Venues</a> · <a href="upcoming.txt">This week in text</a></nav>
 
   <div class="intro">
     <p>Click a venue name for show times, prices, &amp; tickets.</p>
@@ -58,16 +59,6 @@
 
   var state = { shows: [], query: "", venue: "", from: "", to: "", sortKey: "date", sortDir: 1 };
 
-  var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  var DAYS = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
-
-  function fmtDate(iso) {
-    var p = iso.split("-");
-    var d = new Date(+p[0], +p[1] - 1, +p[2]);
-    var s = DAYS[d.getDay()] + " " + MONTHS[+p[1] - 1] + " " + (+p[2]);
-    if (+p[0] !== new Date().getFullYear()) s += ", " + p[0];
-    return s;
-  }
 
   function todayISO() {
     return new Intl.DateTimeFormat("en-CA", {
@@ -75,34 +66,6 @@
     }).format(new Date());
   }
 
-  function esc(s) {
-    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
-      return { "&": "&" + "amp;", "<": "&" + "lt;", ">": "&" + "gt;", '"': "&" + "quot;" }[c];
-    });
-  }
-
-  function safeURL(value) {
-    if (typeof value !== "string" || /\s/.test(value)) return null;
-    try {
-      var u = new URL(value);
-      return /^(https?:)$/.test(u.protocol) && !u.username && !u.password ? u.href : null;
-    } catch (_) { return null; }
-  }
-
-  function artistHTML(show) {
-    var artists = Array.isArray(show.artists) && show.artists.length
-      ? show.artists : (show.performers || []).map(function (p) { return { name: p }; });
-    return artists.map(function (a) {
-      var url = safeURL(a.official_url);
-      var name = url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(a.name) + "</a>" : esc(a.name);
-      var listen = safeURL(a.listen_url);
-      var title = "Listen to " + a.name + " on " + (a.listen_service || "music player") +
-        (a.listen_title ? ": " + a.listen_title : "");
-      return name + (listen ? ' <a class="listen" href="' + esc(listen) +
-        '" target="_blank" rel="noopener noreferrer" title="' + esc(title) +
-        '" aria-label="LISTEN UP! ' + esc(title) + '">LISTEN UP!</a>' : "");
-    }).join(", ");
-  }
 
   function filtered() {
     var q = state.query.toLowerCase();
@@ -129,16 +92,7 @@
       return va < vb ? -state.sortDir : va > vb ? state.sortDir : 0;
     });
 
-    document.getElementById("rows").innerHTML = rows.map(function (s) {
-      var venue = safeURL(s.venue_url);
-      return "<tr>" +
-        '<td class="date" data-label="Date">' + esc(fmtDate(s.date)) + "</td>" +
-        '<td data-label="Artist">' + artistHTML(s) + "</td>" +
-        '<td data-label="Venue">' + (venue
-          ? '<a href="' + esc(venue) + '" target="_blank" rel="noopener noreferrer">' + esc(s.venue) + "</a>"
-          : esc(s.venue) + ' <span class="muted">' + esc(s.city) + "</span>") + "</td>" +
-        "</tr>";
-    }).join("");
+    document.getElementById("rows").replaceChildren(...rows.map(s => s.node));
 
     document.getElementById("empty").hidden = rows.length !== 0;
     document.getElementById("count").textContent =
@@ -183,26 +137,17 @@
     render();
   });
 
-  fetch("shows.json", { cache: "no-store" })
-    .then(function (r) { return r.json(); })
-    .then(function (data) {
-      state.shows = data.shows || [];
-      var dates = state.shows.map(function (s) { return s.date; }).sort();
-      var lo = todayISO(), hi = dates.length ? dates[dates.length - 1] : lo;
-      [fromInput, toInput].forEach(function (el) { el.min = lo; el.max = hi; });
-      fillSelect("venue", [...new Set(state.shows.map(function (s) { return s.venue; }))].sort());
-      var meta = data.source && data.source.updated
-        ? "Source last updated " + data.source.updated : "";
-      if (data.generated_at) {
-        meta += (meta ? " — " : "") + "Collected " + data.generated_at.slice(0, 16).replace("T", " ") + " PT";
-      }
-      document.getElementById("meta").textContent = meta;
-      render();
-    })
-    .catch(function () {
-      document.getElementById("meta").textContent =
-        "Could not load shows.json. Serve this folder over HTTP (see README).";
-    });
+  state.shows = Array.from(document.querySelectorAll("#rows tr"), node => ({
+    node, date: node.dataset.date, venue: node.cells[2].textContent.trim(),
+    performers: JSON.parse(node.dataset.performers)
+  }));
+  const dates = state.shows.map(s => s.date).sort();
+  [fromInput, toInput].forEach(el => {
+    el.min = todayISO();
+    el.max = dates[dates.length - 1] || el.min;
+  });
+  fillSelect("venue", [...new Set(state.shows.map(s => s.venue))].sort());
+  render();
 })();
 </script>
 </body>

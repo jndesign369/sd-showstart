@@ -33,8 +33,16 @@ DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday",
 
 def clean_show(show):
     """Keep only what the catalog needs. Returns None for non-ConcertsSD records."""
+    # ConcertsSD sometimes lists a venue without the usual ", SD" suffix.
+    # Keep the original ID so refreshes still match existing snapshots.
+    if not show.get("venue") and show.get("city"):
+        place = show["city"]
+        city = "San Diego" if place in {"SeaWorld San Diego", "Broadway Pier"} else ""
+        show = dict(show, venue=place, city=city)
+    if show.get("venue") == "CRSSD" and show.get("city") == "Waterfront Park":
+        show = dict(show, venue="CRSSD, Waterfront Park", city="San Diego")
     if not (show.get("id") and show.get("date") and show.get("venue")
-            and show.get("city") and show.get("performers")):
+            and "city" in show and show.get("performers")):
         return None
     try:
         date.fromisoformat(show["date"])
@@ -173,11 +181,12 @@ def artists_html(show):
 
 def show_html(show, today):
     venue = link(show.get("venue_url"), show["venue"])
-    city = "" if show["city"] == "San Diego" else f", {esc(show['city'])}"
+    city = "" if show["city"] in ("", "San Diego") else f", {esc(show['city'])}"
     gone = ""
-    if date.fromisoformat(show["date"]) >= today and show.get("last_seen", "9") < today.isoformat():
+    if show.get("missing", date.fromisoformat(show["date"]) >= today and show.get("last_seen", "9") < today.isoformat()):
         gone = ' <span class="gone">(no longer listed)</span>'
-    return f"<li>{artists_html(show)} <span class=\"at\">at</span> {venue}{city}{gone}</li>"
+    detail = f' · <a href="{esc(show["detail"])}">Details</a>' if show.get("detail") else ""
+    return f"<li>{artists_html(show)} <span class=\"at\">at</span> {venue}{city}{gone}{detail}</li>"
 
 
 def days_html(shows, today, heading="h3"):
@@ -189,7 +198,9 @@ def days_html(shows, today, heading="h3"):
         day = date.fromisoformat(iso)
         items = sorted(by_day[iso], key=lambda s: (s["venue"].casefold(), s["id"]))
         out.append(f'<section class="day"><{heading} id="d{iso}">{esc(long_day(day))}'
-                   f"</{heading}>\n<ul>\n" + "\n".join(show_html(s, today) for s in items)
+                   f"</{heading}>\n<ul>\n" + "\n".join(
+                       show_html(dict(s, detail=("../../" if heading == "h2" else "../") + s["path"])
+                                 if "path" in s else s, today) for s in items)
                    + "\n</ul></section>")
     return "\n".join(out)
 
@@ -305,13 +316,15 @@ def build(archive, out_dir, today=None):
             f'<li><a href="{year}-{m:02d}.html">{MONTH_NAMES[m-1]}</a> '
             f'<span class="count">{plural(len(months[(year, m)]))}</span></li>'
             for m in by_year[year])
-        month_html.append(f"  <h2>{year}</h2>\n  <ul class=\"months\">\n{items}\n  </ul>")
+        year_label = f'<a href="{year}.html">{year}</a>' if shows[0].get("path") else year
+        month_html.append(f"  <h2>{year_label}</h2>\n  <ul class=\"months\">\n{items}\n  </ul>")
     first = shows[0]["date"] if shows else ""
     body = '  <nav class="crumbs"><a href="../index.html">Upcoming shows</a> &rsaquo; Catalog</nav>'
     body += f"""
   <h1>Show Catalog</h1>
   <p class="sub">{plural(len(shows))} listed{f", since {first}" if first else ""}. Browse by month and week, or search.</p>
 
+  <nav class="crumbs"><a href="../artists/index.html">Artists</a> · <a href="../venues/index.html">Venues</a></nav>
   <div class="controls">
     <input id="q" type="search" placeholder="Search artist, venue, or date..." aria-label="Search the catalog" autocomplete="off">
     <span class="legend" id="count"></span>
@@ -326,8 +339,10 @@ def build(archive, out_dir, today=None):
         page("Catalog", 1, body, "Every show listed so far, by month and week."))
 
     # Search index: compact rows [date, venue, city, [performers]].
-    rows = [[s["date"], s["venue"], s["city"], s["performers"]] for s in reversed(shows)]
+    rows = [[s["date"], s["venue"], s["city"], s["performers"], s.get("path")] for s in reversed(shows)]
     (out / "search.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
+    import gzip
+    (out / "search.bin").write_bytes(gzip.compress((out / "search.json").read_bytes(), mtime=0))
     (out / "search.js").write_text(SEARCH_JS)
     return {"shows": len(shows), "weeks": len(week_keys), "months": len(month_keys)}
 
@@ -364,7 +379,7 @@ SEARCH_JS = r"""(function () {
     var shown = hits.slice(0, MAX), frag = document.createDocumentFragment();
     shown.forEach(function (row) {
       var li = document.createElement("li"), a = document.createElement("a");
-      a.href = "w/" + monday(row[0]) + ".html#d" + row[0];
+      a.href = row[4] ? "../" + row[4] : "w/" + monday(row[0]) + ".html#d" + row[0];
       a.textContent = row[0];
       li.appendChild(a);
       li.appendChild(document.createTextNode(" " + row[3].join(", ") + " at " + row[1] +
@@ -379,7 +394,11 @@ SEARCH_JS = r"""(function () {
   function load() {
     if (rows || loading) return;
     loading = true;
-    fetch("search.json").then(function (r) { return r.json(); }).then(function (data) {
+    const plain = () => fetch("search.json").then(r => r.json());
+    const request = window.DecompressionStream ? fetch("search.bin").then(r =>
+      new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json()
+    ).catch(plain) : plain();
+    request.then(function (data) {
       data.forEach(function (row) { row.t = text(row); });
       rows = data; render();
     }).catch(function () { count.textContent = "Search unavailable."; loading = false; });

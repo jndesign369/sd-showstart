@@ -62,10 +62,7 @@ jobs:
       - name: Prepare public files only
         run: |
           python -c "import json; d=json.load(open('shows.json')); assert d.get('shows'), 'No listings to publish'"
-          mkdir -p site
-          cp index.html manage.html manual.json sdmusic.css sdmusic-theme.js sdmusic-theme.xml shows.json VERSION site/
-          if [ -d images ]; then cp -R images site/; fi
-          python archive.py build site/archive
+          python build_site.py
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

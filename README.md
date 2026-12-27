@@ -12,7 +12,12 @@ A text-only list of upcoming San Diego concerts: artists, dates, and venues.
   `data/artist_links.json` and `data/listen_links.json` the first time it is
   found, then reused without another check. A MusicBrainz outage or an expired
   lookup cache can never remove a link that is already published.
-- **No graphics, no frameworks:** one static HTML page and one JSON file.
+- **Static HTML:** run `python manual.py` then `python build_site.py` and
+  preview with `python -m http.server --directory site`. The root index.html
+  is a template. Only deploy site/. The build uses the Pacific calendar date.
+  Set SITE_URL to the real public directory URL if moving off GitHub Pages.
+  An iframe alone does not host the generated paths on its parent domain.
+  The sitemap and seven-day upcoming.txt are regenerated at every build.
 
 ## Update the listings
 
