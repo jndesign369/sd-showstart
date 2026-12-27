@@ -15558,6 +15558,39 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-27"
   },
+  "x:2027-01-23:gordo": {
+   "id": "x:2027-01-23:gordo",
+   "date": "2027-01-23",
+   "venue": "Broadway Pier",
+   "city": "San Diego",
+   "performers": [
+    "Gordo",
+    "Nic Fanciulli",
+    "Maxi Meraki",
+    "Malas B2B Kamjam",
+    "Hrshy"
+   ],
+   "artists": [
+    {
+     "name": "Gordo"
+    },
+    {
+     "name": "Nic Fanciulli"
+    },
+    {
+     "name": "Maxi Meraki"
+    },
+    {
+     "name": "Malas B2B Kamjam"
+    },
+    {
+     "name": "Hrshy"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   "belly-up-tavern:2027-01-24:billy-joel-2-elton-john-featuring-adam-shapiro-of-billy-nation-and-kenny-metcalf": {
    "id": "belly-up-tavern:2027-01-24:billy-joel-2-elton-john-featuring-adam-shapiro-of-billy-nation-and-kenny-metcalf",
    "date": "2027-01-24",
@@ -20986,8 +21019,8 @@
   "crssd:2027-03-13:disco-lines": {
    "id": "crssd:2027-03-13:disco-lines",
    "date": "2027-03-13",
-   "venue": "CRSSD",
-   "city": "Waterfront Park",
+   "venue": "CRSSD, Waterfront Park",
+   "city": "San Diego",
    "performers": [
     "Disco Lines",
     "Eric Prydz",
@@ -21402,6 +21435,25 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-11-04",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-03-13:three-6-mafia": {
+   "id": "x:2027-03-13:three-6-mafia",
+   "date": "2027-03-13",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Three 6 Mafia"
+   ],
+   "artists": [
+    {
+     "name": "Three 6 Mafia",
+     "listen_url": "https://open.spotify.com/artist/26s8LSolLfCIY88ysQbIuT",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "belly-up-tavern:2027-03-14:daniel-donato-s-cosmic-country": {
@@ -22033,6 +22085,25 @@
    ],
    "venue_url": "https://theholdingcompanyob.com/",
    "first_seen": "2026-12-09",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-03-20:ying-yang-twins": {
+   "id": "x:2027-03-20:ying-yang-twins",
+   "date": "2027-03-20",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Ying Yang Twins"
+   ],
+   "artists": [
+    {
+     "name": "Ying Yang Twins",
+     "listen_url": "https://open.spotify.com/artist/44PA0rCQXikgOWbfY7Fq7m",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "belly-up-tavern:2027-03-21:matisyahu": {
@@ -22926,6 +22997,26 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-27"
   },
+  "x:2027-04-03:taking-back-sunday": {
+   "id": "x:2027-04-03:taking-back-sunday",
+   "date": "2027-04-03",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Taking Back Sunday"
+   ],
+   "artists": [
+    {
+     "name": "Taking Back Sunday",
+     "official_url": "http://www.takingbacksunday.com/",
+     "listen_url": "https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   "belly-up-tavern:2027-04-04:the-devil-makes-three": {
    "id": "belly-up-tavern:2027-04-04:the-devil-makes-three",
    "date": "2027-04-04",
@@ -23417,6 +23508,26 @@
    ],
    "venue_url": "https://thesoundsd.com/",
    "first_seen": "2026-12-09",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-04-10:lil-jon": {
+   "id": "x:2027-04-10:lil-jon",
+   "date": "2027-04-10",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Lil Jon"
+   ],
+   "artists": [
+    {
+     "name": "Lil Jon",
+     "official_url": "http://liljon.com/",
+     "listen_url": "https://open.spotify.com/artist/7sfl4Xt5KmfyDs2T3SVSMK",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "belly-up-tavern:2027-04-11:martin-sexton": {
@@ -25843,6 +25954,26 @@
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-27"
   },
+  "x:2027-06-05:juvenile": {
+   "id": "x:2027-06-05:juvenile",
+   "date": "2027-06-05",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Juvenile"
+   ],
+   "artists": [
+    {
+     "name": "Juvenile",
+     "official_url": "http://juviethegreat.com/",
+     "listen_url": "https://open.spotify.com/artist/0rG0AZBscc8S8q1ahIsasI",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   "house-of-blues:2027-06-06:nsqk": {
    "id": "house-of-blues:2027-06-06:nsqk",
    "date": "2027-06-06",
@@ -25929,6 +26060,26 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-06-12:soulja-boy": {
+   "id": "x:2027-06-12:soulja-boy",
+   "date": "2027-06-12",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Soulja Boy"
+   ],
+   "artists": [
+    {
+     "name": "Soulja Boy",
+     "official_url": "https://www.souljaboy.live/",
+     "listen_url": "https://open.spotify.com/artist/6GMYJwaziB4ekv1Y6wCDWS",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "soda-bar:2027-06-15:boogie-belgique": {
@@ -26063,6 +26214,26 @@
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-27"
   },
+  "x:2027-06-19:ceelo-green": {
+   "id": "x:2027-06-19:ceelo-green",
+   "date": "2027-06-19",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "CeeLo Green"
+   ],
+   "artists": [
+    {
+     "name": "CeeLo Green",
+     "official_url": "https://ceelogreen.com/",
+     "listen_url": "https://open.spotify.com/artist/5nLYd9ST4Cnwy6NHaCxbj8",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   "belly-up-tavern:2027-06-21:yo-la-tengo": {
    "id": "belly-up-tavern:2027-06-21:yo-la-tengo",
    "date": "2027-06-21",
@@ -26168,6 +26339,26 @@
    ],
    "venue_url": "https://sodabarmusic.com/",
    "first_seen": "2026-11-08",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-06-26:chingy": {
+   "id": "x:2027-06-26:chingy",
+   "date": "2027-06-26",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Chingy"
+   ],
+   "artists": [
+    {
+     "name": "Chingy",
+     "official_url": "http://www.chingyjackpot.com/",
+     "listen_url": "https://open.spotify.com/artist/3s2wTjWxK8NOX09dmsvVOh",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "humphreys-concerts-by-the-bay:2027-06-27:chicago": {
@@ -26354,6 +26545,45 @@
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-27"
   },
+  "x:2027-07-10:e-40": {
+   "id": "x:2027-07-10:e-40",
+   "date": "2027-07-10",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "E-40"
+   ],
+   "artists": [
+    {
+     "name": "E-40",
+     "listen_url": "https://open.spotify.com/artist/2cS0qxFsZfzynMEq6S99Xt",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-07-17:keri-hilson": {
+   "id": "x:2027-07-17:keri-hilson",
+   "date": "2027-07-17",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Keri Hilson"
+   ],
+   "artists": [
+    {
+     "name": "Keri Hilson",
+     "official_url": "http://www.kerihilson.com/",
+     "listen_url": "https://open.spotify.com/artist/63wjoROpeh5f11Qm93UiJ1",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   "humphreys-concerts-by-the-bay:2027-07-18:jewel": {
    "id": "humphreys-concerts-by-the-bay:2027-07-18:jewel",
    "date": "2027-07-18",
@@ -26468,6 +26698,32 @@
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-27"
   },
+  "x:2027-07-24:travis-porter": {
+   "id": "x:2027-07-24:travis-porter",
+   "date": "2027-07-24",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Travis Porter",
+    "Iyaz"
+   ],
+   "artists": [
+    {
+     "name": "Travis Porter",
+     "official_url": "http://wearetravisporter.com/",
+     "listen_url": "https://open.spotify.com/artist/6z1cicLMt9XArxN10q7m8a",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Iyaz",
+     "listen_url": "https://open.spotify.com/artist/5tKXB9uuebKE34yowVaU3C",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   "house-of-blues:2027-07-30:a-heartwell-ending": {
    "id": "house-of-blues:2027-07-30:a-heartwell-ending",
    "date": "2027-07-30",
@@ -26483,6 +26739,26 @@
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-07-31:petey-pablo": {
+   "id": "x:2027-07-31:petey-pablo",
+   "date": "2027-07-31",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Petey Pablo"
+   ],
+   "artists": [
+    {
+     "name": "Petey Pablo",
+     "listen_url": "https://peteypablomusic.bandcamp.com/track/brand-new-paper",
+     "listen_service": "Bandcamp",
+     "listen_title": "Brand New Paper"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "humphreys-concerts-by-the-bay:2027-08-07:ben-rector": {
@@ -26535,6 +26811,26 @@
    ],
    "venue_url": "https://theshell.org/",
    "first_seen": "2026-11-11",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-08-07:rick-ross": {
+   "id": "x:2027-08-07:rick-ross",
+   "date": "2027-08-07",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Rick Ross"
+   ],
+   "artists": [
+    {
+     "name": "Rick Ross",
+     "official_url": "http://rickrossdeeperthanrap.com/",
+     "listen_url": "https://open.spotify.com/artist/1sBkRIssrMs1AbVkOJbc7a",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "petco-park:2027-08-17:fall-out-boy": {
@@ -26649,6 +26945,46 @@
    ],
    "venue_url": "https://www.balboatheatre.org/",
    "first_seen": "2026-11-04",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-08-21:jesse-mccartney": {
+   "id": "x:2027-08-21:jesse-mccartney",
+   "date": "2027-08-21",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Jesse McCartney"
+   ],
+   "artists": [
+    {
+     "name": "Jesse McCartney",
+     "official_url": "http://hollywoodrecords.go.com/jessemccartney/",
+     "listen_url": "https://open.spotify.com/artist/2Hjj68yyUPiC0HKEOigcEp",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  "x:2027-08-28:waka-flocka-flame": {
+   "id": "x:2027-08-28:waka-flocka-flame",
+   "date": "2027-08-28",
+   "venue": "SeaWorld San Diego",
+   "city": "San Diego",
+   "performers": [
+    "Waka Flocka Flame"
+   ],
+   "artists": [
+    {
+     "name": "Waka Flocka Flame",
+     "official_url": "https://www.wakaflocka.com/",
+     "listen_url": "https://open.spotify.com/artist/4qv6rQVJL5XhlP349GjrMm",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": null,
+   "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
   "belly-up-tavern:2027-09-09:windhand": {
