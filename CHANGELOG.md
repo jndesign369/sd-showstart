@@ -4,6 +4,11 @@ This file tracks downloadable kit releases, not daily listing refreshes on a
 running website. The first numbered release establishes a baseline for the
 previously unnumbered kit; no historical version numbers have been invented.
 
+## v0.5.1 (2026-12-28)
+
+- Move the weekly text feed from the homepage navigation to the footer and
+  describe its San Diego concert listings.
+
 ## v0.5.0 (2026-12-27)
 
 - Build upcoming listings and dated show pages as HTML, with MusicEvent
