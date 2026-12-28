@@ -1,118 +1,11 @@
 {
- "generated_at": "2026-12-27T11:54:31-08:00",
+ "generated_at": "2026-12-28T03:58:58-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 23, 2026"
+  "updated": "December 27, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-27:easy-wind",
-   "date": "2026-12-27",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Easy Wind"
-   ],
-   "artists": [
-    {
-     "name": "Easy Wind"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-27:home-for-the-holidays-jazz-jam",
-   "date": "2026-12-27",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "Home for the Holidays Jazz Jam"
-   ],
-   "artists": [
-    {
-     "name": "Home for the Holidays Jazz Jam"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-27:malachi-the-funk",
-   "date": "2026-12-27",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "MALACHI & THE FUNK"
-   ],
-   "artists": [
-    {
-     "name": "MALACHI & THE FUNK"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-27:the-erasers",
-   "date": "2026-12-27",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "The Erasers",
-    "Girls Got Nerve",
-    "The Big MT"
-   ],
-   "artists": [
-    {
-     "name": "The Erasers",
-     "mbid": "7e5d5521-cc66-4d8a-a40f-57b592ba2685"
-    },
-    {
-     "name": "Girls Got Nerve"
-    },
-    {
-     "name": "The Big MT"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-banshee:2026-12-27:store-closed",
-   "date": "2026-12-27",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Store Closed",
-    "Child Eater",
-    "Horse Rider and Quenten Wall of Sound"
-   ],
-   "artists": [
-    {
-     "name": "Store Closed"
-    },
-    {
-     "name": "Child Eater"
-    },
-    {
-     "name": "Horse Rider and Quenten Wall of Sound"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-27:north-county-nc-vs-san-diego-sd-hip-hop-showcase",
-   "date": "2026-12-27",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "North County (NC) vs San Diego (SD) HIP HOP SHOWCASE"
-   ],
-   "artists": [
-    {
-     "name": "North County (NC) vs San Diego (SD) HIP HOP SHOWCASE"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
   {
    "id": "lou-lou-s:2026-12-28:donavon-hendrix-frankenreiter",
    "date": "2026-12-28",
@@ -204,6 +97,21 @@
     }
    ],
    "venue_url": "https://www.humphreysbackstagelive.com/"
+  },
+  {
+   "id": "lou-lou-s:2026-12-30:austin-brown",
+   "date": "2026-12-30",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "AUSTIN BROWN"
+   ],
+   "artists": [
+    {
+     "name": "AUSTIN BROWN"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
   },
   {
    "id": "soda-bar:2026-12-30:thee-heart-tones-x-the-mccharmlys",
@@ -467,6 +375,21 @@
    "venue_url": "https://theholdingcompanyob.com/"
   },
   {
+   "id": "the-kensington-club:2026-12-30:vinyl-wednesday",
+   "date": "2026-12-30",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vinyl Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Vinyl Wednesday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
    "id": "the-tower-bar:2026-12-30:execution-wednesdays-a-face",
    "date": "2026-12-30",
    "venue": "The Tower Bar",
@@ -568,6 +491,25 @@
    "venue_url": "https://www.humphreysbackstagelive.com/"
   },
   {
+   "id": "lou-lou-s:2026-12-31:nye-supperclub-ball-drop",
+   "date": "2026-12-31",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "NYE SUPPERCLUB & BALL DROP",
+    "MATT HALL JAZZ ORCHESTRA ft. JON FADDIS"
+   ],
+   "artists": [
+    {
+     "name": "NYE SUPPERCLUB & BALL DROP"
+    },
+    {
+     "name": "MATT HALL JAZZ ORCHESTRA ft. JON FADDIS"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
    "id": "nova-sd:2026-12-31:timmy-trumpet-blklght-gustavo-cristobal",
    "date": "2026-12-31",
    "venue": "Nova SD",
@@ -611,6 +553,21 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2026-12-31:nye-gravebeat-x-blue-monday",
+   "date": "2026-12-31",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Nye Gravebeat X Blue Monday"
+   ],
+   "artists": [
+    {
+     "name": "Nye Gravebeat X Blue Monday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
   },
   {
    "id": "the-sound:2026-12-31:tribal-seeds",
@@ -723,6 +680,21 @@
    "venue_url": "https://theholdingcompanyob.com/"
   },
   {
+   "id": "the-kensington-club:2027-01-01:club-mauzoleum",
+   "date": "2027-01-01",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Club Mauzoleum"
+   ],
+   "artists": [
+    {
+     "name": "Club Mauzoleum"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
    "id": "whistle-stop:2027-01-01:bar-opens-2pm",
    "date": "2027-01-01",
    "venue": "Whistle Stop",
@@ -783,6 +755,21 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
+   "id": "lou-lou-s:2027-01-02:shuffle-bang",
+   "date": "2027-01-02",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "SHUFFLE & BANG"
+   ],
+   "artists": [
+    {
+     "name": "SHUFFLE & BANG"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
    "id": "nova-sd:2027-01-02:nghtmre",
    "date": "2027-01-02",
    "venue": "Nova SD",
@@ -808,6 +795,30 @@
     }
    ],
    "venue_url": "https://novasandiego.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-02:the-colour-monday",
+   "date": "2027-01-02",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "The Colour Monday",
+    "The Valves",
+    "The Shifts"
+   ],
+   "artists": [
+    {
+     "name": "The Colour Monday"
+    },
+    {
+     "name": "The Valves",
+     "mbid": "fc45de43-7517-4007-940d-f5b5b920cfab"
+    },
+    {
+     "name": "The Shifts"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
   },
   {
    "id": "the-observatory-north-park:2027-01-02:bone-thugs-n-harmony",
@@ -923,7 +934,8 @@
    "venue": "Soda Bar",
    "city": "San Diego",
    "performers": [
-    "12 Rods"
+    "12 Rods",
+    "Jeremy Field"
    ],
    "artists": [
     {
@@ -932,6 +944,9 @@
      "official_url": "https://www.12rods.site/",
      "listen_url": "https://open.spotify.com/artist/4aPT61obombRBkg2Fx69i2",
      "listen_service": "Spotify"
+    },
+    {
+     "name": "Jeremy Field"
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
@@ -1124,6 +1139,21 @@
    "venue_url": "https://theholdingcompanyob.com/"
   },
   {
+   "id": "the-kensington-club:2027-01-06:vinyl-wednesday",
+   "date": "2027-01-06",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vinyl Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Vinyl Wednesday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
    "id": "casbah:2027-01-07:swirlies",
    "date": "2027-01-07",
    "venue": "Casbah",
@@ -1265,6 +1295,43 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-07:rapture",
+   "date": "2027-01-07",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Rapture",
+    "Sangre Bruja",
+    "Ghee",
+    "Seraphim",
+    "Ryan Ebaugh"
+   ],
+   "artists": [
+    {
+     "name": "Rapture"
+    },
+    {
+     "name": "Sangre Bruja",
+     "mbid": "a95cea12-c0fa-4567-9ca5-1b91e1fa6874",
+     "listen_url": "https://open.spotify.com/artist/6dlRxz8KlU5SNTEbglMUUN",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Ghee",
+     "mbid": "a2e3ac7b-4185-43ee-a3d5-13ceb45897f3",
+     "listen_url": "https://open.spotify.com/artist/3brL6NPSZHYrJNzeUKcVbL",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Seraphim"
+    },
+    {
+     "name": "Ryan Ebaugh"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
   },
   {
    "id": "the-tower-bar:2027-01-07:dj-chuck-terror",
@@ -1543,11 +1610,15 @@
    "venue": "The Magnolia",
    "city": "El Cajon",
    "performers": [
-    "Dirt Road - The Jason Aldean Experience"
+    "Dirt Road - The Jason Aldean Experience",
+    "The Chris Lozano Band"
    ],
    "artists": [
     {
      "name": "Dirt Road - The Jason Aldean Experience"
+    },
+    {
+     "name": "The Chris Lozano Band"
     }
    ],
    "venue_url": "https://www.magnoliasd.com/"
@@ -1891,6 +1962,66 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
+   "id": "soda-bar:2027-01-13:kan",
+   "date": "2027-01-13",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Kan",
+    "Cocodial",
+    "Ghee"
+   ],
+   "artists": [
+    {
+     "name": "Kan"
+    },
+    {
+     "name": "Cocodial"
+    },
+    {
+     "name": "Ghee",
+     "mbid": "a2e3ac7b-4185-43ee-a3d5-13ceb45897f3",
+     "listen_url": "https://open.spotify.com/artist/3brL6NPSZHYrJNzeUKcVbL",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-holding-company:2027-01-13:steve-skiano-and-the-tan-lines",
+   "date": "2027-01-13",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Steve Skiano and The Tan Lines",
+    "Dale John Max band"
+   ],
+   "artists": [
+    {
+     "name": "Steve Skiano and The Tan Lines"
+    },
+    {
+     "name": "Dale John Max band"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-13:vinyl-wednesday",
+   "date": "2027-01-13",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vinyl Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Vinyl Wednesday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
    "id": "3oz-dive-club:2027-01-14:3oz-selekts-z-p",
    "date": "2027-01-14",
    "venue": "3OZ Dive Club",
@@ -2142,17 +2273,32 @@
    "city": "San Diego",
    "performers": [
     "Tash (from the Alkaholics)",
-    "What\u2019s Golden"
+    "What\u2019s Golden + Meechie Alexander + Y3RT"
    ],
    "artists": [
     {
      "name": "Tash (from the Alkaholics)"
     },
     {
-     "name": "What\u2019s Golden"
+     "name": "What\u2019s Golden + Meechie Alexander + Y3RT"
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-15:club-gravebeat",
+   "date": "2027-01-15",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Club Gravebeat"
+   ],
+   "artists": [
+    {
+     "name": "Club Gravebeat"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
   },
   {
    "id": "the-observatory-north-park:2027-01-15:home-grown",
@@ -2362,6 +2508,21 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-16:rapture",
+   "date": "2027-01-16",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Rapture"
+   ],
+   "artists": [
+    {
+     "name": "Rapture"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
   },
   {
    "id": "the-tower-bar:2027-01-16:just-laughing",
@@ -2766,6 +2927,36 @@
    "venue_url": "https://sodabarmusic.com/"
   },
   {
+   "id": "the-holding-company:2027-01-20:ras-i-one-presents",
+   "date": "2027-01-20",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Ras I One Presents"
+   ],
+   "artists": [
+    {
+     "name": "Ras I One Presents"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-20:vinyl-wednesday",
+   "date": "2027-01-20",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vinyl Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Vinyl Wednesday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
    "id": "belly-up-tavern:2027-01-21:dogs-in-a-pile",
    "date": "2027-01-21",
    "venue": "Belly Up Tavern",
@@ -2854,6 +3045,25 @@
     }
    ],
    "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-01-21:vamp",
+   "date": "2027-01-21",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vamp"
+   ],
+   "artists": [
+    {
+     "name": "Vamp",
+     "mbid": "dd3d5cef-feda-4dd4-aa15-bee252134dd6",
+     "official_url": "http://www.vamp.no/",
+     "listen_url": "https://open.spotify.com/artist/5kOdtYNbevIlgUOQkhASnk",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
   },
   {
    "id": "belly-up-tavern:2027-01-22:dogs-in-a-pile",
@@ -3476,17 +3686,17 @@
    "venue_url": "https://sodabarmusic.com/"
   },
   {
-   "id": "belly-up-tavern:2027-01-27:fred-tackett-scott-sharrard",
+   "id": "belly-up-tavern:2027-01-27:fred-tackett-scott-sharrard-of-little-feat",
    "date": "2027-01-27",
    "venue": "Belly Up Tavern",
    "city": "Solana Beach",
    "performers": [
-    "Fred Tackett & Scott Sharrard",
+    "Fred Tackett & Scott Sharrard (of Little Feat)",
     "Dylan Salfer"
    ],
    "artists": [
     {
-     "name": "Fred Tackett & Scott Sharrard"
+     "name": "Fred Tackett & Scott Sharrard (of Little Feat)"
     },
     {
      "name": "Dylan Salfer",
@@ -3571,6 +3781,21 @@
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-holding-company:2027-01-27:wiggle-wednesday",
+   "date": "2027-01-27",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Wiggle Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Wiggle Wednesday"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
   },
   {
    "id": "belly-up-tavern:2027-01-28:five-for-fighting",
@@ -4372,6 +4597,23 @@
    "venue_url": "https://www.casbahmusic.com/"
   },
   {
+   "id": "the-holding-company:2027-02-03:the-vault",
+   "date": "2027-02-03",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "The Vault"
+   ],
+   "artists": [
+    {
+     "name": "The Vault",
+     "mbid": "a0bba489-81b1-4987-9c45-fb2fe167a631",
+     "official_url": "http://thevaultproject.blogspot.com/"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
    "id": "house-of-blues:2027-02-04:the-snuts",
    "date": "2027-02-04",
    "venue": "House of Blues",
@@ -4665,7 +4907,7 @@
    "city": "San Diego",
    "performers": [
     "Death Valley Girls",
-    "Julez and the Rollers",
+    "Julez and the Rollerz",
     "The Dimes"
    ],
    "artists": [
@@ -4677,7 +4919,7 @@
      "listen_title": "Welcome to Earth"
     },
     {
-     "name": "Julez and the Rollers"
+     "name": "Julez and the Rollerz"
     },
     {
      "name": "The Dimes",
@@ -5485,6 +5727,21 @@
    "venue_url": "https://thebansheebar.com/"
   },
   {
+   "id": "the-holding-company:2027-02-17:ras-i-one-presents",
+   "date": "2027-02-17",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Ras I One Presents"
+   ],
+   "artists": [
+    {
+     "name": "Ras I One Presents"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
    "id": "belly-up-tavern:2027-02-18:wade-bowen",
    "date": "2027-02-18",
    "venue": "Belly Up Tavern",
@@ -5604,6 +5861,29 @@
     }
    ],
    "venue_url": "https://quartyardsd.com/"
+  },
+  {
+   "id": "the-holding-company:2027-02-18:demonpussy",
+   "date": "2027-02-18",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Demonpussy",
+    "Palm Hours",
+    "Boy Hero"
+   ],
+   "artists": [
+    {
+     "name": "Demonpussy"
+    },
+    {
+     "name": "Palm Hours"
+    },
+    {
+     "name": "Boy Hero"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
   },
   {
    "id": "the-magnolia:2027-02-18:the-mavericks",
@@ -6546,6 +6826,21 @@
     }
    ],
    "venue_url": "https://thebansheebar.com/"
+  },
+  {
+   "id": "the-holding-company:2027-02-26:russian-girlfriends",
+   "date": "2027-02-26",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Russian Girlfriends"
+   ],
+   "artists": [
+    {
+     "name": "Russian Girlfriends"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
   },
   {
    "id": "the-magnolia:2027-02-26:kenia-os",
@@ -10710,6 +11005,21 @@
    "venue_url": "https://www.mlb.com/padres/ballpark"
   },
   {
+   "id": "the-holding-company:2027-04-18:hoco-420-fest",
+   "date": "2027-04-18",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "HOCO 420 FEST:"
+   ],
+   "artists": [
+    {
+     "name": "HOCO 420 FEST:"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
    "id": "the-rady-shell:2027-04-18:yuri",
    "date": "2027-04-18",
    "venue": "The Rady Shell",
@@ -13798,165 +14108,6 @@
     }
    ],
    "venue_url": "https://thesoundsd.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-02:vinyl-wednesday",
-   "date": "2027-12-02",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Vinyl Wednesday"
-   ],
-   "artists": [
-    {
-     "name": "Vinyl Wednesday"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-03:promised-paradigm",
-   "date": "2027-12-03",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Promised Paradigm",
-    "Outcold",
-    "Candour"
-   ],
-   "artists": [
-    {
-     "name": "Promised Paradigm"
-    },
-    {
-     "name": "Outcold",
-     "mbid": "5123fac8-ee38-465f-b769-f9c00c7cf991"
-    },
-    {
-     "name": "Candour"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-04:los-chillones",
-   "date": "2027-12-04",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Los Chillones",
-    "Someday Bloom",
-    "Qecsnha"
-   ],
-   "artists": [
-    {
-     "name": "Los Chillones"
-    },
-    {
-     "name": "Someday Bloom"
-    },
-    {
-     "name": "Qecsnha"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-05:deadly-dispute",
-   "date": "2027-12-05",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Deadly Dispute",
-    "Strega 13",
-    "Brighton Street Bullies"
-   ],
-   "artists": [
-    {
-     "name": "Deadly Dispute"
-    },
-    {
-     "name": "Strega 13"
-    },
-    {
-     "name": "Brighton Street Bullies"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-09:vinyl-wednesday",
-   "date": "2027-12-09",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Vinyl Wednesday"
-   ],
-   "artists": [
-    {
-     "name": "Vinyl Wednesday"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-10:feliz-navidead",
-   "date": "2027-12-10",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Feliz Navidead"
-   ],
-   "artists": [
-    {
-     "name": "Feliz Navidead"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-11:oasiz",
-   "date": "2027-12-11",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Oasiz",
-    "Pants",
-    "Stones N' Roses"
-   ],
-   "artists": [
-    {
-     "name": "Oasiz",
-     "mbid": "b8fa1d05-aa8e-4271-8132-c84a3dac10d1",
-     "official_url": "https://tributeactsmanagement.com/artists/oasiz/"
-    },
-    {
-     "name": "Pants",
-     "mbid": "4e40b975-270b-4f97-b295-8db157f06a77",
-     "official_url": "http://www.stonesthrow.com/jamespants",
-     "listen_url": "https://open.spotify.com/artist/4EtL7r3oJtiNsgpgbvlHcO",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Stones N' Roses"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-12-12:cumbia-kult",
-   "date": "2027-12-12",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Cumbia Kult"
-   ],
-   "artists": [
-    {
-     "name": "Cumbia Kult"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
   }
  ],
  "manual_replaced": []

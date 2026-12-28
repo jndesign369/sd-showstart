@@ -3966,6 +3966,10 @@
     "Audien": {
       "listen_url": "https://open.spotify.com/artist/4xnMDfgEmXZEEDdITKcGuE",
       "listen_service": "Spotify"
+    },
+    "Sangre Bruja": {
+      "listen_url": "https://open.spotify.com/artist/6dlRxz8KlU5SNTEbglMUUN",
+      "listen_service": "Spotify"
     }
   }
 }
