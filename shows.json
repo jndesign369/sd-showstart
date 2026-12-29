@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T03:23:24-08:00",
+ "generated_at": "2026-12-29T13:52:44-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
-  "updated": "December 27, 2026"
+  "updated": "December 29, 2026"
  },
  "shows": [
   {
@@ -826,6 +826,21 @@
    "venue_url": "https://www.observatorysd.com"
   },
   {
+   "id": "lou-lou-s:2027-01-03:the-secret-agents-licensed-to-groove",
+   "date": "2027-01-03",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "THE SECRET AGENTS - LICENSED TO GROOVE"
+   ],
+   "artists": [
+    {
+     "name": "THE SECRET AGENTS - LICENSED TO GROOVE"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
    "id": "the-banshee:2027-01-03:askee-art",
    "date": "2027-01-03",
    "venue": "The Banshee",
@@ -1019,6 +1034,21 @@
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "lou-lou-s:2027-01-06:the-funky-resurrection",
+   "date": "2027-01-06",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "THE FUNKY RESURRECTION"
+   ],
+   "artists": [
+    {
+     "name": "THE FUNKY RESURRECTION"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
   },
   {
    "id": "music-box:2027-01-06:seapoodle",
@@ -2357,6 +2387,29 @@
    "venue_url": "https://thesoundsd.com/"
   },
   {
+   "id": "the-tower-bar:2027-01-15:the-little-patriotic-ladies-of-cleveland",
+   "date": "2027-01-15",
+   "venue": "The Tower Bar",
+   "city": "San Diego",
+   "performers": [
+    "The Little Patriotic Ladies of Cleveland",
+    "Fistfights",
+    "Wolves"
+   ],
+   "artists": [
+    {
+     "name": "The Little Patriotic Ladies of Cleveland"
+    },
+    {
+     "name": "Fistfights"
+    },
+    {
+     "name": "Wolves"
+    }
+   ],
+   "venue_url": "https://www.thetowerbar.com/"
+  },
+  {
    "id": "belly-up-tavern:2027-01-16:tommy-castro-and-the-painkillers",
    "date": "2027-01-16",
    "venue": "Belly Up Tavern",
@@ -2774,6 +2827,21 @@
    "venue_url": "https://bellyup.com/"
   },
   {
+   "id": "dizzy-s-jazz:2027-01-19:crystal-rios-her-trio",
+   "date": "2027-01-19",
+   "venue": "Dizzy's Jazz",
+   "city": "San Diego",
+   "performers": [
+    "Crystal Rios & Her Trio"
+   ],
+   "artists": [
+    {
+     "name": "Crystal Rios & Her Trio"
+    }
+   ],
+   "venue_url": "https://dizzysjazz.com/"
+  },
+  {
    "id": "jacobs-music-center:2027-01-19:the-piano-guys",
    "date": "2027-01-19",
    "venue": "Jacobs Music Center",
@@ -3012,6 +3080,33 @@
     }
    ],
    "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-banshee:2027-01-21:soft-science",
+   "date": "2027-01-21",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Soft Science",
+    "New Age Healers",
+    "The Night Blooms"
+   ],
+   "artists": [
+    {
+     "name": "Soft Science"
+    },
+    {
+     "name": "New Age Healers"
+    },
+    {
+     "name": "The Night Blooms",
+     "mbid": "3a475042-0b90-478b-b988-22ddbdee1a1b",
+     "listen_url": "https://thenightblooms.bandcamp.com/track/wishing-well-3",
+     "listen_service": "Bandcamp",
+     "listen_title": "Wishing Well"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
   },
   {
    "id": "the-holding-company:2027-01-21:kool-keith",
@@ -3442,17 +3537,33 @@
    "venue_url": "https://www.observatorysd.com"
   },
   {
-   "id": "the-tower-bar:2027-01-23:gizzards",
+   "id": "the-tower-bar:2027-01-23:greg-rukus",
    "date": "2027-01-23",
    "venue": "The Tower Bar",
    "city": "San Diego",
    "performers": [
+    "Greg Rukus",
+    "Heartless Folk",
+    "Stouper",
+    "W.P. Hawk & Banjo Brent - Matinee show",
     "Gizzards",
     "Strega 13",
     "Imbeskulls",
     "JCCC"
    ],
    "artists": [
+    {
+     "name": "Greg Rukus"
+    },
+    {
+     "name": "Heartless Folk"
+    },
+    {
+     "name": "Stouper"
+    },
+    {
+     "name": "W.P. Hawk & Banjo Brent - Matinee show"
+    },
     {
      "name": "Gizzards"
     },
@@ -3486,6 +3597,21 @@
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "dizzy-s-jazz:2027-01-24:guitar-virtuosos-fred-benedetti-cyprien-ally",
+   "date": "2027-01-24",
+   "venue": "Dizzy's Jazz",
+   "city": "San Diego",
+   "performers": [
+    "Guitar Virtuosos Fred Benedetti & Cyprien Ally"
+   ],
+   "artists": [
+    {
+     "name": "Guitar Virtuosos Fred Benedetti & Cyprien Ally"
+    }
+   ],
+   "venue_url": "https://dizzysjazz.com/"
   },
   {
    "id": "house-of-blues:2027-01-24:nat-alex-wolff",
@@ -4021,6 +4147,21 @@
     }
    ],
    "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "dizzy-s-jazz:2027-01-29:josh-moore",
+   "date": "2027-01-29",
+   "venue": "Dizzy's Jazz",
+   "city": "San Diego",
+   "performers": [
+    "Josh Moore"
+   ],
+   "artists": [
+    {
+     "name": "Josh Moore"
+    }
+   ],
+   "venue_url": "https://dizzysjazz.com/"
   },
   {
    "id": "house-of-blues:2027-01-29:youth-fountain",
@@ -5007,6 +5148,26 @@
     }
    ],
    "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "soda-bar:2027-02-07:tunnels",
+   "date": "2027-02-07",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Tunnels",
+    "Monarch"
+   ],
+   "artists": [
+    {
+     "name": "Tunnels"
+    },
+    {
+     "name": "Monarch",
+     "mbid": "fce73a93-bd0b-4449-b275-eade0625f2c4"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
   },
   {
    "id": "the-sound:2027-02-07:dropkick-murphys",
@@ -9271,6 +9432,21 @@
     }
    ],
    "venue_url": null
+  },
+  {
+   "id": "balboa-theatre:2027-03-20:the-motowners",
+   "date": "2027-03-20",
+   "venue": "Balboa Theatre",
+   "city": "San Diego",
+   "performers": [
+    "The Motowners"
+   ],
+   "artists": [
+    {
+     "name": "The Motowners"
+    }
+   ],
+   "venue_url": "https://www.balboatheatre.org/"
   },
   {
    "id": "belly-up-tavern:2027-03-20:matisyahu",

@@ -536347,6 +536347,33 @@
         "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
         "gender": "Male"
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"NYE SUPPERCLUB & BALL DROP\\\"\"}": {
+      "fetched_at": "2026-12-29T21:52:45.296893+00:00",
+      "data": {
+        "created": "2026-12-29T21:52:45.866Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"MATT HALL JAZZ ORCHESTRA ft. JON FADDIS\\\"\"}": {
+      "fetched_at": "2026-12-29T21:52:45.296893+00:00",
+      "data": {
+        "created": "2026-12-29T21:52:51.647Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Nye Gravebeat X Blue Monday\\\"\"}": {
+      "fetched_at": "2026-12-29T21:52:45.296893+00:00",
+      "data": {
+        "created": "2026-12-29T21:52:51.821Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
     }
   }
 }
