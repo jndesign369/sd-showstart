@@ -1,26 +1,11 @@
 {
- "generated_at": "2026-12-28T16:14:59-08:00",
+ "generated_at": "2026-12-29T03:23:24-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 27, 2026"
  },
  "shows": [
-  {
-   "id": "lou-lou-s:2026-12-28:donavon-hendrix-frankenreiter",
-   "date": "2026-12-28",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "DONAVON & HENDRIX FRANKENREITER"
-   ],
-   "artists": [
-    {
-     "name": "DONAVON & HENDRIX FRANKENREITER"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-29:steel-pulse",
    "date": "2026-12-29",
