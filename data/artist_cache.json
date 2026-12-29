@@ -536128,6 +536128,225 @@
         "name": "SUNBENDR",
         "disambiguation": "Band from Southern California"
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"AUSTIN BROWN\\\"\"}": {
+      "fetched_at": "2026-12-29T00:14:59.983279+00:00",
+      "data": {
+        "created": "2026-12-29T00:15:30.729Z",
+        "count": 9,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "ed019623-fde1-4da6-8f77-a65028ee23dd",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "disambiguation": "Home Free",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "d13fd867-3b96-42bb-82af-fe3066ea74b1",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 98,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "disambiguation": "Dallas musician.",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "9f9b6ace-ec53-4937-97dd-c5e346bb5a5e",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 98,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "f63c7ce9-05e3-4cd2-87d6-29a3967ee2c7",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Bend",
+              "sort-name": "Bend",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Oregon singer",
+            "ipis": [
+              "00376582520"
+            ],
+            "life-span": {
+              "begin": "2002-06-25",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Brown, Austin",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "AUSTN",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          },
+          {
+            "id": "5169caaa-ecd2-4d30-89e8-26566d3be91b",
+            "score": 96,
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "disambiguation": "appears on Connor Gillbert's track",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "a679d336-105c-4f7d-884d-43b96cec3d06",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "disambiguation": "worked with Taylor Swift",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "8812e9c3-2bfb-44fb-b4dd-2de94d778d33",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "disambiguation": "engineer",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "50dec28e-63a9-4d97-864d-aa9923ade531",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Parquet Courts",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "b0c1d29c-ce5d-4084-8c49-1b6d44133e83",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "disambiguation": "Auggie",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "df054e70-9060-448f-82d4-6718140e8b04",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Austin Brown",
+            "sort-name": "Brown, Austin",
+            "gender": "male",
+            "begin-area": {
+              "id": "44a76f34-afec-4171-a0a0-180cf1f5dfee",
+              "type": "District",
+              "type-id": "84039871-5e47-38ca-a66a-45e512c8290f",
+              "name": "Tarzana",
+              "sort-name": "Tarzana",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "songwriter and record producer",
+            "ipis": [
+              "00521287569"
+            ],
+            "life-span": {
+              "begin": "1985-11-22",
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/ed019623-fde1-4da6-8f77-a65028ee23dd?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-29T00:14:59.983279+00:00",
+      "data": {
+        "country": null,
+        "begin-area": null,
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "disambiguation": "Home Free",
+        "isnis": [],
+        "sort-name": "Brown, Austin",
+        "type": "Person",
+        "id": "ed019623-fde1-4da6-8f77-a65028ee23dd",
+        "ipis": [],
+        "area": null,
+        "relations": [],
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "end-area": null,
+        "name": "Austin Brown",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "gender": "Male"
+      }
     }
   }
 }

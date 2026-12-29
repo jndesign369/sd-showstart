@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:58:58-08:00",
+ "generated_at": "2026-12-28T16:14:59-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -108,7 +108,8 @@
    ],
    "artists": [
     {
-     "name": "AUSTIN BROWN"
+     "name": "AUSTIN BROWN",
+     "mbid": "ed019623-fde1-4da6-8f77-a65028ee23dd"
     }
    ],
    "venue_url": "https://www.loulousclub.com/"
