@@ -4300,6 +4300,39 @@
         "release_url": "https://deafclub31g.bandcamp.com/album/we-demand-a-permanent-state-of-happiness"
       },
       "reason": null
+    },
+    "https://shuffleandbang.bandcamp.com/": {
+      "checked_at": "2026-12-30T11:02:20.882360+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://shuffleandbang.bandcamp.com/track/dont-go-to-strangers",
+        "listen_service": "Bandcamp",
+        "listen_title": "Don't Go To Strangers",
+        "release_url": "https://shuffleandbang.bandcamp.com/album/island-bop"
+      },
+      "reason": null
+    },
+    "https://theshiftsmusic.bandcamp.com/": {
+      "checked_at": "2026-12-30T11:02:20.882360+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://theshiftsmusic.bandcamp.com/track/america-ii-2",
+        "listen_service": "Bandcamp",
+        "listen_title": "America ii",
+        "release_url": "https://theshiftsmusic.bandcamp.com/album/yet-another-change-of-plans"
+      },
+      "reason": null
+    },
+    "https://seraphimsystem.bandcamp.com/": {
+      "checked_at": "2026-12-30T11:02:20.882360+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://seraphimsystem.bandcamp.com/track/killtherch",
+        "listen_service": "Bandcamp",
+        "listen_title": "KILLTHERCH",
+        "release_url": "https://seraphimsystem.bandcamp.com/album/blessyourheart"
+      },
+      "reason": null
     }
   }
 }

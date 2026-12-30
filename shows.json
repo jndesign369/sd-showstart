@@ -1,30 +1,11 @@
 {
- "generated_at": "2026-12-29T13:52:44-08:00",
+ "generated_at": "2026-12-30T02:59:09-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 29, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-29:steel-pulse",
-   "date": "2026-12-29",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Steel Pulse"
-   ],
-   "artists": [
-    {
-     "name": "Steel Pulse",
-     "mbid": "37367b2f-69e4-4df2-9e64-75ca6204764b",
-     "official_url": "http://steelpulse.com/",
-     "listen_url": "https://open.spotify.com/artist/6UL7BodGc5iVmQGlMwHR0g",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
   {
    "id": "belly-up-tavern:2026-12-30:steel-pulse",
    "date": "2026-12-30",
@@ -750,7 +731,11 @@
    ],
    "artists": [
     {
-     "name": "SHUFFLE & BANG"
+     "name": "SHUFFLE & BANG",
+     "mbid": "b4cb5d25-0011-4846-adc6-4b214f683280",
+     "listen_url": "https://shuffleandbang.bandcamp.com/track/dont-go-to-strangers",
+     "listen_service": "Bandcamp",
+     "listen_title": "Don't Go To Strangers"
     }
    ],
    "venue_url": "https://www.loulousclub.com/"
@@ -801,7 +786,11 @@
      "mbid": "fc45de43-7517-4007-940d-f5b5b920cfab"
     },
     {
-     "name": "The Shifts"
+     "name": "The Shifts",
+     "mbid": "f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f",
+     "listen_url": "https://theshiftsmusic.bandcamp.com/track/america-ii-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "America ii"
     }
    ],
    "venue_url": "https://www.kensingtonclub1935.com/"
@@ -1326,7 +1315,11 @@
    ],
    "artists": [
     {
-     "name": "Rapture"
+     "name": "Rapture",
+     "mbid": "3697647f-1839-479e-98a1-9ad39004d923",
+     "official_url": "http://www.therapturemusic.com/",
+     "listen_url": "https://open.spotify.com/artist/166Dz1GX3xonSQ3Z6CQW26",
+     "listen_service": "Spotify"
     },
     {
      "name": "Sangre Bruja",
@@ -1341,10 +1334,16 @@
      "listen_service": "Spotify"
     },
     {
-     "name": "Seraphim"
+     "name": "Seraphim",
+     "mbid": "4734fce3-9826-47a8-94ed-f14e09038b72",
+     "official_url": "http://www.seraphimsystem.com/",
+     "listen_url": "https://seraphimsystem.bandcamp.com/track/killtherch",
+     "listen_service": "Bandcamp",
+     "listen_title": "KILLTHERCH"
     },
     {
-     "name": "Ryan Ebaugh"
+     "name": "Ryan Ebaugh",
+     "mbid": "55b3b6bc-98b9-44f7-81a0-b43b962ad67c"
     }
    ],
    "venue_url": "https://www.kensingtonclub1935.com/"
@@ -1989,7 +1988,9 @@
    ],
    "artists": [
     {
-     "name": "Kan"
+     "name": "Kan",
+     "mbid": "a644724e-db4f-4885-a6b3-c86b52d2e7da",
+     "official_url": "http://www.kimurakan.com/"
     },
     {
      "name": "Cocodial"
@@ -2558,7 +2559,11 @@
    ],
    "artists": [
     {
-     "name": "Rapture"
+     "name": "Rapture",
+     "mbid": "3697647f-1839-479e-98a1-9ad39004d923",
+     "official_url": "http://www.therapturemusic.com/",
+     "listen_url": "https://open.spotify.com/artist/166Dz1GX3xonSQ3Z6CQW26",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.kensingtonclub1935.com/"

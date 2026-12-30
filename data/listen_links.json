@@ -3970,6 +3970,28 @@
     "Sangre Bruja": {
       "listen_url": "https://open.spotify.com/artist/6dlRxz8KlU5SNTEbglMUUN",
       "listen_service": "Spotify"
+    },
+    "SHUFFLE & BANG": {
+      "listen_url": "https://shuffleandbang.bandcamp.com/track/dont-go-to-strangers",
+      "listen_service": "Bandcamp",
+      "listen_title": "Don't Go To Strangers",
+      "release_url": "https://shuffleandbang.bandcamp.com/album/island-bop"
+    },
+    "The Shifts": {
+      "listen_url": "https://theshiftsmusic.bandcamp.com/track/america-ii-2",
+      "listen_service": "Bandcamp",
+      "listen_title": "America ii",
+      "release_url": "https://theshiftsmusic.bandcamp.com/album/yet-another-change-of-plans"
+    },
+    "Rapture": {
+      "listen_url": "https://open.spotify.com/artist/166Dz1GX3xonSQ3Z6CQW26",
+      "listen_service": "Spotify"
+    },
+    "Seraphim": {
+      "listen_url": "https://seraphimsystem.bandcamp.com/track/killtherch",
+      "listen_service": "Bandcamp",
+      "listen_title": "KILLTHERCH",
+      "release_url": "https://seraphimsystem.bandcamp.com/album/blessyourheart"
     }
   }
 }

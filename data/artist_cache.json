@@ -98496,9 +98496,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"THE FUNKY RESURRECTION\\\"\"}": {
-      "fetched_at": "2026-11-05T03:15:39.978940+00:00",
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
       "data": {
-        "created": "2026-11-05T03:15:44.612Z",
+        "created": "2026-12-30T11:00:21.185Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -318277,9 +318277,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Colour Monday\\\"\"}": {
-      "fetched_at": "2026-11-06T20:57:41.629866+00:00",
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
       "data": {
-        "created": "2026-11-06T21:00:04.473Z",
+        "created": "2026-12-30T10:59:57.122Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -357993,9 +357993,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Antonio Econom & Friends\\\"\"}": {
-      "fetched_at": "2026-11-09T11:53:10.780382+00:00",
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
       "data": {
-        "created": "2026-11-09T11:56:04.450Z",
+        "created": "2026-12-30T11:01:41.355Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -536373,6 +536373,2676 @@
         "count": 0,
         "offset": 0,
         "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Club Mauzoleum\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T10:59:23.792Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"SHUFFLE & BANG\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T10:59:23.953Z",
+        "count": 2,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "b4cb5d25-0011-4846-adc6-4b214f683280",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Shuffle and Bang",
+            "sort-name": "Shuffle and Bang",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "aec48015-7e9f-4da3-b32c-a5bba10e0a61",
+            "score": 85,
+            "name": "Korey Kingston's Shuffle & Bang",
+            "sort-name": "Korey Kingston's Shuffle & Bang",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/b4cb5d25-0011-4846-adc6-4b214f683280?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "relations": [
+          {
+            "url": {
+              "resource": "https://shuffleandbang.bandcamp.com/",
+              "id": "f4077d1e-79e6-4f04-9c94-e75f3484cc07"
+            },
+            "attributes": [],
+            "type": "bandcamp",
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "begin": null,
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "attribute-values": {},
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "end": null
+          },
+          {
+            "attribute-ids": {},
+            "type": "discogs",
+            "attributes": [],
+            "url": {
+              "id": "f422dbe3-4dbe-4fed-80a6-774f1bdd4fa5",
+              "resource": "https://www.discogs.com/artist/7929048"
+            },
+            "end": null,
+            "attribute-values": {},
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "begin": null,
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward"
+          }
+        ],
+        "area": {
+          "disambiguation": "",
+          "type-id": null,
+          "name": "United States",
+          "sort-name": "United States",
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type": null,
+          "iso-3166-1-codes": [
+            "US"
+          ]
+        },
+        "name": "Shuffle and Bang",
+        "end-area": null,
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "gender": null,
+        "gender-id": null,
+        "begin-area": {
+          "sort-name": "San Diego",
+          "type": null,
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "type-id": null,
+          "disambiguation": "",
+          "name": "San Diego"
+        },
+        "country": "US",
+        "isnis": [],
+        "life-span": {
+          "begin": null,
+          "end": null,
+          "ended": false
+        },
+        "disambiguation": "",
+        "id": "b4cb5d25-0011-4846-adc6-4b214f683280",
+        "type": "Group",
+        "sort-name": "Shuffle and Bang",
+        "ipis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Shifts\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:00:03.786Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "The Shifts",
+            "sort-name": "Shifts, The",
+            "area": {
+              "id": "e0343b8e-1eff-47ee-a64f-2e3df0d8e8e8",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Eugene",
+              "sort-name": "Eugene",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "garage rock band from USA",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "gender": null,
+        "gender-id": null,
+        "end-area": null,
+        "name": "The Shifts",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "area": {
+          "id": "e0343b8e-1eff-47ee-a64f-2e3df0d8e8e8",
+          "type": null,
+          "sort-name": "Eugene",
+          "name": "Eugene",
+          "disambiguation": "",
+          "type-id": null
+        },
+        "relations": [
+          {
+            "type": "bandcamp",
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://theshiftsmusic.bandcamp.com/",
+              "id": "b87088c9-4cd9-4587-a557-139f3fee8c8f"
+            },
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88"
+          },
+          {
+            "attribute-values": {},
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "url": {
+              "resource": "https://open.spotify.com/artist/4ULme3Xscdg9b0he9bUYc0",
+              "id": "bdaa06aa-2869-404d-b5d2-2da0cec2ea47"
+            },
+            "type": "free streaming",
+            "attribute-ids": {}
+          },
+          {
+            "begin": null,
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-ids": {},
+            "type": "social network",
+            "attributes": [],
+            "url": {
+              "id": "f54deb1b-45c2-4bf7-b446-e09517061a0a",
+              "resource": "https://twitter.com/theshiftsmusic"
+            }
+          },
+          {
+            "attribute-ids": {},
+            "type": "social network",
+            "url": {
+              "id": "b63a5d43-e690-40eb-a093-7e7162f6dc42",
+              "resource": "https://www.facebook.com/theshiftseugene"
+            },
+            "attributes": [],
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "end": null,
+            "url": {
+              "resource": "https://www.instagram.com/theshiftsmusic/",
+              "id": "7a87d819-11f8-4188-a7aa-14be95e4aa5c"
+            },
+            "attributes": [],
+            "type": "social network",
+            "attribute-ids": {}
+          },
+          {
+            "url": {
+              "resource": "https://soundcloud.com/the-shifts",
+              "id": "978c5b7d-da98-4dc0-987a-8f32433f4a12"
+            },
+            "attributes": [],
+            "type": "soundcloud",
+            "attribute-ids": {},
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "attribute-values": {},
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "begin": null
+          }
+        ],
+        "ipis": [],
+        "type": "Group",
+        "id": "f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f",
+        "sort-name": "Shifts, The",
+        "isnis": [],
+        "life-span": {
+          "end": null,
+          "begin": null,
+          "ended": false
+        },
+        "disambiguation": "garage rock band from USA",
+        "begin-area": null,
+        "country": "US"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"THE SECRET AGENTS - LICENSED TO GROOVE\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:00:15.585Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Rapture\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:00:21.644Z",
+        "count": 64,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "3697647f-1839-479e-98a1-9ad39004d923",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "The Rapture",
+            "sort-name": "Rapture, The",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "New York",
+              "sort-name": "New York",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "NYC band, since 1998",
+            "isnis": [
+              "0000000106727153"
+            ],
+            "life-span": {
+              "begin": "1998",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "rock"
+              },
+              {
+                "count": 1,
+                "name": "house"
+              },
+              {
+                "count": 1,
+                "name": "post-punk"
+              },
+              {
+                "count": 1,
+                "name": "post-punk revival"
+              },
+              {
+                "count": 1,
+                "name": "alternative dance"
+              },
+              {
+                "count": 1,
+                "name": "acid house"
+              },
+              {
+                "count": 1,
+                "name": "dance-punk"
+              },
+              {
+                "count": 0,
+                "name": "rock and indie"
+              }
+            ]
+          },
+          {
+            "id": "4a58ee8e-5ea9-4dd8-9fe6-b88cc6e67fb1",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 93,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "area": {
+              "id": "1876749b-4a07-495b-8b57-9dde0ac39c24",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Athens",
+              "sort-name": "Athens",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "1876749b-4a07-495b-8b57-9dde0ac39c24",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Athens",
+              "sort-name": "Athens",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Greek death / thrash metal",
+            "life-span": {
+              "begin": "2012",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "thrash metal"
+              },
+              {
+                "count": 2,
+                "name": "death metal"
+              }
+            ]
+          },
+          {
+            "id": "99073816-3b97-40ef-81f7-04aa52e53a69",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 92,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "country": "FI",
+            "area": {
+              "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Finland",
+              "sort-name": "Finland",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "39d62198-1e76-4de4-b079-e86e3a393bbc",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Helsinki",
+              "sort-name": "Helsinki",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Finnish doom metal band",
+            "isnis": [
+              "0000000090200786"
+            ],
+            "life-span": {
+              "begin": "1997",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 2,
+                "name": "gothic metal"
+              },
+              {
+                "count": 0,
+                "name": "death-doom metal"
+              }
+            ]
+          },
+          {
+            "id": "3e187359-1a79-4671-bb97-af102331f3b6",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "country": "MX",
+            "area": {
+              "id": "3e08b2cd-69f3-317c-b1e4-e71be581839e",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Mexico",
+              "sort-name": "Mexico",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "3c810219-baf2-4fff-b98c-46b425eea1f5",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Ciudad de México",
+              "sort-name": "Ciudad de México",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "brutal death metal group from Mexico",
+            "life-span": {
+              "begin": "2005",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "death metal"
+              },
+              {
+                "count": 1,
+                "name": "brutal death metal"
+              }
+            ]
+          },
+          {
+            "id": "55fb645d-1ded-4c0b-a965-8c611791f0ab",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "disambiguation": "death metal band from Munich, Germany",
+            "life-span": {
+              "begin": "1992",
+              "ended": null
+            }
+          },
+          {
+            "id": "ba11241a-3787-4685-bb1d-9917471f9113",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 88,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "country": "CL",
+            "area": {
+              "id": "82d5f4d6-aed4-3ff5-81d1-5363ac6e97a7",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Chile",
+              "sort-name": "Chile",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "77ec97c2-5377-4ac7-b156-620470e71940",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Santiago",
+              "sort-name": "Santiago",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Chilean Death Metal",
+            "life-span": {
+              "begin": "2014",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "death metal"
+              }
+            ]
+          },
+          {
+            "id": "bd884338-d38e-40d9-908c-2421abf4e259",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 88,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "gender": "male",
+            "country": "DE",
+            "area": {
+              "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Germany",
+              "sort-name": "Germany",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "demoscene musician Fabian Del Priore",
+            "isnis": [
+              "0000000466417386"
+            ],
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "31dc67ba-0821-4b7d-815f-0359afff5d4a",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 88,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "area": {
+              "id": "116e3eb1-2b14-42c9-91a1-7a2510dcc4b3",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Leeds",
+              "sort-name": "Leeds",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "British punk",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "5ae7d740-2ee1-40ca-893a-c778b4653b50",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 88,
+            "name": "Rapture",
+            "sort-name": "Rapture",
+            "area": {
+              "id": "8dc97297-ac95-4d33-82bc-e07fab26fb5f",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Tokyo",
+              "sort-name": "Tokyo",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Japanese visual kei",
+            "life-span": {
+              "begin": "1995-07",
+              "end": "2000",
+              "ended": true
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "visual kei"
+              },
+              {
+                "count": 1,
+                "name": "gothic"
+              },
+              {
+                "count": 1,
+                "name": "kote kei"
+              }
+            ]
+          },
+          {
+            "id": "31b7bfa7-591d-4c0a-a5f5-4afa1563fe79",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 88,
+            "name": "Rapture Ruckus",
+            "sort-name": "Rapture Ruckus",
+            "country": "NZ",
+            "area": {
+              "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "New Zealand",
+              "sort-name": "New Zealand",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "e6e36a58-3344-4d84-a9ab-d001e5a02330",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Wellington",
+              "sort-name": "Wellington",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Christian hip hop and rock band",
+            "life-span": {
+              "begin": "2001",
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/3697647f-1839-479e-98a1-9ad39004d923?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "sort-name": "Rapture, The",
+        "country": "US",
+        "gender-id": null,
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "relations": [
+          {
+            "url": {
+              "id": "be8f13cf-7108-4609-84d3-5b0fa93515b9",
+              "resource": "https://www.allmusic.com/artist/mn0000487038"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "ended": false,
+            "type": "allmusic"
+          },
+          {
+            "attributes": [],
+            "type-id": "d028a975-000c-4525-9333-d3c8425e4b54",
+            "ended": true,
+            "type": "BBC Music page",
+            "source-credit": "",
+            "target-credit": "",
+            "end": "2020-11-19",
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "e3cb902c-8e9c-4039-b4d3-ef93a8b2b93e",
+              "resource": "https://www.bbc.co.uk/music/artists/3697647f-1839-479e-98a1-9ad39004d923"
+            }
+          },
+          {
+            "url": {
+              "id": "aa58439f-7d53-4a0f-8a72-7e491896bdea",
+              "resource": "https://www.punk-lyrics.net/band/the-rapture"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "discography page",
+            "type-id": "4fb0eeec-a6eb-4ae3-ad52-b55765b94e8f",
+            "ended": false,
+            "attributes": []
+          },
+          {
+            "attributes": [],
+            "type": "discogs",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "c1b34420-df48-45ec-9738-a8cc364d8736",
+              "resource": "https://www.discogs.com/artist/9985"
+            }
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://open.spotify.com/artist/166Dz1GX3xonSQ3Z6CQW26",
+              "id": "0fc5ca61-ba9d-46b3-923c-172854aaf2f7"
+            },
+            "type": "free streaming",
+            "ended": false,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "ended": false,
+            "type": "free streaming",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "resource": "https://www.deezer.com/artist/1363",
+              "id": "6f8f9c93-4361-4a76-93b8-c70336eebb51"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.last.fm/music/The+Rapture",
+              "id": "cddfbab7-1de5-4d1b-a50a-fe374aacd033"
+            },
+            "type": "last.fm",
+            "ended": false,
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "type": "lyrics",
+            "ended": false,
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "http://muzikum.eu/en/122-10266/the-rapture/lyrics.html",
+              "id": "df859316-6894-4db2-a6a1-1dc542f13bdd"
+            }
+          },
+          {
+            "url": {
+              "resource": "https://myspace.com/therapture",
+              "id": "bc7c59c9-d238-45dd-ab49-4b9451b54909"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "myspace",
+            "ended": false,
+            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156"
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "id": "73e0b624-9282-4976-98a7-ee4e679933c2",
+              "resource": "http://www.therapturemusic.com/"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "ended": false,
+            "type": "official homepage",
+            "attributes": [],
+            "begin": null,
+            "end": null
+          },
+          {
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "type": "other databases",
+            "attributes": [],
+            "url": {
+              "resource": "http://id.loc.gov/authorities/names/no2003115137",
+              "id": "503d281f-fc80-4d92-be43-5ae0e46d33ec"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://catalogue.bnf.fr/ark:/12148/cb14259340b",
+              "id": "ab19fb3a-be55-4708-b662-958ca238ac1e"
+            },
+            "attributes": [],
+            "type": "other databases",
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://d-nb.info/gnd/10320731-4",
+              "id": "9ede663b-dba4-49bd-97c6-7f869d1a86cc"
+            },
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/the_rapture",
+              "id": "3808ac05-dfa4-44a4-a453-760b5ce78ada"
+            },
+            "attributes": [],
+            "type": "other databases",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://www.worldcat.org/identities/lccn-no2003115137",
+              "id": "91b67207-94dd-44bb-aa8d-3f38169f561a"
+            },
+            "attributes": [],
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "ended": false,
+            "type": "other databases",
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "type": "purchase for download",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "ended": false,
+            "attributes": [],
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://open.qobuz.com/artist/392962",
+              "id": "c99703a2-4fd0-4696-ba23-4692db7bc65d"
+            }
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "type": "purchase for download",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "resource": "https://www.beatport.com/artist/the-rapture/6246",
+              "id": "cade2ed2-8e16-41de-9cc5-d5f0b4cbede2"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://www.qobuz.com/us-en/interpreter/the-rapture/392962",
+              "id": "ac945686-696a-40d1-a048-508f2d38bd14"
+            },
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "type": "purchase for download",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "url": {
+              "resource": "https://www.traxsource.com/artist/72807",
+              "id": "358f49ce-e140-4014-b9d4-30fde7bdb5ce"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "purchase for download",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attributes": []
+          },
+          {
+            "url": {
+              "resource": "https://twitter.com/ITSTHERAPTURE",
+              "id": "4ea0c705-987a-480f-82fc-972af2c49b0e"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "social network",
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attributes": []
+          },
+          {
+            "url": {
+              "resource": "https://www.facebook.com/pages/The-Rapture/133896639724",
+              "id": "a234afb3-151d-425b-b247-e8ab5fbb8a83"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "social network",
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+          },
+          {
+            "url": {
+              "resource": "https://www.instagram.com/therapture/",
+              "id": "97a5339f-af7f-4ddc-939d-5fbb220e9003"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "ended": false,
+            "type": "social network",
+            "attributes": []
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false,
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://music.apple.com/gb/artist/3270614",
+              "id": "cbdb5357-b014-4b55-8d12-df1d02b9214d"
+            }
+          },
+          {
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://music.apple.com/us/artist/3270614",
+              "id": "44170bae-5bea-4e8d-914a-f7e15168967d"
+            }
+          },
+          {
+            "url": {
+              "resource": "https://open.qobuz.com/artist/392962",
+              "id": "c99703a2-4fd0-4696-ba23-4692db7bc65d"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false
+          },
+          {
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false,
+            "url": {
+              "id": "77e30449-bbb2-49a7-b615-8a737afc3c78",
+              "resource": "https://tidal.com/artist/24963"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "url": {
+              "id": "ac945686-696a-40d1-a048-508f2d38bd14",
+              "resource": "https://www.qobuz.com/us-en/interpreter/the-rapture/392962"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false
+          },
+          {
+            "attributes": [],
+            "ended": false,
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "type": "VIAF",
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "http://viaf.org/viaf/153953574",
+              "id": "afe1d0e4-6bc5-4023-bdab-1829f5256ca8"
+            }
+          },
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "type": "wikidata",
+            "begin": null,
+            "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "0773f28d-3760-4efa-88ef-ada4a20c247c",
+              "resource": "https://www.wikidata.org/wiki/Q1426495"
+            }
+          },
+          {
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "ended": false,
+            "type": "youtube",
+            "attributes": [],
+            "url": {
+              "id": "af2bfb6e-6190-430f-b562-58980a794325",
+              "resource": "https://www.youtube.com/channel/UCCss1xshnB4QQKIxe8PRlkQ"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {}
+          }
+        ],
+        "disambiguation": "NYC band, since 1998",
+        "gender": null,
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "1998"
+        },
+        "begin-area": {
+          "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+          "name": "New York",
+          "disambiguation": "",
+          "type-id": null,
+          "type": null,
+          "sort-name": "New York"
+        },
+        "ipis": [],
+        "area": {
+          "type-id": null,
+          "type": null,
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "sort-name": "United States",
+          "name": "United States",
+          "disambiguation": "",
+          "id": "489ce91b-6658-3307-9877-795b68554c98"
+        },
+        "name": "The Rapture",
+        "isnis": [
+          "0000000106727153"
+        ],
+        "end-area": null,
+        "id": "3697647f-1839-479e-98a1-9ad39004d923"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Seraphim\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:01:01.018Z",
+        "count": 48,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "4734fce3-9826-47a8-94ed-f14e09038b72",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Seraphim System",
+            "sort-name": "Seraphim System",
+            "area": {
+              "id": "3f8828b9-ba93-4604-9b92-1f616fa1abd1",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Raleigh",
+              "sort-name": "Raleigh",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "3f8828b9-ba93-4604-9b92-1f616fa1abd1",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Raleigh",
+              "sort-name": "Raleigh",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2005",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "SER:SYS",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "SER:SYS",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "industrial"
+              },
+              {
+                "count": 1,
+                "name": "hardstyle"
+              },
+              {
+                "count": 1,
+                "name": "hard techno"
+              }
+            ]
+          },
+          {
+            "id": "c27650aa-8ada-494b-800c-ddbc58dca1f0",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 97,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "country": "TW",
+            "area": {
+              "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Taiwan",
+              "sort-name": "Taiwan",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "melodic power metal from Taiwan",
+            "life-span": {
+              "begin": "2001",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "六翼天使",
+                "name": "六翼天使",
+                "locale": "zh_TW",
+                "type": null,
+                "primary": true,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          },
+          {
+            "id": "9b47be4a-2551-4c35-ae8d-3b850334c31b",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 93,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "area": {
+              "id": "131edc34-3d02-46e6-9a4b-1940c86c68b1",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Hudsonville",
+              "sort-name": "Hudsonville",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "post-hardcore/metalcore band from Hudsonville, Michigan",
+            "life-span": {
+              "begin": "2011-05",
+              "ended": null
+            }
+          },
+          {
+            "id": "6751f6d5-2901-426c-bae1-32e3903d2c11",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "disambiguation": "progressive metal band",
+            "life-span": {
+              "begin": "1994",
+              "ended": null
+            }
+          },
+          {
+            "id": "c6d934d9-e3a9-4fdb-be53-30aea9fb7f4e",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Experimental / Metal / Psychedelic from Tupelo, Mississippi",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "640c20e7-2890-4dff-b8b3-1b2377c17955",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 91,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "gender": "male",
+            "area": {
+              "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "New York",
+              "sort-name": "New York",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "electronic/hip-hop artist Darius VanSluytman",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "4750f280-c8c8-4a9f-b969-89a3f1113edf",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "country": "JP",
+            "area": {
+              "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Japan",
+              "sort-name": "Japan",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Japanese 3-member band",
+            "life-span": {
+              "begin": "1992-03",
+              "ended": null
+            }
+          },
+          {
+            "id": "7de6223d-9218-4a1e-97ab-f3446a61f9a5",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "disambiguation": "German Doom/Gothic Metal",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "420f990f-33ab-4c4d-9a2f-6efd78ae8071",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "area": {
+              "id": "0eeb01c2-6e31-46ad-96b8-319749f731d2",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Philadelphia",
+              "sort-name": "Philadelphia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Emo hardcore band from Philadelphia, Pennsylvania",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "43165c65-4314-4a7b-8210-d96633a0bab1",
+            "score": 89,
+            "name": "Seraphim",
+            "sort-name": "Seraphim",
+            "disambiguation": "Rock from West Sussex, England",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/4734fce3-9826-47a8-94ed-f14e09038b72?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "gender-id": null,
+        "type": "Group",
+        "isnis": [],
+        "gender": null,
+        "end-area": null,
+        "begin-area": {
+          "sort-name": "Raleigh",
+          "name": "Raleigh",
+          "type-id": null,
+          "id": "3f8828b9-ba93-4604-9b92-1f616fa1abd1",
+          "type": null,
+          "disambiguation": ""
+        },
+        "country": "US",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "relations": [
+          {
+            "direction": "forward",
+            "url": {
+              "id": "58441215-da89-410c-8c40-f24d396c9126",
+              "resource": "https://www.allmusic.com/artist/mn0003335359"
+            },
+            "type": "allmusic",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "end": null,
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "direction": "forward",
+            "url": {
+              "id": "a7e76c96-fc4d-4537-96f2-85b6986142ca",
+              "resource": "https://seraphimsystem.bandcamp.com/"
+            },
+            "attributes": [],
+            "type": "bandcamp",
+            "begin": null,
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "end": null,
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "discogs",
+            "url": {
+              "resource": "https://www.discogs.com/artist/3707822",
+              "id": "aeb52533-05b2-4012-a09e-86311c77fad3"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "end": null,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://open.spotify.com/artist/2ko66sXNIDqCfz6pIIgWaI",
+              "id": "23974ebc-af1e-49cc-966c-c38782fdfcb0"
+            },
+            "attributes": [],
+            "type": "free streaming",
+            "begin": null
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "ed1e6e2d-e713-42bb-975a-bac26e1b2e67",
+              "resource": "https://www.deezer.com/artist/5463209"
+            },
+            "attributes": [],
+            "type": "free streaming",
+            "begin": null
+          },
+          {
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.last.fm/music/Seraphim+System",
+              "id": "f2a12540-cc9d-4e87-b948-c3e1a0a64b00"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "last.fm",
+            "attributes": [],
+            "ended": false,
+            "target-credit": "",
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "end": null
+          },
+          {
+            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "direction": "forward",
+            "url": {
+              "resource": "https://myspace.com/seraphimsystem",
+              "id": "86c7a4e4-6df7-40b6-a5c3-319601fa1ca9"
+            },
+            "type": "myspace",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {}
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "end": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "fac8fec3-7b5d-4188-bd2f-0d9b4ee3a215",
+              "resource": "http://www.seraphimsystem.com/"
+            },
+            "type": "official homepage",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "35b3a50f-bf0e-4309-a3b4-58eeed8cee6a",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "begin": null,
+            "attributes": [],
+            "type": "online community",
+            "url": {
+              "resource": "http://vampirefreaks.com/seraphimsystem",
+              "id": "cd847c1a-a124-4593-b16a-2a08f6d721f1"
+            },
+            "direction": "forward"
+          },
+          {
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "21b6cf7a-4060-4eec-9ca2-f3e4784de853",
+              "resource": "https://itunes.apple.com/us/artist/id793717387"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "purchase for download",
+            "attributes": [],
+            "ended": false,
+            "target-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "end": null
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "19b3bf32-80f6-4673-bf10-c7061603acce",
+              "resource": "https://open.qobuz.com/artist/1822927"
+            },
+            "attributes": [],
+            "type": "purchase for download",
+            "begin": null
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "purchase for download",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.beatport.com/artist/seraphim-system/418772",
+              "id": "bb27829c-f3fb-4e9f-8f5b-a6e1b7ef2e03"
+            },
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203"
+          },
+          {
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null,
+            "target-credit": "",
+            "ended": false,
+            "begin": null,
+            "type": "social network",
+            "attributes": [],
+            "url": {
+              "resource": "https://twitter.com/SeraphimSystem",
+              "id": "34532db6-b11a-4f2e-a3de-ba234e5f3dea"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {}
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null,
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "359e307b-7636-4ac2-a2ec-2a4f94b3acf4",
+              "resource": "https://vk.ru/sersysofficial"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "social network",
+            "attributes": []
+          },
+          {
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "5968a92d-6174-46fe-a101-59f3dbf1a556",
+              "resource": "https://www.facebook.com/seraphimsystem"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "social network",
+            "attributes": [],
+            "ended": false,
+            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "social network",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.instagram.com/seraphim.system/",
+              "id": "5abe45d0-eb49-4f7a-a203-45ee08f03f8d"
+            }
+          },
+          {
+            "end": null,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "target-credit": "",
+            "ended": false,
+            "attributes": [],
+            "type": "soundcloud",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "https://soundcloud.com/seraphim-system",
+              "id": "e812f510-01bf-45db-b7f6-cbd2b9f80a01"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url"
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "end": null,
+            "attribute-values": {},
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "type": "streaming",
+            "attributes": [],
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "id": "7b317a0e-dce9-4cce-9c50-375d5e7ee50b",
+              "resource": "https://music.apple.com/gb/artist/793717387"
+            }
+          },
+          {
+            "begin": null,
+            "type": "streaming",
+            "attributes": [],
+            "url": {
+              "resource": "https://open.qobuz.com/artist/1822927",
+              "id": "19b3bf32-80f6-4673-bf10-c7061603acce"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "end": null,
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "direction": "forward",
+            "url": {
+              "id": "d089fd4b-0786-4be0-ad65-b536950e019a",
+              "resource": "https://tidal.com/artist/5336574"
+            },
+            "type": "streaming",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "end": null,
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "end": null,
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "target-credit": "",
+            "ended": false,
+            "begin": null,
+            "attributes": [],
+            "type": "youtube",
+            "url": {
+              "resource": "https://www.youtube.com/user/seraphimsys",
+              "id": "2d9f6ed0-1aa2-4839-ba4b-1f11c1e88440"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": ""
+          }
+        ],
+        "sort-name": "Seraphim System",
+        "disambiguation": "",
+        "id": "4734fce3-9826-47a8-94ed-f14e09038b72",
+        "area": {
+          "sort-name": "Raleigh",
+          "name": "Raleigh",
+          "type-id": null,
+          "id": "3f8828b9-ba93-4604-9b92-1f616fa1abd1",
+          "type": null,
+          "disambiguation": ""
+        },
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "2005"
+        },
+        "ipis": [],
+        "name": "Seraphim System"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Ryan Ebaugh\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:01:07.718Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "55b3b6bc-98b9-44f7-81a0-b43b962ad67c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "name": "Ryan Ebaugh",
+            "sort-name": "Ebaugh, Ryan",
+            "disambiguation": "jazz saxophonist",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/55b3b6bc-98b9-44f7-81a0-b43b962ad67c?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "name": "Ryan Ebaugh",
+        "end-area": null,
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "relations": [],
+        "area": null,
+        "gender": null,
+        "gender-id": null,
+        "isnis": [],
+        "life-span": {
+          "end": null,
+          "begin": null,
+          "ended": false
+        },
+        "disambiguation": "jazz saxophonist",
+        "begin-area": null,
+        "country": null,
+        "ipis": [],
+        "id": "55b3b6bc-98b9-44f7-81a0-b43b962ad67c",
+        "type": "Person",
+        "sort-name": "Ebaugh, Ryan"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Chris Lozano Band\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:01:25.306Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Kan\\\"\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "created": "2026-12-30T11:01:42.097Z",
+        "count": 106,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "a644724e-db4f-4885-a6b3-c86b52d2e7da",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "KAN",
+            "sort-name": "KAN",
+            "gender": "male",
+            "country": "JP",
+            "area": {
+              "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Japan",
+              "sort-name": "Japan",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "ac0f32ec-8342-409a-b97f-6ace1f21b438",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Fukuoka",
+              "sort-name": "Fukuoka",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Japanese singer-songwriter",
+            "ipis": [
+              "00167775032",
+              "00170313800"
+            ],
+            "isnis": [
+              "0000000406702505"
+            ],
+            "life-span": {
+              "begin": "1962-09-24",
+              "end": "2023-11-12",
+              "ended": true
+            },
+            "aliases": [
+              {
+                "sort-name": "Kimura, Kan",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "木村和",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "singer-songwriter"
+              },
+              {
+                "count": 1,
+                "name": "j-pop"
+              },
+              {
+                "count": 1,
+                "name": "pop"
+              },
+              {
+                "count": 0,
+                "name": "likedis auto"
+              }
+            ]
+          },
+          {
+            "id": "849677a1-4c2b-46f5-a2d4-f607c79da13b",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 92,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Kan Gao",
+            "sort-name": "Gao, Kan",
+            "gender": "male",
+            "area": {
+              "id": "d1a533d5-b9e4-4efa-9bc3-c5d72950d3e6",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Markham",
+              "sort-name": "Markham",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Kan R. Gao",
+            "life-span": {
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Gao, Kan",
+                "name": "高瞰",
+                "locale": "zh_Hans",
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Reives",
+                "name": "Reives",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          },
+          {
+            "id": "80c60e4b-ae1c-45a3-ae53-b08c5730307d",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 88,
+            "name": "Kan Kan",
+            "sort-name": "Kan Kan",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "UK 80s new wave band",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "f081b120-1468-4a6f-acb6-80a854f9f13c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 86,
+            "name": "Kon Kan",
+            "sort-name": "Kon Kan",
+            "country": "CA",
+            "area": {
+              "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Canada",
+              "sort-name": "Canada",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "74b24e62-d2fe-42d2-9d96-31f2da756c77",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Toronto",
+              "sort-name": "Toronto",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "isnis": [
+              "0000000115410764"
+            ],
+            "life-span": {
+              "begin": "1988",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Barry Harris' Kon Kan",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Barry Harris' Kon Kan",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 0,
+                "name": "rock"
+              },
+              {
+                "count": 1,
+                "name": "electronic"
+              },
+              {
+                "count": 1,
+                "name": "house"
+              },
+              {
+                "count": 1,
+                "name": "new wave"
+              },
+              {
+                "count": 1,
+                "name": "synth-pop"
+              },
+              {
+                "count": 1,
+                "name": "alternative dance"
+              }
+            ]
+          },
+          {
+            "id": "ab3e9c05-3bb8-4f08-9a8d-ee5601ed9ab6",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 85,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Kan Sano",
+            "sort-name": "Sano, Kan",
+            "gender": "male",
+            "country": "JP",
+            "area": {
+              "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Japan",
+              "sort-name": "Japan",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "6bc4277c-a86e-48f0-9541-57dca26f9762",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Hyogo",
+              "sort-name": "Hyogo",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "1983-08-06",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "カン・サノ",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Kan Sano",
+                "locale": "ja",
+                "type": "Artist name",
+                "primary": true,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "佐野観",
+                "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+                "name": "佐野観",
+                "locale": null,
+                "type": "Search hint",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "jazz-funk"
+              }
+            ]
+          },
+          {
+            "id": "041bac67-1e65-47c5-a574-c31d72b08bbc",
+            "score": 84,
+            "name": "Kan Kan",
+            "sort-name": "Kan, Kan",
+            "disambiguation": "rap",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "483ea5ba-60a6-4296-ac02-f6f8ee43986e",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 84,
+            "name": "Kan Kan",
+            "sort-name": "Kan Kan",
+            "area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "San Diego Band",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "3f014afe-5170-43e1-aa10-91efb6beb398",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 82,
+            "name": "KAN",
+            "sort-name": "KAN",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "UK folk group",
+            "life-span": {
+              "begin": "2010",
+              "end": "2014-11",
+              "ended": true
+            }
+          },
+          {
+            "id": "5f5b2480-08c7-4d3b-af7d-ee53ca458109",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 81,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Alain Kan",
+            "sort-name": "Kan, Alain",
+            "gender": "male",
+            "country": "FR",
+            "area": {
+              "id": "08310658-51eb-3801-80de-5a0739207115",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "France",
+              "sort-name": "France",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "ipis": [
+              "00053223413"
+            ],
+            "life-span": {
+              "begin": "1944-09-14",
+              "end": "1990-04-14",
+              "ended": true
+            },
+            "aliases": [
+              {
+                "sort-name": "Alain Z. Kan",
+                "name": "Alain Z. Kan",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Alain Zisa",
+                "name": "Alain Zisa",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Alain Ziza",
+                "name": "Alain Ziza",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          },
+          {
+            "id": "95bf7d2a-176a-457b-8f6b-f55b7300bb3b",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 81,
+            "name": "L-Kan",
+            "sort-name": "L-Kan",
+            "country": "ES",
+            "area": {
+              "id": "471c46a7-afc5-31c4-923c-d0444f5053a4",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Spain",
+              "sort-name": "Spain",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "9ddf829c-48ee-4457-a80d-f7370f24f2ec",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Madrid",
+              "sort-name": "Madrid",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "1999",
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/a644724e-db4f-4885-a6b3-c86b52d2e7da?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-30T10:59:09.510613+00:00",
+      "data": {
+        "isnis": [
+          "0000000406702505"
+        ],
+        "life-span": {
+          "end": "2023-11-12",
+          "begin": "1962-09-24",
+          "ended": true
+        },
+        "disambiguation": "Japanese singer-songwriter",
+        "begin-area": {
+          "id": "ac0f32ec-8342-409a-b97f-6ace1f21b438",
+          "type": null,
+          "sort-name": "Fukuoka",
+          "name": "Fukuoka",
+          "disambiguation": "",
+          "type-id": null
+        },
+        "country": "JP",
+        "ipis": [
+          "00167775032",
+          "00170313800"
+        ],
+        "type": "Person",
+        "id": "a644724e-db4f-4885-a6b3-c86b52d2e7da",
+        "sort-name": "KAN",
+        "end-area": null,
+        "name": "KAN",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "relations": [
+          {
+            "type": "discogs",
+            "attribute-ids": {},
+            "url": {
+              "id": "549c594e-293c-4da3-99c9-ab60a161628e",
+              "resource": "https://www.discogs.com/artist/1335641"
+            },
+            "attributes": [],
+            "begin": null,
+            "target-credit": "",
+            "ended": false,
+            "source-credit": "",
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4"
+          },
+          {
+            "url": {
+              "id": "39c3dfd2-88bf-48f0-b9e3-bf4bc7870e18",
+              "resource": "http://www.kimurakan.com/"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "type": "official homepage",
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "木村和",
+            "attribute-values": {},
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "end": null
+          },
+          {
+            "begin": null,
+            "target-credit": "",
+            "ended": false,
+            "source-credit": "",
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-ids": {},
+            "type": "other databases",
+            "url": {
+              "id": "80a24777-e270-402b-8f4c-a2b8733dc6ac",
+              "resource": "http://anison.info/data/person/206.html"
+            },
+            "attributes": []
+          },
+          {
+            "begin": null,
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "attribute-ids": {},
+            "url": {
+              "id": "b7ef49ba-30fc-4ad3-8690-0ee4712d5f33",
+              "resource": "https://rateyourmusic.com/artist/kan"
+            },
+            "attributes": []
+          },
+          {
+            "type": "social network",
+            "attribute-ids": {},
+            "attributes": [],
+            "url": {
+              "resource": "https://twitter.com/_kimuraKAN",
+              "id": "087af33e-dadf-4ea1-9768-2b79690ad09a"
+            },
+            "begin": null,
+            "target-credit": "",
+            "ended": false,
+            "source-credit": "",
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+          },
+          {
+            "type": "vgmdb",
+            "attribute-ids": {},
+            "url": {
+              "id": "804b0dac-378c-4ea8-aa51-a672f205c718",
+              "resource": "https://vgmdb.net/artist/30327"
+            },
+            "attributes": [],
+            "end": null,
+            "type-id": "0af15ab3-c615-46d6-b95b-a5fcd2a92ed9",
+            "attribute-values": {},
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "begin": null,
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "type": "VIAF",
+            "attribute-ids": {},
+            "url": {
+              "resource": "http://viaf.org/viaf/257797054",
+              "id": "023c460f-45ad-423e-9664-7a676f3dff23"
+            },
+            "attributes": [],
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "attribute-values": {},
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460"
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "target-credit": "",
+            "ended": false,
+            "source-credit": "",
+            "begin": null,
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "attribute-values": {},
+            "end": null,
+            "attributes": [],
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q375164",
+              "id": "4178cb3f-437c-440e-92a5-2abb80568971"
+            },
+            "attribute-ids": {},
+            "type": "wikidata"
+          },
+          {
+            "url": {
+              "id": "a353aede-0a18-438c-a887-c3324ff5060d",
+              "resource": "https://www.youtube.com/channel/UCB-MAg09TKnDv7shND16ghg"
+            },
+            "attributes": [],
+            "attribute-ids": {},
+            "type": "youtube",
+            "attribute-values": {},
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "source-credit": ""
+          }
+        ],
+        "area": {
+          "type-id": null,
+          "disambiguation": "",
+          "name": "Japan",
+          "sort-name": "Japan",
+          "iso-3166-1-codes": [
+            "JP"
+          ],
+          "type": null,
+          "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+        },
+        "gender": "Male",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9"
       }
     }
   }

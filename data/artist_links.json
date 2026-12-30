@@ -7209,6 +7209,66 @@
     "Nye Gravebeat X Blue Monday": {
       "reason": "no_artist_match",
       "settled_at": "2026-12-29T21:52:45.296893+00:00"
+    },
+    "Club Mauzoleum": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "SHUFFLE & BANG": {
+      "mbid": "b4cb5d25-0011-4846-adc6-4b214f683280",
+      "artist_name": "Shuffle and Bang",
+      "reason": "no_active_official_homepage",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "The Colour Monday": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "The Shifts": {
+      "mbid": "f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f",
+      "artist_name": "The Shifts",
+      "reason": "no_active_official_homepage",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "THE SECRET AGENTS - LICENSED TO GROOVE": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "THE FUNKY RESURRECTION": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "Rapture": {
+      "mbid": "3697647f-1839-479e-98a1-9ad39004d923",
+      "artist_name": "The Rapture",
+      "official_url": "http://www.therapturemusic.com/",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "Seraphim": {
+      "mbid": "4734fce3-9826-47a8-94ed-f14e09038b72",
+      "artist_name": "Seraphim System",
+      "official_url": "http://www.seraphimsystem.com/",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "Ryan Ebaugh": {
+      "mbid": "55b3b6bc-98b9-44f7-81a0-b43b962ad67c",
+      "artist_name": "Ryan Ebaugh",
+      "reason": "no_active_official_homepage",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "The Chris Lozano Band": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "Antonio Econom & Friends": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "Kan": {
+      "mbid": "a644724e-db4f-4885-a6b3-c86b52d2e7da",
+      "artist_name": "KAN",
+      "official_url": "http://www.kimurakan.com/",
+      "settled_at": "2026-12-30T10:59:09.510613+00:00"
     }
   }
 }
