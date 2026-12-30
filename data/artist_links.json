@@ -7269,6 +7269,18 @@
       "artist_name": "KAN",
       "official_url": "http://www.kimurakan.com/",
       "settled_at": "2026-12-30T10:59:09.510613+00:00"
+    },
+    "Cocodial": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T21:30:10.567261+00:00"
+    },
+    "Steve Skiano and The Tan Lines": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T21:30:10.567261+00:00"
+    },
+    "Dale John Max band": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-30T21:30:10.567261+00:00"
     }
   }
 }

@@ -539044,6 +539044,33 @@
         "gender": "Male",
         "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9"
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Cocodial\\\"\"}": {
+      "fetched_at": "2026-12-30T21:30:10.567261+00:00",
+      "data": {
+        "created": "2026-12-30T21:30:11.002Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Steve Skiano and The Tan Lines\\\"\"}": {
+      "fetched_at": "2026-12-30T21:30:10.567261+00:00",
+      "data": {
+        "created": "2026-12-30T21:30:27.095Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Dale John Max band\\\"\"}": {
+      "fetched_at": "2026-12-30T21:30:10.567261+00:00",
+      "data": {
+        "created": "2026-12-30T21:30:27.271Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
     }
   }
 }
