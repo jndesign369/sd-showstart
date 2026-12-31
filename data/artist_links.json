@@ -7281,6 +7281,16 @@
     "Dale John Max band": {
       "reason": "no_artist_match",
       "settled_at": "2026-12-30T21:30:10.567261+00:00"
+    },
+    "Omnidisc Showcase - Danny Daze": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-31T11:20:22.161398+00:00"
+    },
+    "Kale": {
+      "mbid": "91cfb346-f9f3-4958-b990-8714d343f097",
+      "artist_name": "Karsh Kale",
+      "official_url": "http://karshkale.com/",
+      "settled_at": "2026-12-31T11:20:22.161398+00:00"
     }
   }
 }

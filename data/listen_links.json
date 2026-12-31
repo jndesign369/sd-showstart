@@ -3992,6 +3992,12 @@
       "listen_service": "Bandcamp",
       "listen_title": "KILLTHERCH",
       "release_url": "https://seraphimsystem.bandcamp.com/album/blessyourheart"
+    },
+    "Kale": {
+      "listen_url": "https://karshkalesixdegrees.bandcamp.com/track/dust-radio-edit",
+      "listen_service": "Bandcamp",
+      "listen_title": "Dust (Radio Edit)",
+      "release_url": "https://karshkalesixdegrees.bandcamp.com/album/dust-to-dust-remixes-ep"
     }
   }
 }

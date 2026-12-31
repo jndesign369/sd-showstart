@@ -432973,9 +432973,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Omnidisc Showcase - Danny Daze\\\"\"}": {
-      "fetched_at": "2026-11-18T22:39:22.985522+00:00",
+      "fetched_at": "2026-12-31T11:20:22.161398+00:00",
       "data": {
-        "created": "2026-11-18T22:40:12.386Z",
+        "created": "2026-12-31T11:20:27.699Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -539070,6 +539070,659 @@
         "count": 0,
         "offset": 0,
         "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Kale\\\"\"}": {
+      "fetched_at": "2026-12-31T11:20:22.161398+00:00",
+      "data": {
+        "created": "2026-12-31T11:20:27.819Z",
+        "count": 64,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "91cfb346-f9f3-4958-b990-8714d343f097",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Karsh Kale",
+            "sort-name": "Kale, Karsh",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "a4fd9a35-f9f6-4351-9a1b-022fa570e958",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Sandwell",
+              "sort-name": "Sandwell",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Indian-American experimental tabla musician",
+            "ipis": [
+              "00342577652"
+            ],
+            "isnis": [
+              "0000000055184338"
+            ],
+            "life-span": {
+              "begin": "1974-11-01",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "rock"
+              },
+              {
+                "count": 1,
+                "name": "electronic"
+              },
+              {
+                "count": 1,
+                "name": "chillout"
+              },
+              {
+                "count": 1,
+                "name": "jazz"
+              },
+              {
+                "count": 1,
+                "name": "hip hop"
+              },
+              {
+                "count": 1,
+                "name": "breakbeat"
+              },
+              {
+                "count": 1,
+                "name": "worldbeat"
+              },
+              {
+                "count": 1,
+                "name": "indian classical"
+              },
+              {
+                "count": 1,
+                "name": "edm"
+              },
+              {
+                "count": 1,
+                "name": "indian folk"
+              },
+              {
+                "count": 1,
+                "name": "south asian music"
+              }
+            ]
+          },
+          {
+            "id": "eeaae76a-3b9c-4941-a65d-97dc8e69e66d",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 99,
+            "name": "Kale",
+            "sort-name": "Kale",
+            "country": "CZ",
+            "area": {
+              "id": "51d34c28-61bf-3d21-849f-7492672a9d44",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Czechia",
+              "sort-name": "Czechia",
+              "life-span": {
+                "begin": "1993-01-01",
+                "ended": null
+              }
+            },
+            "disambiguation": "Romani band from Czech Republic",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "6d898af7-6f3c-4e9d-9a74-93f9f825b702",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "Kale",
+            "sort-name": "Kale",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "end-area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Rock band from Fairbanks, Alaska",
+            "life-span": {
+              "begin": "2009-10",
+              "end": "2019-07-12",
+              "ended": true
+            }
+          },
+          {
+            "id": "eb39a758-a3a2-4b86-a566-65067e13eb32",
+            "score": 91,
+            "name": "Kale",
+            "sort-name": "Kale",
+            "country": "ES",
+            "area": {
+              "id": "471c46a7-afc5-31c4-923c-d0444f5053a4",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Spain",
+              "sort-name": "Spain",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Spanish hip hop",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "c31deeda-aa85-4b91-abd2-3c8575851fdf",
+            "score": 91,
+            "name": "Kale",
+            "sort-name": "Kale",
+            "disambiguation": "Finnish? hip-hop, feat. on \"Tuottajalevy\" by Buutsi T. & Lokit",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "db9ab777-6024-4682-9a7c-688aa44674e8",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 91,
+            "name": "Kale",
+            "sort-name": "Kale",
+            "disambiguation": "Featured on Dr. Thomas by Eric Thomas (2015)",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "bc2dc639-2eaa-4c9a-a160-aaff3e1fe91c",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 85,
+            "name": "Kałe Bała",
+            "sort-name": "Kałe Bała",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "be397393-ef64-4557-91dc-b3649d748d49",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 85,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Kale Joseph",
+            "sort-name": "Kale Joseph",
+            "gender": "male",
+            "area": {
+              "id": "f88bfae6-8a35-4bed-bd37-8ea16ba2b9c6",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Calgary",
+              "sort-name": "Calgary",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "r&b artist",
+            "life-span": {
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 1,
+                "name": "soul"
+              },
+              {
+                "count": 1,
+                "name": "r&b"
+              }
+            ]
+          },
+          {
+            "id": "8e699452-b1b2-449d-bddd-a11de9d171d5",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 85,
+            "name": "Kałe Jakha",
+            "sort-name": "Kałe Jakha",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "aba8c6dd-33fc-4677-bd98-059d69fc5cd0",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 85,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Lege Kale",
+            "sort-name": "Lege Kale",
+            "gender": "male",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/91cfb346-f9f3-4958-b990-8714d343f097?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-31T11:20:22.161398+00:00",
+      "data": {
+        "isnis": [
+          "0000000055184338"
+        ],
+        "type": "Person",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "gender": "Male",
+        "end-area": null,
+        "relations": [
+          {
+            "url": {
+              "id": "3f6b7a6f-6fa9-4ef3-abc6-3ecbd9c55c10",
+              "resource": "https://www.allmusic.com/artist/mn0000302686"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "allmusic",
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "end": null,
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "url": {
+              "id": "7c5a482b-64db-40df-baa7-8b07d1bf25fc",
+              "resource": "https://karshkalesixdegrees.bandcamp.com/"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "bandcamp",
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "end": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.discogs.com/artist/20084",
+              "id": "b6a9f508-155a-44f8-860a-1021e4d41999"
+            },
+            "type": "discogs",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "begin": null,
+            "attributes": [],
+            "type": "free streaming",
+            "url": {
+              "resource": "https://open.spotify.com/artist/5KNQvpxpsSUsL8Mon7SjYn",
+              "id": "fb752692-27ac-4d08-a839-f2573ab6adf3"
+            },
+            "direction": "forward"
+          },
+          {
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "direction": "forward",
+            "url": {
+              "id": "b3ed493c-cfe3-41ef-b9ad-8f1c01be33bb",
+              "resource": "https://www.deezer.com/artist/7126"
+            },
+            "type": "free streaming",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {}
+          },
+          {
+            "direction": "forward",
+            "url": {
+              "id": "94d1ba1f-d24a-4508-ab97-c7aa0abdf5b1",
+              "resource": "https://www.imdb.com/name/nm0435641/"
+            },
+            "attributes": [],
+            "type": "IMDb",
+            "begin": null,
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "end": null,
+            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "last.fm",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "id": "219fa4d6-8aee-4845-8f9f-336aa1c6b691",
+              "resource": "https://www.last.fm/music/Karsh+Kale"
+            },
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f"
+          },
+          {
+            "url": {
+              "resource": "http://karshkale.com/",
+              "id": "42b6ae63-ca65-4f34-b94b-a6ebcb17e400"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "official homepage",
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "end": null,
+            "ended": false,
+            "target-credit": ""
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "end": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "0dc0fac0-19ff-4cd3-bdf1-eb94c584cd73",
+              "resource": "https://rateyourmusic.com/artist/karsh_kale"
+            },
+            "type": "other databases",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "end": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "85fb9eab-ab0a-45ff-9b79-2cf92efc7087",
+              "resource": "https://music.apple.com/us/artist/2072342"
+            },
+            "type": "purchase for download",
+            "attributes": [],
+            "begin": null
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "f98e5ebb-e83c-4d93-aaff-fd1fecbd3655",
+              "resource": "https://twitter.com/karshkalemusic"
+            },
+            "attributes": [],
+            "type": "social network",
+            "begin": null
+          },
+          {
+            "end": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "ended": false,
+            "begin": null,
+            "attributes": [],
+            "type": "social network",
+            "url": {
+              "id": "06ac16d2-1b5f-4406-9ea8-b758b8a1f9ea",
+              "resource": "https://www.facebook.com/karshkalemusic"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": ""
+          },
+          {
+            "end": null,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "target-credit": "",
+            "ended": false,
+            "attributes": [],
+            "type": "soundcloud",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "id": "88e1a13a-74b7-4843-91b3-76fae4585d8a",
+              "resource": "https://soundcloud.com/karshkale"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url"
+          },
+          {
+            "begin": null,
+            "attributes": [],
+            "type": "streaming",
+            "url": {
+              "resource": "https://music.apple.com/us/artist/2072342",
+              "id": "85fb9eab-ab0a-45ff-9b79-2cf92efc7087"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "end": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "b105f568-f013-497e-97de-25ded2ede42d",
+              "resource": "https://tidal.com/artist/3605602"
+            },
+            "type": "streaming",
+            "attributes": [],
+            "begin": null,
+            "ended": false,
+            "target-credit": "",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "end": null
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "id": "dd0bc5b5-e177-4f4f-afdb-a6aca6a477fb",
+              "resource": "http://viaf.org/viaf/54348531"
+            },
+            "attributes": [],
+            "type": "VIAF",
+            "begin": null
+          },
+          {
+            "end": null,
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "ended": false,
+            "target-credit": "",
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.wikidata.org/wiki/Q1405109",
+              "id": "8bfa30a3-1784-4a4d-97b4-2b5de1aca575"
+            },
+            "attributes": [],
+            "type": "wikidata",
+            "begin": null,
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {}
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "youtube",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.youtube.com/channel/UC-SdlzVFil3h1QaZ3mE_GIg",
+              "id": "4ecaf928-82e2-46ab-9c99-db77fb6695ca"
+            }
+          }
+        ],
+        "sort-name": "Kale, Karsh",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "begin-area": {
+          "iso-3166-2-codes": [
+            "GB-SAW"
+          ],
+          "id": "a4fd9a35-f9f6-4351-9a1b-022fa570e958",
+          "type-id": null,
+          "sort-name": "Sandwell",
+          "name": "Sandwell",
+          "disambiguation": "",
+          "type": null
+        },
+        "country": "US",
+        "ipis": [
+          "00342577652"
+        ],
+        "name": "Karsh Kale",
+        "life-span": {
+          "begin": "1974-11-01",
+          "ended": false,
+          "end": null
+        },
+        "area": {
+          "type-id": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "iso-3166-1-codes": [
+            "US"
+          ],
+          "sort-name": "United States",
+          "name": "United States",
+          "disambiguation": "",
+          "type": null
+        },
+        "id": "91cfb346-f9f3-4958-b990-8714d343f097",
+        "disambiguation": "Indian-American experimental tabla musician"
       }
     }
   }
