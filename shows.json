@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:20:21-08:00",
+ "generated_at": "2026-12-31T13:28:28-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -1831,7 +1831,10 @@
    ],
    "artists": [
     {
-     "name": "Turnabout"
+     "name": "Turnabout",
+     "mbid": "842267ea-1f23-4a9b-97d7-30750abe23cb",
+     "listen_url": "https://open.spotify.com/artist/2crhDD8M5Zg3Q5MzOA5VYn",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"
@@ -1850,7 +1853,11 @@
      "name": "Ghengar HAMRO"
     },
     {
-     "name": "DECIMATE"
+     "name": "DECIMATE",
+     "mbid": "cf9a9a7c-1fae-4d71-9fff-d7221ca764fd",
+     "official_url": "https://decimatedubs.square.site/",
+     "listen_url": "https://open.spotify.com/artist/6JvIjkaONqopTk15bnpLjz",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://novasandiego.com/"

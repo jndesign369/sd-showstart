@@ -3998,6 +3998,14 @@
       "listen_service": "Bandcamp",
       "listen_title": "Dust (Radio Edit)",
       "release_url": "https://karshkalesixdegrees.bandcamp.com/album/dust-to-dust-remixes-ep"
+    },
+    "Turnabout": {
+      "listen_url": "https://open.spotify.com/artist/2crhDD8M5Zg3Q5MzOA5VYn",
+      "listen_service": "Spotify"
+    },
+    "DECIMATE": {
+      "listen_url": "https://open.spotify.com/artist/6JvIjkaONqopTk15bnpLjz",
+      "listen_service": "Spotify"
     }
   }
 }

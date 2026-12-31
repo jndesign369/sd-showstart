@@ -14550,7 +14550,9 @@
    ],
    "artists": [
     {
-     "name": "Turnabout"
+     "name": "Turnabout",
+     "listen_url": "https://open.spotify.com/artist/2crhDD8M5Zg3Q5MzOA5VYn",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego",
@@ -14588,7 +14590,10 @@
      "name": "Ghengar HAMRO"
     },
     {
-     "name": "DECIMATE"
+     "name": "DECIMATE",
+     "official_url": "https://decimatedubs.square.site/",
+     "listen_url": "https://open.spotify.com/artist/6JvIjkaONqopTk15bnpLjz",
+     "listen_service": "Spotify"
     }
    ],
    "venue_url": "https://novasandiego.com/",

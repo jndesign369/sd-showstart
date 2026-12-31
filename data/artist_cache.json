@@ -394416,9 +394416,9 @@
       }
     },
     "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Tash (from the Alkaholics)\\\"\"}": {
-      "fetched_at": "2026-11-11T22:05:11.798556+00:00",
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
       "data": {
-        "created": "2026-11-11T22:05:52.734Z",
+        "created": "2026-12-31T21:29:14.572Z",
         "count": 0,
         "offset": 0,
         "artists": []
@@ -539723,6 +539723,765 @@
         },
         "id": "91cfb346-f9f3-4958-b990-8714d343f097",
         "disambiguation": "Indian-American experimental tabla musician"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Fred Benedetti & Peter Pupping\\\"\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "created": "2026-12-31T21:28:44.515Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Turnabout\\\"\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "created": "2026-12-31T21:28:44.749Z",
+        "count": 4,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "842267ea-1f23-4a9b-97d7-30750abe23cb",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Turnabout",
+            "sort-name": "TURNABOUT",
+            "gender": "male",
+            "area": {
+              "id": "8c73c37d-2fe4-4763-8d7e-c4a421c3e30c",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Ephraim",
+              "sort-name": "Ephraim",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Turnabout Haunted Mound",
+            "life-span": {
+              "begin": "2004-07-26",
+              "ended": null
+            }
+          },
+          {
+            "id": "b5b8c393-d521-46cc-9025-2f3d2a622dfd",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 97,
+            "name": "Turnabout",
+            "sort-name": "Turnabout",
+            "area": {
+              "id": "e96f1c0d-721b-470d-a9c4-0aa2d89cf9e7",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Dallas",
+              "sort-name": "Dallas",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "e96f1c0d-721b-470d-a9c4-0aa2d89cf9e7",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Dallas",
+              "sort-name": "Dallas",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Dallas, TX rock/R&B band",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "fa057470-8c14-492d-82dd-135d4654d9dc",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 96,
+            "name": "Turnabout",
+            "sort-name": "Turnabout",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "18187bcb-18e6-4075-903e-fb976db17a55",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Columbus",
+              "sort-name": "Columbus",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Columbus, OH 80s Christian rock group",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "9fcfa6f2-4922-492b-bb0d-03d589394a55",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 87,
+            "name": "Turnabout Players",
+            "sort-name": "Turnabout Players",
+            "disambiguation": "video game arrangement",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/842267ea-1f23-4a9b-97d7-30750abe23cb?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "2004-07-26"
+        },
+        "id": "842267ea-1f23-4a9b-97d7-30750abe23cb",
+        "end-area": null,
+        "disambiguation": "Turnabout Haunted Mound",
+        "name": "Turnabout",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "isnis": [],
+        "country": "US",
+        "ipis": [],
+        "sort-name": "TURNABOUT",
+        "relations": [
+          {
+            "begin": null,
+            "url": {
+              "id": "14cabd46-546a-4613-a7f9-ba5532783430",
+              "resource": "https://open.spotify.com/artist/2crhDD8M5Zg3Q5MzOA5VYn"
+            },
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "type": "free streaming",
+            "ended": false,
+            "source-credit": "",
+            "target-credit": "",
+            "target-type": "url",
+            "attribute-ids": {},
+            "direction": "forward",
+            "end": null,
+            "attributes": [],
+            "attribute-values": {}
+          },
+          {
+            "attributes": [],
+            "attribute-values": {},
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-credit": "",
+            "target-type": "url",
+            "type": "free streaming",
+            "ended": false,
+            "url": {
+              "resource": "https://www.deezer.com/artist/153085692",
+              "id": "4eb4cf93-6ec4-43cb-a1c9-d1af927f9657"
+            },
+            "begin": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd"
+          },
+          {
+            "type": "last.fm",
+            "ended": false,
+            "source-credit": "",
+            "target-type": "url",
+            "target-credit": "",
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "url": {
+              "id": "c1053c6c-46af-4261-b320-7343590e6375",
+              "resource": "https://www.last.fm/music/Turnabout"
+            },
+            "begin": null,
+            "end": null,
+            "attributes": [],
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward"
+          },
+          {
+            "target-credit": "",
+            "target-type": "url",
+            "source-credit": "",
+            "ended": false,
+            "type": "lyrics",
+            "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+            "url": {
+              "id": "d34df0b2-1ce1-4170-a6d2-9fffb60c1032",
+              "resource": "https://genius.com/artists/Turnabout"
+            },
+            "begin": null,
+            "attribute-values": {},
+            "attributes": [],
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {}
+          },
+          {
+            "url": {
+              "id": "c3ed9ea4-e1f4-4e85-b37e-90a8c6c378b3",
+              "resource": "https://twitter.com/turnabouttt"
+            },
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "target-credit": "",
+            "target-type": "url",
+            "source-credit": "",
+            "ended": false,
+            "type": "social network",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "attributes": [],
+            "end": null
+          },
+          {
+            "end": null,
+            "attributes": [],
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "type": "social network",
+            "ended": false,
+            "source-credit": "",
+            "target-type": "url",
+            "target-credit": "",
+            "url": {
+              "id": "0bc26236-477a-41bb-9924-1eee30bbfb2b",
+              "resource": "https://www.instagram.com/tturnaboutt/"
+            },
+            "begin": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+          },
+          {
+            "attribute-values": {},
+            "attributes": [],
+            "end": null,
+            "direction": "forward",
+            "attribute-ids": {},
+            "target-type": "url",
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "type": "streaming",
+            "begin": null,
+            "url": {
+              "resource": "https://music.apple.com/us/artist/1598152587",
+              "id": "8a99325f-6e69-4889-849c-939a414a47b2"
+            },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161"
+          },
+          {
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "url": {
+              "id": "2e382941-ddbb-4428-ae22-c4aeff2d2571",
+              "resource": "https://tidal.com/artist/29542667"
+            },
+            "begin": null,
+            "source-credit": "",
+            "target-type": "url",
+            "target-credit": "",
+            "type": "streaming",
+            "ended": false,
+            "direction": "forward",
+            "attribute-ids": {},
+            "attributes": [],
+            "attribute-values": {},
+            "end": null
+          },
+          {
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "attributes": [],
+            "end": null,
+            "url": {
+              "id": "c1bcc28a-6ba6-4412-b5cf-70f6879995c3",
+              "resource": "https://tidal.com/artist/45805998"
+            },
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "target-type": "url",
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "type": "streaming"
+          },
+          {
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "attributes": [],
+            "end": null,
+            "url": {
+              "id": "064b4f5d-2089-4813-bb9c-1be8c52c3dd8",
+              "resource": "https://www.wikidata.org/wiki/Q126884486"
+            },
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "begin": null,
+            "target-type": "url",
+            "target-credit": "",
+            "source-credit": "",
+            "ended": false,
+            "type": "wikidata"
+          }
+        ],
+        "type": "Person",
+        "begin-area": {
+          "disambiguation": "",
+          "name": "United States",
+          "sort-name": "United States",
+          "type": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null,
+          "iso-3166-1-codes": [
+            "US"
+          ]
+        },
+        "area": {
+          "sort-name": "Ephraim",
+          "type": null,
+          "id": "8c73c37d-2fe4-4763-8d7e-c4a421c3e30c",
+          "type-id": null,
+          "disambiguation": "",
+          "name": "Ephraim"
+        },
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "gender": "Male"
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Ghengar HAMRO\\\"\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "created": "2026-12-31T21:28:51.512Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"DECIMATE\\\"\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "created": "2026-12-31T21:28:52.595Z",
+        "count": 4,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "cf9a9a7c-1fae-4d71-9fff-d7221ca764fd",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 100,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Decimate",
+            "sort-name": "Decimate",
+            "gender": "male",
+            "area": {
+              "id": "af59135f-38b5-4ea4-b4e2-dd28c5f0bad7",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Washington, D.C.",
+              "sort-name": "Washington, D.C.",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "US dubstep producer",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "a4df372a-cd1e-462e-a4b7-00cc789175c5",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 87,
+            "name": "Decimate Yourself",
+            "sort-name": "Decimate Yourself",
+            "country": "BR",
+            "area": {
+              "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Brazil",
+              "sort-name": "Brazil",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "61d7d7b9-2f4c-4981-8959-f79082b18dd0",
+            "score": 87,
+            "name": "LEX DECIMATE",
+            "sort-name": "DECIMATE, LEX",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "5f4017db-013a-4e1a-ac6a-e2988e641051",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 81,
+            "name": "Decimate the Living",
+            "sort-name": "Decimate the Living",
+            "disambiguation": "Bronx hardcore band",
+            "isnis": [
+              "0000000508904212"
+            ],
+            "life-span": {
+              "begin": "2012",
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/cf9a9a7c-1fae-4d71-9fff-d7221ca764fd?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "name": "Decimate",
+        "area": {
+          "sort-name": "Washington, D.C.",
+          "type-id": null,
+          "type": null,
+          "disambiguation": "",
+          "iso-3166-2-codes": [
+            "US-DC"
+          ],
+          "id": "af59135f-38b5-4ea4-b4e2-dd28c5f0bad7",
+          "name": "Washington, D.C."
+        },
+        "end-area": null,
+        "isnis": [],
+        "id": "cf9a9a7c-1fae-4d71-9fff-d7221ca764fd",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+        "country": "US",
+        "sort-name": "Decimate",
+        "life-span": {
+          "begin": null,
+          "end": null,
+          "ended": false
+        },
+        "gender": "Male",
+        "disambiguation": "US dubstep producer",
+        "relations": [
+          {
+            "url": {
+              "resource": "https://www.discogs.com/artist/5225691",
+              "id": "e865be09-628f-4e2d-ac39-56e367ee71b2"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "type": "discogs",
+            "attributes": []
+          },
+          {
+            "end": null,
+            "begin": null,
+            "type": "free streaming",
+            "ended": false,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "url": {
+              "id": "db36d614-faf8-4860-9d92-f8ea544ba391",
+              "resource": "https://open.spotify.com/artist/6JvIjkaONqopTk15bnpLjz"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "ended": false,
+            "type": "free streaming",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "resource": "https://www.deezer.com/artist/4411813",
+              "id": "4526854a-6289-46a1-b8cf-c3e44ef9efd4"
+            }
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "type": "official homepage",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "resource": "https://decimatedubs.square.site/",
+              "id": "986afb80-a4fd-40f1-be54-c865cebf3c7b"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://discord.com/invite/VDYyEXGVtj",
+              "id": "78da5ccf-9c12-4fec-bf19-51999ba93f0a"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "type": "online community",
+            "ended": false,
+            "type-id": "35b3a50f-bf0e-4309-a3b4-58eeed8cee6a",
+            "attributes": [],
+            "begin": null,
+            "end": null
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "type": "purchase for download",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "id": "7cb2bc7b-96d3-4d5e-9469-67415dc2391b",
+              "resource": "https://www.beatport.com/artist/decimate/334889"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "attributes": [],
+            "type": "purchase for download",
+            "ended": false,
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "6ebd50d2-efe7-4c94-add1-ca5cb6cd0b27",
+              "resource": "https://www.qobuz.com/us-en/interpreter/decimate/2048434"
+            }
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "id": "e5bbcd2e-8407-4d84-b38b-f5689c9bdce9",
+              "resource": "https://twitter.com/decimatedubs"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.facebook.com/decimatedubs",
+              "id": "60be6bd4-a002-48dd-8841-e938696cf70b"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "begin": null,
+            "end": null
+          },
+          {
+            "url": {
+              "id": "610fb08c-2bef-41d3-8daf-d47ffaee2789",
+              "resource": "https://www.instagram.com/decimatedubs/"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "ended": false,
+            "type": "social network",
+            "attributes": []
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.threads.com/@decimatedubs",
+              "id": "3eefced3-a0ce-4aa5-bf44-4830e629a4ed"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "begin": null,
+            "end": null
+          },
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+            "type": "soundcloud",
+            "attributes": [],
+            "begin": null,
+            "end": null,
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "id": "fcf59b36-dfba-4096-8320-4766ae39b8a2",
+              "resource": "https://soundcloud.com/decimatedubs"
+            }
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "id": "044014e1-8078-4669-b9c6-d11fb711332f",
+              "resource": "https://music.apple.com/us/artist/206425641"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "streaming",
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "begin": null,
+            "end": null
+          },
+          {
+            "end": null,
+            "begin": null,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false,
+            "type": "streaming",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "resource": "https://tidal.com/artist/5770196",
+              "id": "eab0add7-7647-4a44-a2ad-daebb6706953"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "url": {
+              "resource": "https://www.youtube.com/@decimatedubs",
+              "id": "7a890b8b-73d8-4695-aa23-e7b5292f56b5"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "type-id": "6a540e5b-58c6-4192-b6ba-dbc71ec8fcf0",
+            "ended": false,
+            "type": "youtube"
+          }
+        ],
+        "begin-area": null,
+        "ipis": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"What\\u2019s Golden + Meechie Alexander + Y3RT\\\"\"}": {
+      "fetched_at": "2026-12-31T21:28:28.689282+00:00",
+      "data": {
+        "created": "2026-12-31T21:29:14.765Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
       }
     }
   }

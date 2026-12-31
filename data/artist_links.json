@@ -7291,6 +7291,34 @@
       "artist_name": "Karsh Kale",
       "official_url": "http://karshkale.com/",
       "settled_at": "2026-12-31T11:20:22.161398+00:00"
+    },
+    "Fred Benedetti & Peter Pupping": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-31T21:28:28.689282+00:00"
+    },
+    "Turnabout": {
+      "mbid": "842267ea-1f23-4a9b-97d7-30750abe23cb",
+      "artist_name": "Turnabout",
+      "reason": "no_active_official_homepage",
+      "settled_at": "2026-12-31T21:28:28.689282+00:00"
+    },
+    "Ghengar HAMRO": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-31T21:28:28.689282+00:00"
+    },
+    "DECIMATE": {
+      "mbid": "cf9a9a7c-1fae-4d71-9fff-d7221ca764fd",
+      "artist_name": "Decimate",
+      "official_url": "https://decimatedubs.square.site/",
+      "settled_at": "2026-12-31T21:28:28.689282+00:00"
+    },
+    "Tash (from the Alkaholics)": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-31T21:28:28.689282+00:00"
+    },
+    "What’s Golden + Meechie Alexander + Y3RT": {
+      "reason": "no_artist_match",
+      "settled_at": "2026-12-31T21:28:28.689282+00:00"
     }
   }
 }
