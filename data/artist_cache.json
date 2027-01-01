@@ -540483,6 +540483,230 @@
         "offset": 0,
         "artists": []
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Club Gravebeat\\\"\"}": {
+      "fetched_at": "2027-01-01T11:31:10.160091+00:00",
+      "data": {
+        "created": "2027-01-01T11:31:25.713Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"The Little Patriotic Ladies of Cleveland\\\"\"}": {
+      "fetched_at": "2027-01-01T11:31:10.160091+00:00",
+      "data": {
+        "created": "2027-01-01T11:31:25.845Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Fistfights\\\"\"}": {
+      "fetched_at": "2027-01-01T11:31:10.160091+00:00",
+      "data": {
+        "created": "2027-01-01T11:31:32.026Z",
+        "count": 1,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "1d93ba67-5bcf-4fa8-8454-8b5cbfb10b5f",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Fistfights With Wolves",
+            "sort-name": "Fistfights With Wolves",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Diego",
+              "sort-name": "San Diego",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2010",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Interrobang",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Interrobang",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/1d93ba67-5bcf-4fa8-8454-8b5cbfb10b5f?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2027-01-01T11:31:10.160091+00:00",
+      "data": {
+        "isnis": [],
+        "life-span": {
+          "begin": "2010",
+          "ended": false,
+          "end": null
+        },
+        "country": "US",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "begin-area": {
+          "sort-name": "San Diego",
+          "disambiguation": "",
+          "name": "San Diego",
+          "id": "82f3a697-ba65-404d-a1ed-360147af7d10",
+          "type-id": null,
+          "type": null
+        },
+        "relations": [
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "attributes": [],
+            "type": "bandcamp",
+            "url": {
+              "id": "090591e6-5909-4d3b-9ecb-fb3111568d56",
+              "resource": "https://fistfightswithwolves.bandcamp.com/"
+            },
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "begin": null,
+            "target-type": "url"
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "begin": null,
+            "target-type": "url",
+            "type": "discogs",
+            "attributes": [],
+            "url": {
+              "resource": "https://www.discogs.com/artist/13279098",
+              "id": "93be4435-d175-4212-8ed3-ac4e19f21d90"
+            },
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "ended": false,
+            "end": null
+          },
+          {
+            "direction": "forward",
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "url": {
+              "id": "d63977ec-e044-458d-8416-cba6891f01aa",
+              "resource": "https://fistfightswithwolves.squarespace.com/"
+            },
+            "type": "official homepage",
+            "attributes": [],
+            "target-type": "url",
+            "begin": null
+          },
+          {
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/fistfights-with-wolves",
+              "id": "8cd51404-5c2f-4182-b537-9ccacb5e847c"
+            },
+            "attributes": [],
+            "type": "other databases",
+            "target-type": "url",
+            "begin": null,
+            "end": null,
+            "ended": false,
+            "attribute-ids": {},
+            "attribute-values": {},
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward"
+          },
+          {
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward",
+            "ended": false,
+            "end": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "attributes": [],
+            "type": "social network",
+            "url": {
+              "id": "ef1a0677-0e9b-4f4a-8ec4-a80fda6e8f65",
+              "resource": "https://www.facebook.com/fistfightswithwolvesmusic"
+            },
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "begin": null,
+            "target-type": "url"
+          },
+          {
+            "target-type": "url",
+            "begin": null,
+            "url": {
+              "id": "79dd6a98-f060-4278-8a6d-a05cd91f39c7",
+              "resource": "https://www.instagram.com/fistfightswithwolves/"
+            },
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "attributes": [],
+            "type": "social network",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "end": null,
+            "ended": false,
+            "source-credit": "",
+            "target-credit": "",
+            "direction": "forward"
+          }
+        ],
+        "gender": null,
+        "ipis": [],
+        "name": "Fistfights With Wolves",
+        "gender-id": null,
+        "disambiguation": "",
+        "area": {
+          "name": "United States",
+          "type": null,
+          "id": "489ce91b-6658-3307-9877-795b68554c98",
+          "type-id": null,
+          "sort-name": "United States",
+          "disambiguation": "",
+          "iso-3166-1-codes": [
+            "US"
+          ]
+        },
+        "sort-name": "Fistfights With Wolves",
+        "id": "1d93ba67-5bcf-4fa8-8454-8b5cbfb10b5f",
+        "end-area": null
+      }
     }
   }
 }

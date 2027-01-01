@@ -4006,6 +4006,12 @@
     "DECIMATE": {
       "listen_url": "https://open.spotify.com/artist/6JvIjkaONqopTk15bnpLjz",
       "listen_service": "Spotify"
+    },
+    "Fistfights": {
+      "listen_url": "https://fistfightswithwolves.bandcamp.com/track/prelude",
+      "listen_service": "Bandcamp",
+      "listen_title": "Prelude",
+      "release_url": "https://fistfightswithwolves.bandcamp.com/album/sea-shanties-for-future-sailors"
     }
   }
 }

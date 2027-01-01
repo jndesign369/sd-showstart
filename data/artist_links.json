@@ -7319,6 +7319,20 @@
     "What’s Golden + Meechie Alexander + Y3RT": {
       "reason": "no_artist_match",
       "settled_at": "2026-12-31T21:28:28.689282+00:00"
+    },
+    "Club Gravebeat": {
+      "reason": "no_artist_match",
+      "settled_at": "2027-01-01T11:31:10.160091+00:00"
+    },
+    "The Little Patriotic Ladies of Cleveland": {
+      "reason": "no_artist_match",
+      "settled_at": "2027-01-01T11:31:10.160091+00:00"
+    },
+    "Fistfights": {
+      "mbid": "1d93ba67-5bcf-4fa8-8454-8b5cbfb10b5f",
+      "artist_name": "Fistfights With Wolves",
+      "official_url": "https://fistfightswithwolves.squarespace.com/",
+      "settled_at": "2027-01-01T11:31:10.160091+00:00"
     }
   }
 }

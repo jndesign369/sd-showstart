@@ -1,501 +1,11 @@
 {
- "generated_at": "2026-12-31T13:28:28-08:00",
+ "generated_at": "2027-01-01T03:31:09-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
   "updated": "December 29, 2026"
  },
  "shows": [
-  {
-   "id": "belly-up-tavern:2026-12-31:the-floozies",
-   "date": "2026-12-31",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "The Floozies",
-    "Kaipora",
-    "Bray Radbury"
-   ],
-   "artists": [
-    {
-     "name": "The Floozies",
-     "mbid": "79488a20-bb2f-47ff-961e-85af2e517d08",
-     "official_url": "http://flooziesduo.com/",
-     "listen_url": "https://flooziesduo.bandcamp.com/track/red-onion",
-     "listen_service": "Bandcamp",
-     "listen_title": "Red Onion"
-    },
-    {
-     "name": "Kaipora",
-     "mbid": "c6e0fa45-93bb-4f66-a1f9-78a39cca6497",
-     "listen_url": "https://open.spotify.com/artist/3IXNmZ5mxr0M1BzOuLfFgY",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Bray Radbury",
-     "mbid": "ca13a6b6-8ced-495c-9a78-6e79921e338a"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2026-12-31:starcrawler",
-   "date": "2026-12-31",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Starcrawler",
-    "Plague Vendor"
-   ],
-   "artists": [
-    {
-     "name": "Starcrawler",
-     "mbid": "6c11309a-264e-4d39-a4c6-6f028c6da747",
-     "official_url": "https://www.starcrawlermusic.com/",
-     "listen_url": "https://open.spotify.com/artist/0ZhtrY2Lt1s9klwm03lu8i",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Plague Vendor",
-     "mbid": "0647615c-474d-411d-af43-b3089e39a3fc",
-     "official_url": "http://www.plaguevendor.com/",
-     "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
-     "listen_service": "Bandcamp",
-     "listen_title": "Rumble"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "humphreys-backstage-live:2026-12-31:new-years-eve",
-   "date": "2026-12-31",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "performers": [
-    "New Years Eve",
-    "Detroit Underground - Sold Out"
-   ],
-   "artists": [
-    {
-     "name": "New Years Eve",
-     "mbid": "521d71bc-268d-4194-b042-09b5107eea49"
-    },
-    {
-     "name": "Detroit Underground - Sold Out"
-    }
-   ],
-   "venue_url": "https://www.humphreysbackstagelive.com/"
-  },
-  {
-   "id": "lou-lou-s:2026-12-31:nye-supperclub-ball-drop",
-   "date": "2026-12-31",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "NYE SUPPERCLUB & BALL DROP",
-    "MATT HALL JAZZ ORCHESTRA ft. JON FADDIS"
-   ],
-   "artists": [
-    {
-     "name": "NYE SUPPERCLUB & BALL DROP"
-    },
-    {
-     "name": "MATT HALL JAZZ ORCHESTRA ft. JON FADDIS"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "nova-sd:2026-12-31:timmy-trumpet-blklght-gustavo-cristobal",
-   "date": "2026-12-31",
-   "venue": "Nova SD",
-   "city": "San Diego",
-   "performers": [
-    "Timmy Trumpet BLKLGHT | Gustavo Cristobal"
-   ],
-   "artists": [
-    {
-     "name": "Timmy Trumpet BLKLGHT | Gustavo Cristobal"
-    }
-   ],
-   "venue_url": "https://novasandiego.com/"
-  },
-  {
-   "id": "soda-bar:2026-12-31:the-mccharmlys-x-thee-heart-tones",
-   "date": "2026-12-31",
-   "venue": "Soda Bar",
-   "city": "San Diego",
-   "performers": [
-    "The McCharmlys x Thee Heart Tones"
-   ],
-   "artists": [
-    {
-     "name": "The McCharmlys x Thee Heart Tones"
-    }
-   ],
-   "venue_url": "https://sodabarmusic.com/"
-  },
-  {
-   "id": "the-holding-company:2026-12-31:emo-vs-pop-punk-myspace-music-video-nye-party",
-   "date": "2026-12-31",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "Emo vs. Pop-Punk: Myspace Music Video NYE Party"
-   ],
-   "artists": [
-    {
-     "name": "Emo vs. Pop-Punk: Myspace Music Video NYE Party"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2026-12-31:nye-gravebeat-x-blue-monday",
-   "date": "2026-12-31",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Nye Gravebeat X Blue Monday"
-   ],
-   "artists": [
-    {
-     "name": "Nye Gravebeat X Blue Monday"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-sound:2026-12-31:tribal-seeds",
-   "date": "2026-12-31",
-   "venue": "The Sound",
-   "city": "Del Mar",
-   "performers": [
-    "TRIBAL SEEDS",
-    "Eureka Sound"
-   ],
-   "artists": [
-    {
-     "name": "TRIBAL SEEDS",
-     "mbid": "dbf44fed-7445-4808-ae8a-c5c4cf5f529d",
-     "listen_url": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Eureka Sound",
-     "mbid": "b610ee30-3091-478c-8afb-daf6751d70e4",
-     "official_url": "https://www.eurekasound.band/",
-     "listen_url": "https://open.spotify.com/artist/33rGX7FoBrOnAVlZ2TfgsS",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://thesoundsd.com/"
-  },
-  {
-   "id": "3oz-dive-club:2027-01-01:6am-breakfast-club",
-   "date": "2027-01-01",
-   "venue": "3OZ Dive Club",
-   "city": "San Diego",
-   "performers": [
-    "6AM Breakfast Club"
-   ],
-   "artists": [
-    {
-     "name": "6AM Breakfast Club"
-    }
-   ],
-   "venue_url": "https://3ozdiveclub.com/"
-  },
-  {
-   "id": "nova-sd:2027-01-01:wax-motif-not-not-clay-goldin",
-   "date": "2027-01-01",
-   "venue": "Nova SD",
-   "city": "San Diego",
-   "performers": [
-    "Wax Motif Not Not | Clay Goldin"
-   ],
-   "artists": [
-    {
-     "name": "Wax Motif Not Not | Clay Goldin"
-    }
-   ],
-   "venue_url": "https://novasandiego.com/"
-  },
-  {
-   "id": "the-banshee:2027-01-01:ricky",
-   "date": "2027-01-01",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Ricky",
-    "Blue Park Suites",
-    "Desire4",
-    "Night Swim"
-   ],
-   "artists": [
-    {
-     "name": "Ricky",
-     "mbid": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
-     "official_url": "https://rickymartinmusic.com/",
-     "listen_url": "https://open.spotify.com/artist/7slfeZO9LsJbWgpkIoXBUJ",
-     "listen_service": "Spotify"
-    },
-    {
-     "name": "Blue Park Suites"
-    },
-    {
-     "name": "Desire4"
-    },
-    {
-     "name": "Night Swim"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2027-01-01:the-imaginary-echoes",
-   "date": "2027-01-01",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "The Imaginary Echoes",
-    "The Summer Doldrums",
-    "Strobex"
-   ],
-   "artists": [
-    {
-     "name": "The Imaginary Echoes"
-    },
-    {
-     "name": "The Summer Doldrums"
-    },
-    {
-     "name": "Strobex"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-01-01:club-mauzoleum",
-   "date": "2027-01-01",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "Club Mauzoleum"
-   ],
-   "artists": [
-    {
-     "name": "Club Mauzoleum"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "whistle-stop:2027-01-01:bar-opens-2pm",
-   "date": "2027-01-01",
-   "venue": "Whistle Stop",
-   "city": "San Diego",
-   "performers": [
-    "\ud83c\udf89\ud83e\udd73\ud83c\udf7e Bar Opens 2Pm"
-   ],
-   "artists": [
-    {
-     "name": "\ud83c\udf89\ud83e\udd73\ud83c\udf7e Bar Opens 2Pm"
-    }
-   ],
-   "venue_url": "https://whistlestopbar.com/"
-  },
-  {
-   "id": "belly-up-tavern:2027-01-02:desperado",
-   "date": "2027-01-02",
-   "venue": "Belly Up Tavern",
-   "city": "Solana Beach",
-   "performers": [
-    "Desperado"
-   ],
-   "artists": [
-    {
-     "name": "Desperado",
-     "mbid": "337e6739-fea5-4e73-ae82-6611a27d92a2"
-    }
-   ],
-   "venue_url": "https://bellyup.com/"
-  },
-  {
-   "id": "casbah:2027-01-02:casbah-and-borgcube-productions-present-starcrawler",
-   "date": "2027-01-02",
-   "venue": "Casbah",
-   "city": "San Diego",
-   "performers": [
-    "Casbah and Borgcube Productions present Starcrawler",
-    "Plague Vendor",
-    "Microblades"
-   ],
-   "artists": [
-    {
-     "name": "Casbah and Borgcube Productions present Starcrawler"
-    },
-    {
-     "name": "Plague Vendor",
-     "mbid": "0647615c-474d-411d-af43-b3089e39a3fc",
-     "official_url": "http://www.plaguevendor.com/",
-     "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
-     "listen_service": "Bandcamp",
-     "listen_title": "Rumble"
-    },
-    {
-     "name": "Microblades",
-     "mbid": "ff845932-adfb-4eeb-9b2f-445f7f2622a1"
-    }
-   ],
-   "venue_url": "https://www.casbahmusic.com/"
-  },
-  {
-   "id": "lou-lou-s:2027-01-02:shuffle-bang",
-   "date": "2027-01-02",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "SHUFFLE & BANG"
-   ],
-   "artists": [
-    {
-     "name": "SHUFFLE & BANG",
-     "mbid": "b4cb5d25-0011-4846-adc6-4b214f683280",
-     "listen_url": "https://shuffleandbang.bandcamp.com/track/dont-go-to-strangers",
-     "listen_service": "Bandcamp",
-     "listen_title": "Don't Go To Strangers"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "nova-sd:2027-01-02:nghtmre",
-   "date": "2027-01-02",
-   "venue": "Nova SD",
-   "city": "San Diego",
-   "performers": [
-    "NGHTMRE",
-    "CRSHOUT",
-    "TUTWORTH"
-   ],
-   "artists": [
-    {
-     "name": "NGHTMRE",
-     "mbid": "f72e0c57-94fd-447d-afdb-868e70d356d7",
-     "listen_url": "https://nghtmre.bandcamp.com/track/street-peekaboo-remix",
-     "listen_service": "Bandcamp",
-     "listen_title": "Street (PEEKABOO Remix)"
-    },
-    {
-     "name": "CRSHOUT"
-    },
-    {
-     "name": "TUTWORTH"
-    }
-   ],
-   "venue_url": "https://novasandiego.com/"
-  },
-  {
-   "id": "the-kensington-club:2027-01-02:the-colour-monday",
-   "date": "2027-01-02",
-   "venue": "The Kensington Club",
-   "city": "San Diego",
-   "performers": [
-    "The Colour Monday",
-    "The Valves",
-    "The Shifts"
-   ],
-   "artists": [
-    {
-     "name": "The Colour Monday"
-    },
-    {
-     "name": "The Valves",
-     "mbid": "fc45de43-7517-4007-940d-f5b5b920cfab"
-    },
-    {
-     "name": "The Shifts",
-     "mbid": "f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f",
-     "listen_url": "https://theshiftsmusic.bandcamp.com/track/america-ii-2",
-     "listen_service": "Bandcamp",
-     "listen_title": "America ii"
-    }
-   ],
-   "venue_url": "https://www.kensingtonclub1935.com/"
-  },
-  {
-   "id": "the-observatory-north-park:2027-01-02:bone-thugs-n-harmony",
-   "date": "2027-01-02",
-   "venue": "The Observatory North Park",
-   "city": "San Diego",
-   "performers": [
-    "Bone Thugs-N-Harmony"
-   ],
-   "artists": [
-    {
-     "name": "Bone Thugs-N-Harmony",
-     "mbid": "2fa45bbb-0efb-4950-9d40-94bf23cbfec1",
-     "official_url": "http://bonethugsnharmony.com/",
-     "listen_url": "https://open.spotify.com/artist/0fe2BuRYk2C2pgOJbABEgD",
-     "listen_service": "Spotify"
-    }
-   ],
-   "venue_url": "https://www.observatorysd.com"
-  },
-  {
-   "id": "lou-lou-s:2027-01-03:the-secret-agents-licensed-to-groove",
-   "date": "2027-01-03",
-   "venue": "Lou Lou's",
-   "city": "San Diego",
-   "performers": [
-    "THE SECRET AGENTS - LICENSED TO GROOVE"
-   ],
-   "artists": [
-    {
-     "name": "THE SECRET AGENTS - LICENSED TO GROOVE"
-    }
-   ],
-   "venue_url": "https://www.loulousclub.com/"
-  },
-  {
-   "id": "the-banshee:2027-01-03:askee-art",
-   "date": "2027-01-03",
-   "venue": "The Banshee",
-   "city": "San Diego",
-   "performers": [
-    "Askee Art",
-    "Advice Column",
-    "Ryan Gray"
-   ],
-   "artists": [
-    {
-     "name": "Askee Art"
-    },
-    {
-     "name": "Advice Column"
-    },
-    {
-     "name": "Ryan Gray"
-    }
-   ],
-   "venue_url": "https://thebansheebar.com/"
-  },
-  {
-   "id": "the-holding-company:2027-01-03:san-diego-metal-family-presents-new-years-metal-fest",
-   "date": "2027-01-03",
-   "venue": "The Holding Company",
-   "city": "San Diego",
-   "performers": [
-    "San Diego Metal Family Presents New Years Metal Fest"
-   ],
-   "artists": [
-    {
-     "name": "San Diego Metal Family Presents New Years Metal Fest"
-    }
-   ],
-   "venue_url": "https://theholdingcompanyob.com/"
-  },
   {
    "id": "soda-bar:2027-01-04:auz-fontaine",
    "date": "2027-01-04",
@@ -2043,7 +1553,12 @@
      "name": "The Little Patriotic Ladies of Cleveland"
     },
     {
-     "name": "Fistfights"
+     "name": "Fistfights",
+     "mbid": "1d93ba67-5bcf-4fa8-8454-8b5cbfb10b5f",
+     "official_url": "https://fistfightswithwolves.squarespace.com/",
+     "listen_url": "https://fistfightswithwolves.bandcamp.com/track/prelude",
+     "listen_service": "Bandcamp",
+     "listen_title": "Prelude"
     },
     {
      "name": "Wolves"
@@ -13916,6 +13431,923 @@
     }
    ],
    "venue_url": "https://thesoundsd.com/"
+  },
+  {
+   "id": "the-holding-company:2027-12-26:safety-orange",
+   "date": "2027-12-26",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Safety Orange",
+    "Bellafaire Brothers"
+   ],
+   "artists": [
+    {
+     "name": "Safety Orange",
+     "mbid": "a439938d-681b-404e-9c71-98f90c01901b",
+     "official_url": "http://www.safetyorange.com/"
+    },
+    {
+     "name": "Bellafaire Brothers",
+     "mbid": "7d0e1858-10f3-4f3e-9be3-af1d187c8bd6"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-holding-company:2027-12-27:north-county-nc-vs-san-diego-sd-hip-hop-showcase",
+   "date": "2027-12-27",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "North County (NC) vs San Diego (SD) HIP HOP SHOWCASE"
+   ],
+   "artists": [
+    {
+     "name": "North County (NC) vs San Diego (SD) HIP HOP SHOWCASE"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "belly-up-tavern:2027-12-29:steel-pulse",
+   "date": "2027-12-29",
+   "venue": "Belly Up Tavern",
+   "city": "Solana Beach",
+   "performers": [
+    "Steel Pulse"
+   ],
+   "artists": [
+    {
+     "name": "Steel Pulse",
+     "mbid": "37367b2f-69e4-4df2-9e64-75ca6204764b",
+     "official_url": "http://steelpulse.com/",
+     "listen_url": "https://open.spotify.com/artist/6UL7BodGc5iVmQGlMwHR0g",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "belly-up-tavern:2027-12-30:steel-pulse",
+   "date": "2027-12-30",
+   "venue": "Belly Up Tavern",
+   "city": "Solana Beach",
+   "performers": [
+    "Steel Pulse"
+   ],
+   "artists": [
+    {
+     "name": "Steel Pulse",
+     "mbid": "37367b2f-69e4-4df2-9e64-75ca6204764b",
+     "official_url": "http://steelpulse.com/",
+     "listen_url": "https://open.spotify.com/artist/6UL7BodGc5iVmQGlMwHR0g",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "casbah:2027-12-30:the-rightovers",
+   "date": "2027-12-30",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "The Rightovers",
+    "Magical Animals",
+    "Bobby Ricky"
+   ],
+   "artists": [
+    {
+     "name": "The Rightovers",
+     "mbid": "10c78595-0a43-4fa9-8d4b-0f520e643940"
+    },
+    {
+     "name": "Magical Animals"
+    },
+    {
+     "name": "Bobby Ricky"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "humphreys-backstage-live:2027-12-30:cadillac-fringe",
+   "date": "2027-12-30",
+   "venue": "Humphreys Backstage Live",
+   "city": "San Diego",
+   "performers": [
+    "Cadillac Fringe"
+   ],
+   "artists": [
+    {
+     "name": "Cadillac Fringe"
+    }
+   ],
+   "venue_url": "https://www.humphreysbackstagelive.com/"
+  },
+  {
+   "id": "lou-lou-s:2027-12-30:austin-brown",
+   "date": "2027-12-30",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "AUSTIN BROWN"
+   ],
+   "artists": [
+    {
+     "name": "AUSTIN BROWN",
+     "mbid": "ed019623-fde1-4da6-8f77-a65028ee23dd"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
+   "id": "soda-bar:2027-12-30:thee-heart-tones-x-the-mccharmlys",
+   "date": "2027-12-30",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "Thee Heart Tones x The McCharmlys"
+   ],
+   "artists": [
+    {
+     "name": "Thee Heart Tones x The McCharmlys"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "temper-fest-petco-park:2027-12-30:bad-girl-bailey",
+   "date": "2027-12-30",
+   "venue": "Temper Fest, Petco Park",
+   "city": "San Diego",
+   "performers": [
+    "Bad Girl Bailey",
+    "Connor Q",
+    "Crankdat",
+    "Distinct Motive",
+    "G Jones",
+    "Gaszia",
+    "Hellgnar",
+    "Jordnmoody",
+    "Jovella",
+    "Julia Cooper",
+    "Kurei",
+    "Levity",
+    "Madam X",
+    "Mary Droppinz",
+    "Mgna Crrrta",
+    "Neumonic",
+    "Ninajirachi",
+    "Ramonpang",
+    "Richard Finger",
+    "Sara Landry",
+    "Seesooooo",
+    "Snuffy",
+    "Starjunk 95",
+    "Tiffany Day",
+    "Whethan",
+    "Zeds Dead",
+    "Zorza"
+   ],
+   "artists": [
+    {
+     "name": "Bad Girl Bailey"
+    },
+    {
+     "name": "Connor Q",
+     "mbid": "3729a93f-74db-4b4b-a2d9-830e45b9684c",
+     "listen_url": "https://open.spotify.com/artist/34IpCJbl45TziGtq9PCnVk",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Crankdat",
+     "mbid": "00b21266-918d-434c-b31e-3f1a3e96cad5",
+     "listen_url": "https://open.spotify.com/artist/0k2oLuxLX4aWrqYG7D5vxF",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Distinct Motive",
+     "mbid": "826a3642-7a88-49c1-99de-c265ba8c043e",
+     "listen_url": "https://distinctmotive.bandcamp.com/track/check-up",
+     "listen_service": "Bandcamp",
+     "listen_title": "Check Up"
+    },
+    {
+     "name": "G Jones",
+     "mbid": "20bb2a85-e6ab-42e2-bfa8-ec048b60bbdb",
+     "official_url": "http://www.gjonesbass.com/",
+     "listen_url": "https://gjonesbass.bandcamp.com/track/hardcore-energy",
+     "listen_service": "Bandcamp",
+     "listen_title": "G Jones, Ashelyy - HARDCORE ENERGY"
+    },
+    {
+     "name": "Gaszia",
+     "mbid": "2410da2b-5eb6-4d89-ae29-8f79d1c24fcf",
+     "official_url": "https://gasziamusic.com/",
+     "listen_url": "https://gaszia.bandcamp.com/track/babylon-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "BABYLON"
+    },
+    {
+     "name": "Hellgnar",
+     "mbid": "df24052b-f2f0-4490-8d77-6cc1a51a8fd7",
+     "listen_url": "https://open.spotify.com/artist/0KpRNZk6pTFRz3ju9sYkCQ",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Jordnmoody",
+     "mbid": "9cbdb2f5-2329-48a2-ab36-dc34c4ee2aad",
+     "listen_url": "https://jordnmoody.bandcamp.com/track/intr-b-rnagain",
+     "listen_service": "Bandcamp",
+     "listen_title": "INTR\u00d8 (b\u00f8rnagain)"
+    },
+    {
+     "name": "Jovella"
+    },
+    {
+     "name": "Julia Cooper",
+     "mbid": "c463569a-af11-49cf-8662-203b195c6844"
+    },
+    {
+     "name": "Kurei",
+     "mbid": "aa662bad-f8d1-4125-8b87-3c656052da97",
+     "listen_url": "https://kurei.bandcamp.com/track/overkill",
+     "listen_service": "Bandcamp",
+     "listen_title": "Overkill"
+    },
+    {
+     "name": "Levity",
+     "mbid": "6d1df48e-7257-41d3-9c10-57aa139158d4",
+     "listen_url": "https://levity-pl.bandcamp.com/track/clap-your-hands-pikku-myy",
+     "listen_service": "Bandcamp",
+     "listen_title": "Clap your hands, Pikku Myy"
+    },
+    {
+     "name": "Madam X",
+     "mbid": "71db60e4-2647-416f-a036-5694ddd48220"
+    },
+    {
+     "name": "Mary Droppinz",
+     "mbid": "b4c107fa-8c7e-4d25-be36-1fac95a660c2",
+     "official_url": "https://www.marydroppinz.com/",
+     "listen_url": "https://marydroppinz.bandcamp.com/track/baking-soda",
+     "listen_service": "Bandcamp",
+     "listen_title": "BAKING SODA"
+    },
+    {
+     "name": "Mgna Crrrta",
+     "mbid": "dbf58ceb-2acc-439d-b431-867e9a94c46a",
+     "official_url": "https://icfuh.com/",
+     "listen_url": "https://mgnacrrrta.bandcamp.com/track/undiscovered-tragedies-nameless-stars",
+     "listen_service": "Bandcamp",
+     "listen_title": "Undiscovered Tragedies & Nameless Stars"
+    },
+    {
+     "name": "Neumonic",
+     "mbid": "6e1ee5ea-86c8-45e7-b9a1-c55ce126f9b4",
+     "listen_url": "https://open.spotify.com/artist/2vmS0sFSxIZccEf510Xb52",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Ninajirachi",
+     "mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f",
+     "official_url": "https://www.ninajirachi.com/",
+     "listen_url": "https://ninajirachi.bandcamp.com/track/london-song-genesis-owusu-remix",
+     "listen_service": "Bandcamp",
+     "listen_title": "Ninajirachi & Darcy Baylis - London Song (Genesis Owusu Remix)"
+    },
+    {
+     "name": "Ramonpang",
+     "mbid": "3f0f6d2b-c06c-4175-8acf-252a1902d2eb",
+     "official_url": "https://www.ramonpang.net/",
+     "listen_url": "https://ramonpang.bandcamp.com/track/mistew",
+     "listen_service": "Bandcamp",
+     "listen_title": "Floret Loret, RamonPang - Mistew"
+    },
+    {
+     "name": "Richard Finger"
+    },
+    {
+     "name": "Sara Landry",
+     "mbid": "e7891efe-8326-4b04-bbc4-1271da101932",
+     "official_url": "https://www.saralandry.com/",
+     "listen_url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Seesooooo"
+    },
+    {
+     "name": "Snuffy",
+     "mbid": "f79a6390-442f-43e4-a543-4efc958e3be9"
+    },
+    {
+     "name": "Starjunk 95",
+     "mbid": "18822272-d7dd-4619-bb3e-dd619b2cd179",
+     "official_url": "https://www.starjunk95.com/",
+     "listen_url": "https://starjunk95.bandcamp.com/track/state-your-name-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "State Your Name"
+    },
+    {
+     "name": "Tiffany Day",
+     "mbid": "c9e3089c-a7bc-4df5-80f9-9161eaa74a02",
+     "official_url": "https://www.tiffdidwhat.com/",
+     "listen_url": "https://open.spotify.com/artist/5D5Qbe1lf3aMnLsPSzXItu",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Whethan",
+     "mbid": "9dbb9d00-e2d3-484d-8049-10e5e125913c",
+     "listen_url": "https://open.spotify.com/artist/0vqJkZ0RpLZixt3lTmD8vP",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Zeds Dead",
+     "mbid": "f9fdca15-1bef-43a0-8213-758b6ee0aa91",
+     "listen_url": "https://open.spotify.com/artist/67qogtRNI0GjUr8PlaG6Zh",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Zorza",
+     "mbid": "577b2ada-8256-49d8-825c-9710da939fe8",
+     "listen_url": "https://zzzorza.bandcamp.com/track/haunted-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Haunted"
+    }
+   ],
+   "venue_url": "https://www.mlb.com/padres/ballpark"
+  },
+  {
+   "id": "the-banshee:2027-12-30:the-ams",
+   "date": "2027-12-30",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "The Ams",
+    "Severin Clemence",
+    "Ryan Sanders",
+    "Disney Girls"
+   ],
+   "artists": [
+    {
+     "name": "The Ams"
+    },
+    {
+     "name": "Severin Clemence"
+    },
+    {
+     "name": "Ryan Sanders",
+     "mbid": "973227e8-bf2c-473a-9f18-e1004717c2b1"
+    },
+    {
+     "name": "Disney Girls"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
+  },
+  {
+   "id": "the-holding-company:2027-12-30:mash-up-meltdown",
+   "date": "2027-12-30",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Mash Up Meltdown!"
+   ],
+   "artists": [
+    {
+     "name": "Mash Up Meltdown!"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-12-30:vinyl-wednesday",
+   "date": "2027-12-30",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Vinyl Wednesday"
+   ],
+   "artists": [
+    {
+     "name": "Vinyl Wednesday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-tower-bar:2027-12-30:execution-wednesdays-a-face",
+   "date": "2027-12-30",
+   "venue": "The Tower Bar",
+   "city": "San Diego",
+   "performers": [
+    "Execution Wednesdays - A Face",
+    "No Name"
+   ],
+   "artists": [
+    {
+     "name": "Execution Wednesdays - A Face"
+    },
+    {
+     "name": "No Name",
+     "mbid": "f353b91a-2d13-4254-97d1-17ab9599e6e2",
+     "official_url": "http://www.no-name.sk/"
+    }
+   ],
+   "venue_url": "https://www.thetowerbar.com/"
+  },
+  {
+   "id": "belly-up-tavern:2027-12-31:the-floozies",
+   "date": "2027-12-31",
+   "venue": "Belly Up Tavern",
+   "city": "Solana Beach",
+   "performers": [
+    "The Floozies",
+    "Kaipora",
+    "Bray Radbury"
+   ],
+   "artists": [
+    {
+     "name": "The Floozies",
+     "mbid": "79488a20-bb2f-47ff-961e-85af2e517d08",
+     "official_url": "http://flooziesduo.com/",
+     "listen_url": "https://flooziesduo.bandcamp.com/track/red-onion",
+     "listen_service": "Bandcamp",
+     "listen_title": "Red Onion"
+    },
+    {
+     "name": "Kaipora",
+     "mbid": "c6e0fa45-93bb-4f66-a1f9-78a39cca6497",
+     "listen_url": "https://open.spotify.com/artist/3IXNmZ5mxr0M1BzOuLfFgY",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Bray Radbury",
+     "mbid": "ca13a6b6-8ced-495c-9a78-6e79921e338a"
+    }
+   ],
+   "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "casbah:2027-12-31:starcrawler",
+   "date": "2027-12-31",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Starcrawler",
+    "Plague Vendor"
+   ],
+   "artists": [
+    {
+     "name": "Starcrawler",
+     "mbid": "6c11309a-264e-4d39-a4c6-6f028c6da747",
+     "official_url": "https://www.starcrawlermusic.com/",
+     "listen_url": "https://open.spotify.com/artist/0ZhtrY2Lt1s9klwm03lu8i",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Plague Vendor",
+     "mbid": "0647615c-474d-411d-af43-b3089e39a3fc",
+     "official_url": "http://www.plaguevendor.com/",
+     "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
+     "listen_service": "Bandcamp",
+     "listen_title": "Rumble"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "humphreys-backstage-live:2027-12-31:new-years-eve",
+   "date": "2027-12-31",
+   "venue": "Humphreys Backstage Live",
+   "city": "San Diego",
+   "performers": [
+    "New Years Eve",
+    "Detroit Underground - Sold Out"
+   ],
+   "artists": [
+    {
+     "name": "New Years Eve",
+     "mbid": "521d71bc-268d-4194-b042-09b5107eea49"
+    },
+    {
+     "name": "Detroit Underground - Sold Out"
+    }
+   ],
+   "venue_url": "https://www.humphreysbackstagelive.com/"
+  },
+  {
+   "id": "lou-lou-s:2027-12-31:nye-supperclub-ball-drop",
+   "date": "2027-12-31",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "NYE SUPPERCLUB & BALL DROP",
+    "MATT HALL JAZZ ORCHESTRA ft. JON FADDIS"
+   ],
+   "artists": [
+    {
+     "name": "NYE SUPPERCLUB & BALL DROP"
+    },
+    {
+     "name": "MATT HALL JAZZ ORCHESTRA ft. JON FADDIS"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
+   "id": "nova-sd:2027-12-31:timmy-trumpet-blklght-gustavo-cristobal",
+   "date": "2027-12-31",
+   "venue": "Nova SD",
+   "city": "San Diego",
+   "performers": [
+    "Timmy Trumpet BLKLGHT | Gustavo Cristobal"
+   ],
+   "artists": [
+    {
+     "name": "Timmy Trumpet BLKLGHT | Gustavo Cristobal"
+    }
+   ],
+   "venue_url": "https://novasandiego.com/"
+  },
+  {
+   "id": "soda-bar:2027-12-31:the-mccharmlys-x-thee-heart-tones",
+   "date": "2027-12-31",
+   "venue": "Soda Bar",
+   "city": "San Diego",
+   "performers": [
+    "The McCharmlys x Thee Heart Tones"
+   ],
+   "artists": [
+    {
+     "name": "The McCharmlys x Thee Heart Tones"
+    }
+   ],
+   "venue_url": "https://sodabarmusic.com/"
+  },
+  {
+   "id": "the-holding-company:2027-12-31:emo-vs-pop-punk-myspace-music-video-nye-party",
+   "date": "2027-12-31",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "Emo vs. Pop-Punk: Myspace Music Video NYE Party"
+   ],
+   "artists": [
+    {
+     "name": "Emo vs. Pop-Punk: Myspace Music Video NYE Party"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2027-12-31:nye-gravebeat-x-blue-monday",
+   "date": "2027-12-31",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Nye Gravebeat X Blue Monday"
+   ],
+   "artists": [
+    {
+     "name": "Nye Gravebeat X Blue Monday"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-sound:2027-12-31:tribal-seeds",
+   "date": "2027-12-31",
+   "venue": "The Sound",
+   "city": "Del Mar",
+   "performers": [
+    "TRIBAL SEEDS",
+    "Eureka Sound"
+   ],
+   "artists": [
+    {
+     "name": "TRIBAL SEEDS",
+     "mbid": "dbf44fed-7445-4808-ae8a-c5c4cf5f529d",
+     "listen_url": "https://open.spotify.com/artist/7jgZFR40bWjwOrRCOZFB02",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Eureka Sound",
+     "mbid": "b610ee30-3091-478c-8afb-daf6751d70e4",
+     "official_url": "https://www.eurekasound.band/",
+     "listen_url": "https://open.spotify.com/artist/33rGX7FoBrOnAVlZ2TfgsS",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://thesoundsd.com/"
+  },
+  {
+   "id": "3oz-dive-club:2028-01-01:6am-breakfast-club",
+   "date": "2028-01-01",
+   "venue": "3OZ Dive Club",
+   "city": "San Diego",
+   "performers": [
+    "6AM Breakfast Club"
+   ],
+   "artists": [
+    {
+     "name": "6AM Breakfast Club"
+    }
+   ],
+   "venue_url": "https://3ozdiveclub.com/"
+  },
+  {
+   "id": "nova-sd:2028-01-01:wax-motif-not-not-clay-goldin",
+   "date": "2028-01-01",
+   "venue": "Nova SD",
+   "city": "San Diego",
+   "performers": [
+    "Wax Motif Not Not | Clay Goldin"
+   ],
+   "artists": [
+    {
+     "name": "Wax Motif Not Not | Clay Goldin"
+    }
+   ],
+   "venue_url": "https://novasandiego.com/"
+  },
+  {
+   "id": "the-banshee:2028-01-01:ricky",
+   "date": "2028-01-01",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Ricky",
+    "Blue Park Suites",
+    "Desire4",
+    "Night Swim"
+   ],
+   "artists": [
+    {
+     "name": "Ricky",
+     "mbid": "70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
+     "official_url": "https://rickymartinmusic.com/",
+     "listen_url": "https://open.spotify.com/artist/7slfeZO9LsJbWgpkIoXBUJ",
+     "listen_service": "Spotify"
+    },
+    {
+     "name": "Blue Park Suites"
+    },
+    {
+     "name": "Desire4"
+    },
+    {
+     "name": "Night Swim"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
+  },
+  {
+   "id": "the-holding-company:2028-01-01:the-imaginary-echoes",
+   "date": "2028-01-01",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "The Imaginary Echoes",
+    "The Summer Doldrums",
+    "Strobex"
+   ],
+   "artists": [
+    {
+     "name": "The Imaginary Echoes"
+    },
+    {
+     "name": "The Summer Doldrums"
+    },
+    {
+     "name": "Strobex"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
+  },
+  {
+   "id": "the-kensington-club:2028-01-01:club-mauzoleum",
+   "date": "2028-01-01",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "Club Mauzoleum"
+   ],
+   "artists": [
+    {
+     "name": "Club Mauzoleum"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "whistle-stop:2028-01-01:bar-opens-2pm",
+   "date": "2028-01-01",
+   "venue": "Whistle Stop",
+   "city": "San Diego",
+   "performers": [
+    "\ud83c\udf89\ud83e\udd73\ud83c\udf7e Bar Opens 2Pm"
+   ],
+   "artists": [
+    {
+     "name": "\ud83c\udf89\ud83e\udd73\ud83c\udf7e Bar Opens 2Pm"
+    }
+   ],
+   "venue_url": "https://whistlestopbar.com/"
+  },
+  {
+   "id": "belly-up-tavern:2028-01-02:desperado",
+   "date": "2028-01-02",
+   "venue": "Belly Up Tavern",
+   "city": "Solana Beach",
+   "performers": [
+    "Desperado"
+   ],
+   "artists": [
+    {
+     "name": "Desperado",
+     "mbid": "337e6739-fea5-4e73-ae82-6611a27d92a2"
+    }
+   ],
+   "venue_url": "https://bellyup.com/"
+  },
+  {
+   "id": "casbah:2028-01-02:casbah-and-borgcube-productions-present-starcrawler",
+   "date": "2028-01-02",
+   "venue": "Casbah",
+   "city": "San Diego",
+   "performers": [
+    "Casbah and Borgcube Productions present Starcrawler",
+    "Plague Vendor",
+    "Microblades"
+   ],
+   "artists": [
+    {
+     "name": "Casbah and Borgcube Productions present Starcrawler"
+    },
+    {
+     "name": "Plague Vendor",
+     "mbid": "0647615c-474d-411d-af43-b3089e39a3fc",
+     "official_url": "http://www.plaguevendor.com/",
+     "listen_url": "https://plaguelyfe.bandcamp.com/track/rumble",
+     "listen_service": "Bandcamp",
+     "listen_title": "Rumble"
+    },
+    {
+     "name": "Microblades",
+     "mbid": "ff845932-adfb-4eeb-9b2f-445f7f2622a1"
+    }
+   ],
+   "venue_url": "https://www.casbahmusic.com/"
+  },
+  {
+   "id": "lou-lou-s:2028-01-02:shuffle-bang",
+   "date": "2028-01-02",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "SHUFFLE & BANG"
+   ],
+   "artists": [
+    {
+     "name": "SHUFFLE & BANG",
+     "mbid": "b4cb5d25-0011-4846-adc6-4b214f683280",
+     "listen_url": "https://shuffleandbang.bandcamp.com/track/dont-go-to-strangers",
+     "listen_service": "Bandcamp",
+     "listen_title": "Don't Go To Strangers"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
+   "id": "nova-sd:2028-01-02:nghtmre",
+   "date": "2028-01-02",
+   "venue": "Nova SD",
+   "city": "San Diego",
+   "performers": [
+    "NGHTMRE",
+    "CRSHOUT",
+    "TUTWORTH"
+   ],
+   "artists": [
+    {
+     "name": "NGHTMRE",
+     "mbid": "f72e0c57-94fd-447d-afdb-868e70d356d7",
+     "listen_url": "https://nghtmre.bandcamp.com/track/street-peekaboo-remix",
+     "listen_service": "Bandcamp",
+     "listen_title": "Street (PEEKABOO Remix)"
+    },
+    {
+     "name": "CRSHOUT"
+    },
+    {
+     "name": "TUTWORTH"
+    }
+   ],
+   "venue_url": "https://novasandiego.com/"
+  },
+  {
+   "id": "the-kensington-club:2028-01-02:the-colour-monday",
+   "date": "2028-01-02",
+   "venue": "The Kensington Club",
+   "city": "San Diego",
+   "performers": [
+    "The Colour Monday",
+    "The Valves",
+    "The Shifts"
+   ],
+   "artists": [
+    {
+     "name": "The Colour Monday"
+    },
+    {
+     "name": "The Valves",
+     "mbid": "fc45de43-7517-4007-940d-f5b5b920cfab"
+    },
+    {
+     "name": "The Shifts",
+     "mbid": "f0c1d7a2-c13d-4d8f-8f0a-16a8a084183f",
+     "listen_url": "https://theshiftsmusic.bandcamp.com/track/america-ii-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "America ii"
+    }
+   ],
+   "venue_url": "https://www.kensingtonclub1935.com/"
+  },
+  {
+   "id": "the-observatory-north-park:2028-01-02:bone-thugs-n-harmony",
+   "date": "2028-01-02",
+   "venue": "The Observatory North Park",
+   "city": "San Diego",
+   "performers": [
+    "Bone Thugs-N-Harmony"
+   ],
+   "artists": [
+    {
+     "name": "Bone Thugs-N-Harmony",
+     "mbid": "2fa45bbb-0efb-4950-9d40-94bf23cbfec1",
+     "official_url": "http://bonethugsnharmony.com/",
+     "listen_url": "https://open.spotify.com/artist/0fe2BuRYk2C2pgOJbABEgD",
+     "listen_service": "Spotify"
+    }
+   ],
+   "venue_url": "https://www.observatorysd.com"
+  },
+  {
+   "id": "lou-lou-s:2028-01-03:the-secret-agents-licensed-to-groove",
+   "date": "2028-01-03",
+   "venue": "Lou Lou's",
+   "city": "San Diego",
+   "performers": [
+    "THE SECRET AGENTS - LICENSED TO GROOVE"
+   ],
+   "artists": [
+    {
+     "name": "THE SECRET AGENTS - LICENSED TO GROOVE"
+    }
+   ],
+   "venue_url": "https://www.loulousclub.com/"
+  },
+  {
+   "id": "the-banshee:2028-01-03:askee-art",
+   "date": "2028-01-03",
+   "venue": "The Banshee",
+   "city": "San Diego",
+   "performers": [
+    "Askee Art",
+    "Advice Column",
+    "Ryan Gray"
+   ],
+   "artists": [
+    {
+     "name": "Askee Art"
+    },
+    {
+     "name": "Advice Column"
+    },
+    {
+     "name": "Ryan Gray"
+    }
+   ],
+   "venue_url": "https://thebansheebar.com/"
+  },
+  {
+   "id": "the-holding-company:2028-01-03:san-diego-metal-family-presents-new-years-metal-fest",
+   "date": "2028-01-03",
+   "venue": "The Holding Company",
+   "city": "San Diego",
+   "performers": [
+    "San Diego Metal Family Presents New Years Metal Fest"
+   ],
+   "artists": [
+    {
+     "name": "San Diego Metal Family Presents New Years Metal Fest"
+    }
+   ],
+   "venue_url": "https://theholdingcompanyob.com/"
   }
  ],
  "manual_replaced": []

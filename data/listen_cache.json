@@ -4344,6 +4344,17 @@
         "release_url": "https://karshkalesixdegrees.bandcamp.com/album/dust-to-dust-remixes-ep"
       },
       "reason": null
+    },
+    "https://fistfightswithwolves.bandcamp.com/": {
+      "checked_at": "2027-01-01T11:32:04.321444+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://fistfightswithwolves.bandcamp.com/track/prelude",
+        "listen_service": "Bandcamp",
+        "listen_title": "Prelude",
+        "release_url": "https://fistfightswithwolves.bandcamp.com/album/sea-shanties-for-future-sailors"
+      },
+      "reason": null
     }
   }
 }
