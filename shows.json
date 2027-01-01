@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:31:09-08:00",
+ "generated_at": "2027-01-01T13:45:12-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -1561,7 +1561,11 @@
      "listen_title": "Prelude"
     },
     {
-     "name": "Wolves"
+     "name": "Wolves",
+     "mbid": "573ebf18-e463-4bdd-a213-725589ee88a2",
+     "listen_url": "https://wolvesx4.bandcamp.com/track/bridges-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Bridges"
     }
    ],
    "venue_url": "https://www.thetowerbar.com/"

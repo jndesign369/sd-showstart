@@ -4012,6 +4012,12 @@
       "listen_service": "Bandcamp",
       "listen_title": "Prelude",
       "release_url": "https://fistfightswithwolves.bandcamp.com/album/sea-shanties-for-future-sailors"
+    },
+    "Wolves": {
+      "listen_url": "https://wolvesx4.bandcamp.com/track/bridges-2",
+      "listen_service": "Bandcamp",
+      "listen_title": "Bridges",
+      "release_url": "https://wolvesx4.bandcamp.com/album/dance-on-the-ashes"
     }
   }
 }

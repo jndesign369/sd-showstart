@@ -540707,6 +540707,687 @@
         "id": "1d93ba67-5bcf-4fa8-8454-8b5cbfb10b5f",
         "end-area": null
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Wolves\\\"\"}": {
+      "fetched_at": "2027-01-01T21:45:13.166337+00:00",
+      "data": {
+        "created": "2027-01-01T21:45:13.779Z",
+        "count": 318,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "573ebf18-e463-4bdd-a213-725589ee88a2",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Wolves & Wolves & Wolves & Wolves",
+            "sort-name": "Wolves & Wolves & Wolves & Wolves",
+            "area": {
+              "id": "2db9a0a5-3eb7-418a-8cd4-6a8bda9bebb3",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Winston-Salem",
+              "sort-name": "Winston-Salem",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Wolves&Wolves&Wolves&Wolves",
+                "name": "Wolves&Wolves&Wolves&Wolves",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "punk rock"
+              }
+            ]
+          },
+          {
+            "id": "00606cbf-ddd6-4635-b27b-72b5af85037f",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 98,
+            "name": "Dire Wolves",
+            "sort-name": "Dire Wolves",
+            "area": {
+              "id": "83f22bb6-4631-443c-bace-9fae8540362a",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "San Francisco",
+              "sort-name": "San Francisco",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "75d8fdcf-03e9-43d9-9399-131b8e118b0b",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Pennsylvania",
+              "sort-name": "Pennsylvania",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "psychedelic rock group",
+            "life-span": {
+              "begin": "2008",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Dire Wolves Absolutely Perfect Brothers Band",
+                "name": "Dire Wolves Absolutely Perfect Brothers Band",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "DWLVS",
+                "name": "DWLVS",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dire Wolves Just Exactly Perfect Sisters Band",
+                "name": "Dire Wolves Just Exactly Perfect Sisters Band",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "pop"
+              },
+              {
+                "count": 1,
+                "name": "experimental"
+              },
+              {
+                "count": 2,
+                "name": "psychedelic rock"
+              },
+              {
+                "count": 1,
+                "name": "jam band"
+              },
+              {
+                "count": 1,
+                "name": "space rock"
+              },
+              {
+                "count": 1,
+                "name": "neo-psychedelia"
+              },
+              {
+                "count": 1,
+                "name": "psychedelic folk"
+              },
+              {
+                "count": 1,
+                "name": "jam bands"
+              },
+              {
+                "count": 1,
+                "name": "neo-psychedelic"
+              },
+              {
+                "count": 1,
+                "name": "alternative/indie rock"
+              }
+            ]
+          },
+          {
+            "id": "bd736db4-fe6a-442f-b025-e1291b72fc0b",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 98,
+            "name": "The Grey Wolves",
+            "sort-name": "Grey Wolves, The",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "British death industrial / power electronics group",
+            "life-span": {
+              "begin": "1985",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Grey Wolves",
+                "name": "Grey Wolves",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 2,
+                "name": "industrial"
+              },
+              {
+                "count": 2,
+                "name": "power electronics"
+              },
+              {
+                "count": 2,
+                "name": "death industrial"
+              }
+            ]
+          },
+          {
+            "id": "2002b451-41ec-4e57-b806-a109931743b1",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 96,
+            "name": "Bad Wolves",
+            "sort-name": "Bad Wolves",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Los Angeles",
+              "sort-name": "Los Angeles",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "isnis": [
+              "0000000470787793"
+            ],
+            "life-span": {
+              "begin": "2017",
+              "ended": null
+            },
+            "tags": [
+              {
+                "count": 0,
+                "name": "rock"
+              },
+              {
+                "count": 1,
+                "name": "heavy metal"
+              },
+              {
+                "count": 0,
+                "name": "hard rock"
+              },
+              {
+                "count": 1,
+                "name": "alternative metal"
+              },
+              {
+                "count": 1,
+                "name": "groove metal"
+              }
+            ]
+          },
+          {
+            "id": "0f05d2c9-f90c-47c1-87a9-d9c99aa0be20",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "Wolves",
+            "sort-name": "Wolves",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "hardcore / screamo",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "b1e17748-a237-4523-a46f-cd27b902e0c7",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "Wolves",
+            "sort-name": "Wolves",
+            "area": {
+              "id": "74b24e62-d2fe-42d2-9d96-31f2da756c77",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Toronto",
+              "sort-name": "Toronto",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Canadian Hip Hop Group",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "9780f9d1-8a04-4d9a-8bed-cef34ef32ca4",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 89,
+            "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+            "name": "Wolves",
+            "sort-name": "Wolves",
+            "gender": "female",
+            "area": {
+              "id": "29fa065f-a568-418c-98b9-5023f64d9312",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Michigan",
+              "sort-name": "Michigan",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Bedroom-pop",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "c5077d9c-586e-49ee-90f3-d4886f8e48ef",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "The Republic of Wolves",
+            "sort-name": "Republic of Wolves, The",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "7810a858-847d-44a1-9f14-15d2ecafcfd5",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "Wolves",
+            "sort-name": "Wolves",
+            "country": "DE",
+            "area": {
+              "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Germany",
+              "sort-name": "Germany",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "1b761636-6166-4dec-af7f-48c506f4e24d",
+              "type": "Subdivision",
+              "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+              "name": "Hessen",
+              "sort-name": "Hessen",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "International / black metal",
+            "life-span": {
+              "begin": "2002",
+              "ended": true
+            }
+          },
+          {
+            "id": "54a9a86b-a564-4b33-9a02-bd0ec628d20d",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "Wolves",
+            "sort-name": "Wolves",
+            "country": "AU",
+            "area": {
+              "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Australia",
+              "sort-name": "Australia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Australian hardcore band",
+            "life-span": {
+              "ended": null
+            }
+          }
+        ]
+      }
+    },
+    "/artist/573ebf18-e463-4bdd-a213-725589ee88a2?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2027-01-01T21:45:13.166337+00:00",
+      "data": {
+        "country": "US",
+        "begin-area": null,
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Wolves & Wolves & Wolves & Wolves",
+        "relations": [
+          {
+            "target-credit": "",
+            "ended": false,
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "end": null,
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "Wolves&Wolves&Wolves&Wolves",
+            "attribute-ids": {},
+            "begin": null,
+            "type": "bandcamp",
+            "attributes": [],
+            "url": {
+              "resource": "https://wolvesx4.bandcamp.com/",
+              "id": "f01edc3a-0737-4169-8cbf-372702de7b21"
+            },
+            "direction": "forward"
+          },
+          {
+            "ended": true,
+            "target-credit": "",
+            "end": null,
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "",
+            "attribute-values": {},
+            "url": {
+              "resource": "https://wolveswolveswolveswolves.bandcamp.com/",
+              "id": "3e89f93f-c6fe-4f93-9773-7a1a3ea8b673"
+            },
+            "direction": "forward",
+            "begin": null,
+            "attributes": [],
+            "type": "bandcamp"
+          },
+          {
+            "attributes": [],
+            "type": "discogs",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "id": "458e8468-871c-43c5-8c44-b33e0ebaa56c",
+              "resource": "https://www.discogs.com/artist/4309808"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "end": null,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "end": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "ended": false,
+            "begin": null,
+            "attributes": [],
+            "type": "free streaming",
+            "url": {
+              "resource": "https://open.spotify.com/artist/4WwJ1QzAD067QnhLJdBrHU",
+              "id": "213928d4-91eb-4deb-88b5-ca75ac8909ba"
+            },
+            "direction": "forward",
+            "attribute-values": {},
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "Wolves&Wolves&Wolves&Wolves"
+          },
+          {
+            "attributes": [],
+            "type": "free streaming",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.deezer.com/artist/7235334",
+              "id": "e50f5970-dc6b-4bf2-996a-60934d031d3a"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "Wolves&Wolves&Wolves&Wolves",
+            "target-type": "url",
+            "end": null,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "target-credit": "",
+            "ended": false
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "end": null,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attribute-values": {},
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.musik-sammler.de/artist/wolves-wolves-wolves-wolves/",
+              "id": "e378db2e-6e93-4a14-bf2d-466295c373e0"
+            },
+            "attributes": [],
+            "type": "other databases",
+            "begin": null
+          },
+          {
+            "ended": false,
+            "target-credit": "",
+            "type-id": "f8319a2f-f824-4617-81c8-be6560b3b203",
+            "end": null,
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://www.qobuz.com/us-en/interpreter/wolves-wolves-wolves-wolves/8075987",
+              "id": "93b14ddc-2143-4104-a84d-2e5b362b0b28"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "purchase for download",
+            "attributes": []
+          },
+          {
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.setlist.fm/setlists/wolves-and-wolves-and-wolves-and-wolves-4bc67f5e.html",
+              "id": "c491cf7e-6c72-47a0-b839-a8c5624cd702"
+            },
+            "type": "setlistfm",
+            "attributes": [],
+            "begin": null,
+            "source-credit": "",
+            "attribute-ids": {},
+            "target-type": "url",
+            "attribute-values": {}
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "source-credit": "",
+            "target-type": "url",
+            "attributes": [],
+            "type": "social network",
+            "begin": null,
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.facebook.com/wolvesws/info?tab=page_info",
+              "id": "1960170a-04f7-40a1-ac77-1fde5a94b85f"
+            },
+            "target-credit": "",
+            "ended": false,
+            "end": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770"
+          },
+          {
+            "end": null,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "ended": false,
+            "target-credit": "",
+            "url": {
+              "resource": "https://www.instagram.com/wolvesx4/",
+              "id": "7d80ecd4-4bd4-485c-b18f-5738c3be71ef"
+            },
+            "direction": "forward",
+            "begin": null,
+            "attributes": [],
+            "type": "social network",
+            "target-type": "url",
+            "attribute-ids": {},
+            "source-credit": "Wolves&Wolves&Wolves&Wolves",
+            "attribute-values": {}
+          },
+          {
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "end": null,
+            "ended": false,
+            "target-credit": "",
+            "url": {
+              "id": "eace3724-ae2c-4356-87fe-1d31916fc4ff",
+              "resource": "https://www.reverbnation.com/wolveswolveswolveswolves"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "social network",
+            "attributes": [],
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "target-credit": "",
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "end": null,
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "Wolves&Wolves&Wolves&Wolves",
+            "attribute-ids": {},
+            "begin": null,
+            "type": "streaming",
+            "attributes": [],
+            "url": {
+              "id": "0822bfff-b90d-49c0-887e-f72bd8fc8d29",
+              "resource": "https://music.apple.com/gb/artist/951759288"
+            },
+            "direction": "forward"
+          },
+          {
+            "attribute-values": {},
+            "target-type": "url",
+            "source-credit": "Wolves&Wolves&Wolves&Wolves",
+            "attribute-ids": {},
+            "begin": null,
+            "type": "streaming",
+            "attributes": [],
+            "url": {
+              "resource": "https://tidal.com/artist/6355461",
+              "id": "5f8a703f-99bf-4a9f-b78c-edb3e69e7c03"
+            },
+            "direction": "forward",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "end": null
+          },
+          {
+            "target-type": "url",
+            "source-credit": "",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://music.youtube.com/channel/UCYRr4RF3lRdfqdYEty5q6rg",
+              "id": "7212bbea-4e7c-4372-8b0a-c5c1d9ca3773"
+            },
+            "direction": "forward",
+            "begin": null,
+            "type": "youtube music",
+            "attributes": [],
+            "ended": false,
+            "target-credit": "",
+            "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
+            "end": null
+          }
+        ],
+        "disambiguation": "",
+        "area": {
+          "type": null,
+          "disambiguation": "",
+          "name": "Winston-Salem",
+          "sort-name": "Winston-Salem",
+          "type-id": null,
+          "id": "2db9a0a5-3eb7-418a-8cd4-6a8bda9bebb3"
+        },
+        "id": "573ebf18-e463-4bdd-a213-725589ee88a2",
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": null
+        },
+        "name": "Wolves & Wolves & Wolves & Wolves",
+        "ipis": [],
+        "gender-id": null,
+        "type": "Group",
+        "isnis": [],
+        "end-area": null,
+        "gender": null
+      }
     }
   }
 }

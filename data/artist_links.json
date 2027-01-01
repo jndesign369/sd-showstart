@@ -7333,6 +7333,12 @@
       "artist_name": "Fistfights With Wolves",
       "official_url": "https://fistfightswithwolves.squarespace.com/",
       "settled_at": "2027-01-01T11:31:10.160091+00:00"
+    },
+    "Wolves": {
+      "mbid": "573ebf18-e463-4bdd-a213-725589ee88a2",
+      "artist_name": "Wolves & Wolves & Wolves & Wolves",
+      "reason": "no_active_official_homepage",
+      "settled_at": "2027-01-01T21:45:13.166337+00:00"
     }
   }
 }

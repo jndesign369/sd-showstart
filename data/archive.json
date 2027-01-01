@@ -14794,7 +14794,10 @@
      "listen_title": "Prelude"
     },
     {
-     "name": "Wolves"
+     "name": "Wolves",
+     "listen_url": "https://wolvesx4.bandcamp.com/track/bridges-2",
+     "listen_service": "Bandcamp",
+     "listen_title": "Bridges"
     }
    ],
    "venue_url": "https://www.thetowerbar.com/",
