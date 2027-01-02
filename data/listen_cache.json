@@ -4366,6 +4366,17 @@
         "release_url": "https://wolvesx4.bandcamp.com/album/dance-on-the-ashes"
       },
       "reason": null
+    },
+    "https://uselessid.bandcamp.com/": {
+      "checked_at": "2027-01-02T10:39:38.492890+00:00",
+      "selection": "catalog-order-first-streamable-v1",
+      "result": {
+        "listen_url": "https://uselessid.bandcamp.com/track/same-story-someone-new",
+        "listen_service": "Bandcamp",
+        "listen_title": "Same Story Someone New",
+        "release_url": "https://uselessid.bandcamp.com/album/no-vacation-from-the-world-2"
+      },
+      "reason": null
     }
   }
 }

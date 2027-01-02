@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:45:12-08:00",
+ "generated_at": "2027-01-02T02:38:52-08:00",
  "source": {
   "name": "The List: San Diego (ConcertsSD)",
   "url": "https://concertssd.com/",
@@ -1617,7 +1617,12 @@
      "name": "Folk Night Out"
     },
     {
-     "name": "ID)"
+     "name": "ID)",
+     "mbid": "3bb24e11-821a-4e4e-bd89-e0a2452474cf",
+     "official_url": "http://www.uselessid.net/",
+     "listen_url": "https://uselessid.bandcamp.com/track/same-story-someone-new",
+     "listen_service": "Bandcamp",
+     "listen_title": "Same Story Someone New"
     }
    ],
    "venue_url": "https://www.houseofblues.com/sandiego"

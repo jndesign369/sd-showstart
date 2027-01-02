@@ -541388,6 +541388,914 @@
         "end-area": null,
         "gender": null
       }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"Folk Night Out\\\"\"}": {
+      "fetched_at": "2027-01-02T10:38:53.177530+00:00",
+      "data": {
+        "created": "2027-01-02T10:39:00.939Z",
+        "count": 0,
+        "offset": 0,
+        "artists": []
+      }
+    },
+    "/artist/?{\"limit\": 10, \"query\": \"artist:\\\"ID)\\\"\"}": {
+      "fetched_at": "2027-01-02T10:38:53.177530+00:00",
+      "data": {
+        "created": "2027-01-02T10:39:06.164Z",
+        "count": 235,
+        "offset": 0,
+        "artists": [
+          {
+            "id": "3bb24e11-821a-4e4e-bd89-e0a2452474cf",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "Useless ID",
+            "sort-name": "Useless ID",
+            "country": "IL",
+            "area": {
+              "id": "03691455-bb46-37e3-91d2-cb064a35ffcc",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Israel",
+              "sort-name": "Israel",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "4da37f20-218d-4406-8d29-7d30a32978bf",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Haifa",
+              "sort-name": "Haifa",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Israeli punk band",
+            "isnis": [
+              "0000000086063766"
+            ],
+            "life-span": {
+              "begin": "1995",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Useless I.D.",
+                "name": "Useless I.D.",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "punk"
+              },
+              {
+                "count": 1,
+                "name": "christian hardcore"
+              }
+            ]
+          },
+          {
+            "id": "d8643eb6-9588-4e2d-89f2-e7e278d1eaf4",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 96,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "I.D.",
+            "sort-name": "I.D.",
+            "gender": "male",
+            "country": "GB",
+            "area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "UK dubstep/breakbeat artist Ed Bayling",
+            "life-span": {
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "I.D.",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "I.D.",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "I.D., MC",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "MC I.D.",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          },
+          {
+            "id": "94021e4d-58e3-4629-a604-9815d7c58ea5",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 92,
+            "name": "id id id",
+            "sort-name": "id id id",
+            "area": {
+              "id": "32950a38-9edd-42fd-aec9-26128507ff06",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Southampton",
+              "sort-name": "Southampton",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "32950a38-9edd-42fd-aec9-26128507ff06",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Southampton",
+              "sort-name": "Southampton",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "2023-03-16",
+              "ended": null
+            }
+          },
+          {
+            "id": "e3a85a3a-3f29-4527-86fd-9ab15fbdb427",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 91,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "ID ID",
+            "sort-name": "ID ID",
+            "gender": "male",
+            "country": "XW",
+            "area": {
+              "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+              "name": "[Worldwide]",
+              "sort-name": "[Worldwide]",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Brazil",
+              "sort-name": "Brazil",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Brazilian DJ/producer Estevão Melchior aka Zim",
+            "life-span": {
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Melchior, Estevão",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "Estevão Melchior",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Zim",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Zim",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          },
+          {
+            "id": "0a5f8c13-148c-44ea-9f6d-182cd735ade6",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 91,
+            "name": "i.d.",
+            "sort-name": "i.d.",
+            "country": "CA",
+            "area": {
+              "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Canada",
+              "sort-name": "Canada",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "Canadian boy band, \"Identically Different\"",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "bd758826-7a78-4c81-b9ba-7ee3646447e3",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 90,
+            "name": "ID",
+            "sort-name": "ID",
+            "disambiguation": "techno producer Eddy L.",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "94089380-e3e4-4d20-8aa9-f77896f0e236",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 90,
+            "name": "iD",
+            "sort-name": "iD",
+            "disambiguation": "Hip-hop artist from Midwest",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "1cd913a1-5641-4b2a-9624-a0417914e3e7",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 90,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "No I.D.",
+            "sort-name": "No I.D.",
+            "gender": "male",
+            "country": "US",
+            "area": {
+              "id": "489ce91b-6658-3307-9877-795b68554c98",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United States",
+              "sort-name": "United States",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "29a709d8-0320-493e-8d0c-f2c386662b7f",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Chicago",
+              "sort-name": "Chicago",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "producer",
+            "ipis": [
+              "00240346991"
+            ],
+            "isnis": [
+              "0000000372886376"
+            ],
+            "life-span": {
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Wilson, Ernest Dion",
+                "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+                "name": "Ernest Dion Wilson",
+                "locale": null,
+                "type": "Legal name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "E. Wilson",
+                "name": "E. Wilson",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Wilson, Ernest",
+                "name": "Ernest Wilson",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Dion Wilson",
+                "name": "Dion Wilson",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "D. Wilson",
+                "name": "D. Wilson",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "No ID",
+                "name": "No ID",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 2,
+                "name": "hip hop"
+              }
+            ]
+          },
+          {
+            "id": "b8146602-8503-4a1d-b044-0c86d3ee3c83",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 90,
+            "name": "The Id",
+            "sort-name": "Id, The",
+            "area": {
+              "id": "0f77e4af-2b27-458a-83d5-e337293e71af",
+              "type": "City",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "name": "Maidstone",
+              "sort-name": "Maidstone",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "begin-area": {
+              "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "United Kingdom",
+              "sort-name": "United Kingdom",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "disambiguation": "UK Prog Group",
+            "life-span": {
+              "ended": null
+            }
+          },
+          {
+            "id": "4029d3c9-c217-4895-824a-52b4c7aea25a",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 89,
+            "name": "Id Rev",
+            "sort-name": "Id Rev",
+            "country": "EE",
+            "area": {
+              "id": "e1c1215f-dcc0-35b4-b840-d2ca2151593b",
+              "type": "Country",
+              "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+              "name": "Estonia",
+              "sort-name": "Estonia",
+              "life-span": {
+                "ended": null
+              }
+            },
+            "life-span": {
+              "begin": "1995-09",
+              "ended": null
+            },
+            "aliases": [
+              {
+                "sort-name": "Idiootsuse Revolutsioon",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Idiootsuse Revolutsioon",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "id_rev",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "id_rev",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": "1999",
+                "end-date": null
+              },
+              {
+                "sort-name": "Septemberpunk",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "Septemberpunk",
+                "locale": null,
+                "type": "Artist name",
+                "primary": null,
+                "begin-date": "1995",
+                "end-date": null
+              }
+            ],
+            "tags": [
+              {
+                "count": 1,
+                "name": "post-rock"
+              },
+              {
+                "count": 1,
+                "name": "math rock"
+              },
+              {
+                "count": 1,
+                "name": "post-punk"
+              },
+              {
+                "count": 1,
+                "name": "emo"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "/artist/3bb24e11-821a-4e4e-bd89-e0a2452474cf?{\"inc\": \"url-rels\"}": {
+      "fetched_at": "2027-01-02T10:38:53.177530+00:00",
+      "data": {
+        "name": "Useless ID",
+        "area": {
+          "type-id": null,
+          "iso-3166-1-codes": [
+            "IL"
+          ],
+          "type": null,
+          "sort-name": "Israel",
+          "name": "Israel",
+          "disambiguation": "",
+          "id": "03691455-bb46-37e3-91d2-cb064a35ffcc"
+        },
+        "isnis": [
+          "0000000086063766"
+        ],
+        "end-area": null,
+        "id": "3bb24e11-821a-4e4e-bd89-e0a2452474cf",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "country": "IL",
+        "sort-name": "Useless ID",
+        "gender-id": null,
+        "life-span": {
+          "ended": false,
+          "end": null,
+          "begin": "1995"
+        },
+        "gender": null,
+        "disambiguation": "Israeli punk band",
+        "relations": [
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "id": "3f56fd17-129f-4b19-aae1-1c492b10ab53",
+              "resource": "https://www.allmusic.com/artist/mn0000251161"
+            },
+            "type": "allmusic",
+            "ended": false,
+            "type-id": "6b3e3c85-0002-4f34-aca6-80ace0d7e846",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://uselessid.bandcamp.com/",
+              "id": "ac74e10b-447e-4c0c-a49f-0f54bbc702ec"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "bandcamp",
+            "type-id": "c550166e-0548-4a18-b1d4-e2ae423a3e88",
+            "ended": false,
+            "begin": null,
+            "end": null
+          },
+          {
+            "ended": false,
+            "type-id": "04a5b104-a4c2-4bac-99a1-7b837c37d9e4",
+            "type": "discogs",
+            "attributes": [],
+            "source-credit": "",
+            "target-credit": "",
+            "end": null,
+            "begin": null,
+            "attribute-values": {},
+            "attribute-ids": {},
+            "direction": "forward",
+            "target-type": "url",
+            "url": {
+              "id": "ee892cc8-7a4c-4479-8231-95d99261a34f",
+              "resource": "https://www.discogs.com/artist/253265"
+            }
+          },
+          {
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://open.spotify.com/artist/4sFfyLhOZblb7n0BhJWD4J",
+              "id": "07154c18-8e45-4e03-9379-278630a82588"
+            },
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "free streaming",
+            "ended": false,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "begin": null,
+            "end": null
+          },
+          {
+            "target-credit": "",
+            "source-credit": "",
+            "type": "free streaming",
+            "ended": false,
+            "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+            "attributes": [],
+            "begin": null,
+            "end": null,
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "url": {
+              "resource": "https://www.deezer.com/artist/13018",
+              "id": "0de973e1-500d-4b4c-bdb3-68df7d92a5bc"
+            }
+          },
+          {
+            "url": {
+              "id": "7d45502e-6052-483a-a1f4-a230ee58310b",
+              "resource": "https://www.imdb.com/name/nm1898054/"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "IMDb",
+            "type-id": "94c8b0cc-4477-4106-932c-da60e63de61c",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "attributes": [],
+            "type": "last.fm",
+            "ended": false,
+            "type-id": "08db8098-c0df-4b78-82c3-c8697b4bba7f",
+            "url": {
+              "resource": "https://www.last.fm/music/Useless+ID",
+              "id": "ba30fdd7-4235-4309-95ed-ab2ad6cbb3f9"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-ids": {},
+            "attribute-values": {}
+          },
+          {
+            "url": {
+              "resource": "https://myspace.com/uselessid",
+              "id": "2e775636-28aa-4e3f-bab7-68e52d7c28d3"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type-id": "bac47923-ecde-4b59-822e-d08f0cd10156",
+            "ended": false,
+            "type": "myspace",
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type": "official homepage",
+            "type-id": "fe33d22f-c3b0-4d68-bd53-a856badf2b15",
+            "ended": false,
+            "target-credit": "",
+            "source-credit": "",
+            "url": {
+              "id": "f0495067-48d4-45e5-9335-969015819ab3",
+              "resource": "http://www.uselessid.net/"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "target-type": "url",
+            "direction": "forward"
+          },
+          {
+            "url": {
+              "resource": "http://id.loc.gov/authorities/names/n2002076758",
+              "id": "7920ecff-8079-4ade-9ed9-e52a016f8448"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {},
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "other databases",
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attributes": []
+          },
+          {
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "url": {
+              "resource": "https://rateyourmusic.com/artist/useless_id",
+              "id": "a707915d-3ce3-4c28-bd61-dad78d92790a"
+            },
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases",
+            "begin": null,
+            "end": null
+          },
+          {
+            "url": {
+              "resource": "https://www.musik-sammler.de/artist/useless-id/",
+              "id": "c8a3520b-90d1-4d97-97ad-672c17c9be05"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-ids": {},
+            "attribute-values": {},
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "attributes": [],
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "type": "other databases"
+          },
+          {
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "other databases",
+            "ended": false,
+            "type-id": "d94fb61c-fa20-4e3c-a19a-71a949fb2c55",
+            "attributes": [],
+            "url": {
+              "id": "6a43f216-2f44-4389-ba9b-bec8885eae9e",
+              "resource": "http://www.worldcat.org/identities/lccn-n2002076758/"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "type-id": "79c5b84d-a206-4f4c-9832-78c028c312c3",
+            "ended": false,
+            "type": "secondhandsongs",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "resource": "https://secondhandsongs.com/artist/41690",
+              "id": "12878bd2-1aee-4112-86a6-88a0f7a855a4"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "url": {
+              "resource": "https://www.setlist.fm/setlists/useless-id-5bd7a348.html",
+              "id": "c09fe1d5-48c1-4220-a7b0-f3fb58cf32d9"
+            },
+            "type": "setlistfm",
+            "ended": false,
+            "type-id": "bf5d0d5e-27a1-4e94-9df7-3cdc67b3b207",
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": "",
+            "end": null,
+            "begin": null
+          },
+          {
+            "url": {
+              "resource": "https://www.facebook.com/Useless-ID-40123148903",
+              "id": "5e6ffb5a-916c-4e7c-8d22-bba5286a2df8"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+            "type": "social network",
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "ended": false,
+            "type-id": "aac9c4bc-a5b9-30b8-9839-e3ac314c6e58",
+            "type": "songkick",
+            "attributes": [],
+            "url": {
+              "resource": "https://www.songkick.com/artists/250742",
+              "id": "e03bc028-2991-4dda-9ee5-fb45e6d78d23"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "url": {
+              "resource": "https://music.apple.com/gb/artist/6269467",
+              "id": "42ee10a5-10ba-4b15-885d-7baddf0f7aa0"
+            },
+            "attribute-values": {},
+            "attribute-ids": {},
+            "target-type": "url",
+            "direction": "forward",
+            "end": null,
+            "begin": null,
+            "type": "streaming",
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "ended": false,
+            "attributes": [],
+            "target-credit": "",
+            "source-credit": ""
+          },
+          {
+            "url": {
+              "id": "9896f20f-6b18-4d3c-9a21-37be2e93a23c",
+              "resource": "https://tidal.com/artist/3938024"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url",
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
+            "source-credit": "",
+            "target-credit": ""
+          },
+          {
+            "end": null,
+            "begin": null,
+            "attributes": [],
+            "ended": false,
+            "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+            "type": "streaming",
+            "source-credit": "",
+            "target-credit": "",
+            "url": {
+              "resource": "https://tidal.com/artist/4269818",
+              "id": "8b6f6665-fe72-4fce-8b81-ccc28abb5d87"
+            },
+            "attribute-ids": {},
+            "attribute-values": {},
+            "direction": "forward",
+            "target-type": "url"
+          },
+          {
+            "begin": null,
+            "end": null,
+            "source-credit": "",
+            "target-credit": "",
+            "type-id": "e8571dcc-35d4-4e91-a577-a3382fd84460",
+            "ended": false,
+            "type": "VIAF",
+            "attributes": [],
+            "url": {
+              "resource": "http://viaf.org/viaf/313004595",
+              "id": "428175db-c63e-4c5f-ba2b-4b07cb692e06"
+            },
+            "direction": "forward",
+            "target-type": "url",
+            "attribute-values": {},
+            "attribute-ids": {}
+          },
+          {
+            "begin": null,
+            "end": null,
+            "target-credit": "",
+            "source-credit": "",
+            "type": "wikidata",
+            "type-id": "689870a4-a1e4-4912-b17f-7b2664215698",
+            "ended": false,
+            "attributes": [],
+            "url": {
+              "id": "72e648ec-7145-43ac-a1dd-8bc58f5ca298",
+              "resource": "https://www.wikidata.org/wiki/Q1472182"
+            },
+            "target-type": "url",
+            "direction": "forward",
+            "attribute-values": {},
+            "attribute-ids": {}
+          }
+        ],
+        "begin-area": {
+          "type-id": null,
+          "type": null,
+          "sort-name": "Haifa",
+          "id": "4da37f20-218d-4406-8d29-7d30a32978bf",
+          "name": "Haifa",
+          "disambiguation": ""
+        },
+        "ipis": []
+      }
     }
   }
 }
